@@ -1,0 +1,581 @@
+brand,model,button,protocol,device,subdevice,function
+3M,Projector 134--1,aspect,Fujitsu,134,-1,24
+3M,Projector 134--1,menu,Fujitsu,134,-1,33
+3M,Projector 134--1,mute,Fujitsu,134,-1,50
+3M,Projector 134--1,sleep,Fujitsu,134,-1,86
+3M,Video Projector 134--1,aspect,Fujitsu,134,-1,24
+3M,Video Projector 134--1,menu,Fujitsu,134,-1,33
+3M,Video Projector 134--1,mute,Fujitsu,134,-1,50
+3M,Video Projector 134--1,sleep,Fujitsu,134,-1,86
+Acer,Projector 8-19,power,NEC,8,19,135
+AmPro,Video Projector 11--1,num_1,Sony12,11,-1,0
+AmPro,Video Projector 11--1,num_2,Sony12,11,-1,1
+AmPro,Video Projector 11--1,num_3,Sony12,11,-1,2
+AmPro,Video Projector 11--1,num_4,Sony12,11,-1,3
+AmPro,Video Projector 11--1,num_5,Sony12,11,-1,4
+AmPro,Video Projector 11--1,num_6,Sony12,11,-1,5
+AmPro,Video Projector 11--1,num_7,Sony12,11,-1,6
+AmPro,Video Projector 11--1,num_8,Sony12,11,-1,7
+AmPro,Video Projector 11--1,power,Sony12,11,-1,21
+AmPro,Video Projector 134--1,power,Fujitsu,134,-1,0
+AmPro,Video Projector 134--1,mute,Fujitsu,134,-1,50
+AmPro,Video Projector 134--1,menu,Fujitsu,134,-1,64
+AmPro,Video Projector 5-1,mute,Zenith,5,1,11
+AmPro,Video Projector 5-1,num_0,Zenith,5,1,16
+AmPro,Video Projector 5-1,num_1,Zenith,5,1,17
+AmPro,Video Projector 5-1,num_2,Zenith,5,1,18
+AmPro,Video Projector 5-1,num_3,Zenith,5,1,19
+AmPro,Video Projector 5-1,num_4,Zenith,5,1,20
+AmPro,Video Projector 5-1,num_5,Zenith,5,1,21
+AmPro,Video Projector 5-1,num_8,Zenith,5,1,24
+AmPro,Video Projector 5-1,num_9,Zenith,5,1,25
+AmPro,Video Projector 5-1,ok,Zenith,5,1,28
+AmPro,Video Projector 5-1,menu,Zenith,5,1,31
+AmPro,Video Projector 85--1,input,NEC1,85,-1,1
+AmPro,Video Projector 85--1,mute,NEC1,85,-1,3
+AmPro,Video Projector 85--1,menu,NEC1,85,-1,5
+AmPro,Video Projector 85--1,ok,NEC1,85,-1,16
+AmPro,Video Projector 85--1,power,NEC1,85,-1,17
+Artlii,Projector 3--1,down,nec1,3,-1,1
+Artlii,Projector 3--1,mute,nec1,3,-1,2
+Artlii,Projector 3--1,right,nec1,3,-1,8
+Artlii,Projector 3--1,up,nec1,3,-1,9
+Artlii,Projector 3--1,left,nec1,3,-1,10
+Artlii,Projector 3--1,ok,nec1,3,-1,11
+Artlii,Projector 3--1,back,nec1,3,-1,13
+Artlii,Projector 3--1,vol_down,nec1,3,-1,21
+Artlii,Projector 3--1,play,nec1,3,-1,25
+Artlii,Projector 3--1,power,nec1,3,-1,29
+Artlii,Projector 3--1,menu,nec1,3,-1,30
+Barco,Video Projector 0--1,num_0,RC5,0,-1,0
+Barco,Video Projector 0--1,num_1,RC5,0,-1,1
+Barco,Video Projector 0--1,num_2,RC5,0,-1,2
+Barco,Video Projector 0--1,num_3,RC5,0,-1,3
+Barco,Video Projector 0--1,num_4,RC5,0,-1,4
+Barco,Video Projector 0--1,num_5,RC5,0,-1,5
+Barco,Video Projector 0--1,num_6,RC5,0,-1,6
+Barco,Video Projector 0--1,num_7,RC5,0,-1,7
+Barco,Video Projector 0--1,num_8,RC5,0,-1,8
+Barco,Video Projector 0--1,num_9,RC5,0,-1,9
+Barco,Video Projector 0--1,power,RC5,0,-1,12
+Barco,Video Projector 0--1,mute,RC5,0,-1,13
+Barco,Video Projector 0--1,text,RC5,0,-1,15
+Barco,Video Projector 0--1,pause,RC5,0,-1,48
+Barco,Video Projector 0--1,exit,RC5,0,-1,83
+Barco,Video Projector 0--1,ok,RC5,0,-1,87
+Barco,Video Projector 18--1,up,Barco,18,-1,4
+Barco,Video Projector 18--1,down,Barco,18,-1,5
+Barco,Video Projector 18--1,right,Barco,18,-1,6
+Barco,Video Projector 18--1,left,Barco,18,-1,7
+Barco,Video Projector 18--1,exit,Barco,18,-1,8
+Barco,Video Projector 18--1,ok,Barco,18,-1,10
+Barco,Video Projector 18--1,text,Barco,18,-1,13
+Barco,Video Projector 18--1,power,Barco,18,-1,14
+Barco,Video Projector 18--1,pause,Barco,18,-1,15
+Barco,Video Projector 18--1,num_1,Barco,18,-1,16
+Barco,Video Projector 18--1,num_2,Barco,18,-1,17
+Barco,Video Projector 18--1,num_3,Barco,18,-1,18
+Barco,Video Projector 18--1,num_4,Barco,18,-1,19
+Barco,Video Projector 18--1,num_5,Barco,18,-1,20
+Barco,Video Projector 18--1,num_6,Barco,18,-1,21
+Barco,Video Projector 18--1,num_7,Barco,18,-1,22
+Barco,Video Projector 18--1,num_8,Barco,18,-1,23
+Barco,Video Projector 18--1,num_9,Barco,18,-1,24
+Barco,Video Projector 18--1,num_0,Barco,18,-1,25
+BenQ,DLP Projector 48--1,input,NEC1,48,-1,8
+BenQ,DLP Projector 48--1,exit,NEC1,48,-1,10
+BenQ,DLP Projector 48--1,aspect,NEC1,48,-1,15
+BenQ,DLP Projector 48--1,power,NEC2,48,-1,24
+BenQ,DLP Projector 48--1,menu,NEC1,48,-1,32
+BenQ,Projector 48--1,left,NEC1,48,-1,0
+BenQ,Projector 48--1,right,NEC1,48,-1,2
+BenQ,Projector 48--1,input,NEC1,48,-1,8
+BenQ,Projector 48--1,up,NEC1,48,-1,10
+BenQ,Projector 48--1,menu,NEC1,48,-1,12
+BenQ,Projector 48--1,aspect,NEC1,48,-1,13
+BenQ,Projector 48--1,back,NEC1,48,-1,16
+BenQ,Projector 48--1,mute,NEC1,48,-1,18
+BenQ,Projector 48--1,power,NEC,48,-1,24
+BenQ,Projector 48--1,down,NEC1,48,-1,32
+BenQ,Projector 48--1,mode,NEC1,48,-1,66
+Boxlight,Projector 135-78,menu,NEC1,135,78,2
+Boxlight,Projector 135-78,power,NEC1,135,78,13
+Boxlight,Projector 48--1,power,NEC2,48,-1,0
+Boxlight,Projector 48--1,menu,NEC1,48,-1,28
+Boxlight,Projector 48--1,aspect,NEC1,48,-1,70
+CIS BOX,LCD Projector 84--1,ok,Sony15,84,-1,50
+Canon,Video Projector 129-6,power,NEC2,129,6,64
+Canon,Video Projector 129-6,menu,NEC2,129,6,65
+Canon,Video Projector 129-6,vol_up,NEC2,129,6,82
+Canon,Video Projector 129-6,vol_down,NEC2,129,6,83
+Canon,Video Projector 129-6,mute,NEC2,129,6,84
+Canon,Video Projector 129-6,ok,NEC2,129,6,90
+DBPower,Projector_T20 2--1,down,NEC1,2,-1,1
+DBPower,Projector_T20 2--1,mute,NEC1,2,-1,2
+DBPower,Projector_T20 2--1,right,NEC1,2,-1,8
+DBPower,Projector_T20 2--1,up,NEC1,2,-1,9
+DBPower,Projector_T20 2--1,left,NEC1,2,-1,10
+DBPower,Projector_T20 2--1,ok,NEC1,2,-1,11
+DBPower,Projector_T20 2--1,back,NEC1,2,-1,13
+DBPower,Projector_T20 2--1,vol_up,NEC1,2,-1,17
+DBPower,Projector_T20 2--1,vol_down,NEC1,2,-1,21
+DBPower,Projector_T20 2--1,menu,NEC1,2,-1,30
+DBPower,Projector_T20 2--1,input,NEC1,2,-1,31
+Dell,Video Projector 79-80,aspect,NEC2,79,80,1
+Dell,Video Projector 79-80,power,NEC2,79,80,2
+Dell,Video Projector 79-80,menu,NEC2,79,80,17
+Digital Projection,Projector 32--1,info,NEC1,32,-1,2
+Digital Projection,Projector 32--1,aspect,NEC1,32,-1,19
+Digital Projection,Projector 32--1,menu,NEC1,32,-1,20
+Digital Projection,Projector 32--1,num_1,NEC1,32,-1,26
+Digital Projection,Projector 32--1,num_2,NEC1,32,-1,27
+Digital Projection,Projector 32--1,num_3,NEC1,32,-1,28
+Digital Projection,Projector 32--1,num_4,NEC1,32,-1,29
+Digital Projection,Projector 32--1,num_5,NEC1,32,-1,30
+Digital Projection,Projector 32--1,num_6,NEC1,32,-1,31
+Digital Projection,Projector 32--1,num_7,NEC1,32,-1,32
+Digital Projection,Projector 32--1,num_8,NEC1,32,-1,33
+Digital Projection,Projector 32--1,num_9,NEC1,32,-1,34
+Digital Projection,Projector 32--1,num_0,NEC1,32,-1,36
+Digital Projection,Projector 32--1,last_ch,NEC1,32,-1,37
+Digital Projection,Projector 32--1,up,NEC1,32,-1,38
+Digital Projection,Projector 32--1,left,NEC1,32,-1,39
+Digital Projection,Projector 32--1,ok,NEC1,32,-1,40
+Digital Projection,Projector 32--1,right,NEC1,32,-1,41
+Digital Projection,Projector 32--1,down,NEC1,32,-1,42
+Digital Projection,Projector 32--1,power,NEC1,32,-1,128
+Digital Projection,Video Projector 32--1,power,NEC1,32,-1,0
+Digital Projection,Video Projector 32--1,info,NEC1,32,-1,2
+Digital Projection,Video Projector 32--1,aspect,NEC1,32,-1,19
+Digital Projection,Video Projector 32--1,menu,NEC1,32,-1,20
+Digital Projection,Video Projector 32--1,num_1,NEC1,32,-1,26
+Digital Projection,Video Projector 32--1,num_2,NEC1,32,-1,27
+Digital Projection,Video Projector 32--1,num_3,NEC1,32,-1,28
+Digital Projection,Video Projector 32--1,num_4,NEC1,32,-1,29
+Digital Projection,Video Projector 32--1,num_5,NEC1,32,-1,30
+Digital Projection,Video Projector 32--1,num_6,NEC1,32,-1,31
+Digital Projection,Video Projector 32--1,num_7,NEC1,32,-1,32
+Digital Projection,Video Projector 32--1,num_8,NEC1,32,-1,33
+Digital Projection,Video Projector 32--1,num_9,NEC1,32,-1,34
+Digital Projection,Video Projector 32--1,num_0,NEC1,32,-1,36
+Digital Projection,Video Projector 32--1,last_ch,NEC1,32,-1,37
+Digital Projection,Video Projector 32--1,up,NEC1,32,-1,38
+Digital Projection,Video Projector 32--1,left,NEC1,32,-1,39
+Digital Projection,Video Projector 32--1,ok,NEC1,32,-1,40
+Digital Projection,Video Projector 32--1,right,NEC1,32,-1,41
+Digital Projection,Video Projector 32--1,down,NEC1,32,-1,42
+Dream Vision,DLP Projector 135-78,menu,NEC1,135,78,2
+Dream Vision,DLP Projector 135-78,ok,NEC1,135,78,16
+Dream Vision,DLP Projector 135-78,up,NEC1,135,78,19
+Dream Vision,DLP Projector 135-78,down,NEC1,135,78,20
+Dream Vision,DLP Projector 135-78,power,NEC1,135,78,23
+Dream Vision,DLP Projector 135-78,right,NEC1,135,78,32
+Dream Vision,DLP Projector 135-78,left,NEC1,135,78,33
+Dwin,Projector 15--1,menu,RCA(Old),15,-1,115
+Dwin,Projector 15--1,exit,RCA(Old),15,-1,116
+Dwin,Projector 15--1,input,RCA(Old),15,-1,118
+Dwin,Projector 15--1,num_0,RCA(Old),15,-1,124
+Dwin,Projector 15--1,num_1,RCA(Old),15,-1,125
+Dwin,Projector 15--1,num_2,RCA(Old),15,-1,126
+Dwin,Projector 15--1,num_3,RCA(Old),15,-1,127
+Dwin,Projector 15--1,num_4,RCA(Old),15,-1,128
+Dwin,Projector 15--1,num_5,RCA(Old),15,-1,129
+Dwin,Projector 15--1,num_6,RCA(Old),15,-1,130
+Dwin,Projector 15--1,num_7,RCA(Old),15,-1,131
+Dwin,Projector 15--1,num_8,RCA(Old),15,-1,132
+Dwin,Projector 15--1,num_9,RCA(Old),15,-1,133
+Dwin,Projector 15--1,up,RCA(Old),15,-1,135
+Dwin,Projector 15--1,left,RCA(Old),15,-1,138
+Dwin,Projector 15--1,right,RCA(Old),15,-1,139
+Dwin,Projector 15--1,ok,RCA(Old),15,-1,140
+Dwin,Projector 15--1,down,RCA(Old),15,-1,141
+Dwin,Projector 15--1,info,RCA(Old),15,-1,142
+Dwin,Projector 15--1,guide,RCA(Old),15,-1,143
+Dwin,Video Projector 15--1,guide,RCA(Old),15,-1,5
+Dwin,Video Projector 15--1,next,RCA(Old),15,-1,5
+Dwin,Video Projector 15--1,input,RCA(Old),15,-1,5
+Dwin,Video Projector 15--1,menu,RCA(Old),15,-1,24
+Dwin,Video Projector 15--1,exit,RCA(Old),15,-1,39
+Dwin,Video Projector 15--1,power,RCA(Old),15,-1,41
+Dwin,Video Projector 15--1,num_0,RCA(Old),15,-1,48
+Dwin,Video Projector 15--1,num_1,RCA(Old),15,-1,49
+Dwin,Video Projector 15--1,num_2,RCA(Old),15,-1,50
+Dwin,Video Projector 15--1,num_3,RCA(Old),15,-1,51
+Dwin,Video Projector 15--1,num_4,RCA(Old),15,-1,52
+Dwin,Video Projector 15--1,num_5,RCA(Old),15,-1,53
+Dwin,Video Projector 15--1,num_6,RCA(Old),15,-1,54
+Dwin,Video Projector 15--1,num_7,RCA(Old),15,-1,55
+Dwin,Video Projector 15--1,num_8,RCA(Old),15,-1,56
+Dwin,Video Projector 15--1,num_9,RCA(Old),15,-1,57
+Dwin,Video Projector 15--1,up,RCA(Old),15,-1,59
+Dwin,Video Projector 15--1,ok,RCA(Old),15,-1,60
+Dwin,Video Projector 15--1,mute,RCA(Old),15,-1,63
+Dwin,Video Projector 15--1,left,RCA(Old),15,-1,100
+Dwin,Video Projector 15--1,right,RCA(Old),15,-1,101
+Dwin,Video Projector 15--1,down,RCA(Old),15,-1,141
+Dwin,Video Projector 15--1,info,RCA(Old),15,-1,142
+Epson,Projector 131-85,ok,NEC2,131,85,133
+Epson,Projector 131-85,aspect,NEC2,131,85,138
+Epson,Projector 131-85,power,NEC2,131,85,144
+Epson,Projector 131-85,menu,NEC2,131,85,154
+Epson,Projector 131-85,up,NEC2,131,85,176
+Epson,Projector 131-85,right,NEC2,131,85,177
+Epson,Projector 131-85,down,NEC2,131,85,178
+Epson,Projector 131-85,left,NEC2,131,85,179
+Epson,Video Projector 131-85,exit,NEC2,131,85,132
+Epson,Video Projector 131-85,aspect,NEC2,131,85,138
+Epson,Video Projector 131-85,power,NEC2,131,85,144
+Epson,Video Projector 131-85,menu,NEC2,131,85,154
+Faroudja,Video Projector 1--1,menu,RC5,1,-1,3
+Faroudja,Video Projector 1--1,up,RC5,1,-1,4
+Faroudja,Video Projector 1--1,right,RC5,1,-1,5
+Faroudja,Video Projector 1--1,left,RC5,1,-1,7
+Faroudja,Video Projector 1--1,num_0,RC5,1,-1,8
+Faroudja,Video Projector 1--1,num_2,RC5,1,-1,10
+Faroudja,Video Projector 1--1,num_3,RC5,1,-1,11
+Faroudja,Video Projector 1--1,num_4,RC5,1,-1,12
+Faroudja,Video Projector 1--1,num_5,RC5,1,-1,13
+Faroudja,Video Projector 1--1,num_6,RC5,1,-1,14
+Faroudja,Video Projector 1--1,num_7,RC5,1,-1,15
+Faroudja,Video Projector 1--1,num_9,RC5,1,-1,17
+Faroudja,Video Projector 1--1,aspect,RC5,1,-1,24
+Faroudja,Video Projector 1--1,power,RC5,1,-1,35
+Faroudja,Video Projector 135-78,menu,NEC1,135,78,2
+Faroudja,Video Projector 135-78,power,NEC1,135,78,13
+Faroudja,Video Projector 24--1,power,NEC1,24,-1,8
+Faroudja,Video Projector 24--1,mute,NEC1,24,-1,9
+Faroudja,Video Projector 24--1,info,NEC1,24,-1,15
+Faroudja,Video Projector 24-24,up,NEC1,24,24,176
+Faroudja,Video Projector 24-24,down,NEC1,24,24,177
+Faroudja,Video Projector 24-24,left,NEC1,24,24,178
+Faroudja,Video Projector 24-24,right,NEC1,24,24,179
+Faroudja,Video Projector 24-24,power,NEC1,24,24,192
+Faroudja,Video Projector 24-24,exit,NEC1,24,24,197
+Faroudja,Video Projector 24-24,aspect,NEC1,24,24,203
+Faroudja,Video Projector 24-24,ok,NEC1,24,24,205
+Harman Kardon,Video Projector 0--1,mute,Barco,0,-1,6
+Harman Kardon,Video Projector 1--1,num_1,Sharp,1,-1,1
+Harman Kardon,Video Projector 1--1,num_2,Sharp,1,-1,2
+Harman Kardon,Video Projector 1--1,num_3,Sharp,1,-1,3
+Harman Kardon,Video Projector 1--1,num_4,Sharp,1,-1,4
+Harman Kardon,Video Projector 1--1,num_5,Sharp,1,-1,5
+Harman Kardon,Video Projector 1--1,num_6,Sharp,1,-1,6
+Harman Kardon,Video Projector 1--1,num_7,Sharp,1,-1,7
+Harman Kardon,Video Projector 1--1,num_8,Sharp,1,-1,8
+Harman Kardon,Video Projector 1--1,num_9,Sharp,1,-1,9
+Harman Kardon,Video Projector 1--1,num_0,Sharp,1,-1,10
+Harman Kardon,Video Projector 1--1,ok,Sharp,1,-1,11
+Harman Kardon,Video Projector 1--1,mute,Sharp,1,-1,23
+Harman Kardon,Video Projector 1--1,input,Sharp,1,-1,24
+Harman Kardon,Video Projector 1--1,menu,Sharp,1,-1,27
+Harman Video,Video Projector 1--1,num_1,Sharp,1,-1,1
+Harman Video,Video Projector 1--1,num_2,Sharp,1,-1,2
+Harman Video,Video Projector 1--1,num_3,Sharp,1,-1,3
+Harman Video,Video Projector 1--1,num_4,Sharp,1,-1,4
+Harman Video,Video Projector 1--1,num_5,Sharp,1,-1,5
+Harman Video,Video Projector 1--1,num_6,Sharp,1,-1,6
+Harman Video,Video Projector 1--1,num_7,Sharp,1,-1,7
+Harman Video,Video Projector 1--1,num_8,Sharp,1,-1,8
+Harman Video,Video Projector 1--1,num_9,Sharp,1,-1,9
+Harman Video,Video Projector 1--1,num_0,Sharp,1,-1,10
+Harman Video,Video Projector 1--1,ok,Sharp,1,-1,11
+Harman Video,Video Projector 1--1,mute,Sharp,1,-1,23
+Harman Video,Video Projector 1--1,input,Sharp,1,-1,24
+Harman Video,Video Projector 1--1,menu,Sharp,1,-1,27
+Hitachi,Video Projector 135-69,power,NEC1,135,69,23
+Hitachi,Video Projector 135-69,menu,NEC1,135,69,32
+Hitachi,Video Projector 135-69,ok,NEC1,135,69,33
+Hitachi,Video Projector 135-69,up,NEC1,135,69,40
+Hitachi,Video Projector 135-69,right,NEC1,135,69,42
+Hitachi,Video Projector 135-69,down,NEC1,135,69,44
+Hitachi,Video Projector 135-69,left,NEC1,135,69,46
+Hitachi,Video Projector 135-69,sleep,NEC1,135,69,64
+Hitachi,Video Projector 135-69,vol_down,NEC1,135,69,80
+Hitachi,Video Projector 135-69,vol_up,NEC1,135,69,81
+Hitachi,Video Projector 135-69,mute,NEC1,135,69,82
+Hitachi,Video Projector 135-69,aspect,NEC1,135,69,97
+Hitachi,Video Projector 135-69,mode,NEC1,135,69,205
+Hitachi,Video Projector 80--1,mute,NEC1,80,-1,11
+InFocus,DLP Projector 15--1,subtitle,RCA,15,-1,5
+InFocus,DLP Projector 15--1,menu,RCA,15,-1,8
+InFocus,DLP Projector 15--1,power,RCA,15,-1,42
+InFocus,DLP Projector 15--1,num_0,RCA,15,-1,48
+InFocus,DLP Projector 15--1,num_1,RCA,15,-1,49
+InFocus,DLP Projector 15--1,num_2,RCA,15,-1,50
+InFocus,DLP Projector 15--1,num_3,RCA,15,-1,51
+InFocus,DLP Projector 15--1,num_4,RCA,15,-1,52
+InFocus,DLP Projector 15--1,num_5,RCA,15,-1,53
+InFocus,DLP Projector 15--1,num_6,RCA,15,-1,54
+InFocus,DLP Projector 15--1,num_7,RCA,15,-1,55
+InFocus,DLP Projector 15--1,num_8,RCA,15,-1,56
+InFocus,DLP Projector 15--1,num_9,RCA,15,-1,57
+InFocus,DLP Projector 15--1,info,RCA,15,-1,60
+InFocus,DLP Projector 15--1,mute,RCA,15,-1,63
+InFocus,DLP Projector 15--1,left,RCA,15,-1,86
+InFocus,DLP Projector 15--1,right,RCA,15,-1,87
+InFocus,DLP Projector 15--1,down,RCA,15,-1,88
+InFocus,DLP Projector 15--1,up,RCA,15,-1,89
+InFocus,DLP Projector 15--1,input,RCA,15,-1,163
+InFocus,DLP Projector 15--1,ok,RCA,15,-1,244
+InFocus,Projector 135-78,menu,NEC,135,78,2
+InFocus,Projector 135-78,up,NEC,135,78,19
+InFocus,Projector 135-78,down,NEC,135,78,20
+InFocus,Projector 135-78,power,NEC,135,78,23
+InFocus,Projector 135-78,ok,NEC,135,78,50
+InFocus,Video Projector 123-2,exit,NEC2,123,2,17
+InFocus,Video Projector 123-2,menu,NEC,123,2,18
+InFocus,Video Projector 123-2,up,NEC2,123,2,19
+InFocus,Video Projector 123-2,down,NEC,123,2,20
+InFocus,Video Projector 123-2,left,NEC,123,2,21
+InFocus,Video Projector 123-2,right,NEC,123,2,22
+InFocus,Video Projector 123-2,ok,NEC,123,2,23
+InFocus,Video Projector 123-2,power,NEC,123,2,24
+InFocus,Video Projector 131-85,power,NEC1,131,85,132
+InFocus,Video Projector 131-85,mute,NEC1,131,85,138
+InFocus,Video Projector 131-85,input,NEC1,131,85,139
+InFocus,Video Projector 135-78,mute,NEC1,135,78,0
+InFocus,Video Projector 135-78,menu,NEC1,135,78,2
+InFocus,Video Projector 135-78,power,NEC1,135,78,13
+InFocus,Video Projector 135-78,input,NEC1,135,78,16
+InFocus,Video Projector 135-78,up,NEC1,135,78,19
+InFocus,Video Projector 135-78,down,NEC1,135,78,20
+InFocus,Video Projector 135-78,ok,NEC1,135,78,50
+InFocus,Video Projector 135-78,next,NEC1,135,78,131
+InFocus,Video Projector 135-78,prev,NEC1,135,78,135
+InFocus,Video Projector 135-78,rewind,NEC1,135,78,136
+InFocus,Video Projector 135-78,pause,NEC1,135,78,139
+InFocus,Video Projector 15--1,subtitle,RCA,15,-1,5
+InFocus,Video Projector 15--1,menu,RCA,15,-1,8
+InFocus,Video Projector 15--1,power,RCA,15,-1,42
+InFocus,Video Projector 15--1,num_0,RCA,15,-1,48
+InFocus,Video Projector 15--1,num_1,RCA,15,-1,49
+InFocus,Video Projector 15--1,num_2,RCA,15,-1,50
+InFocus,Video Projector 15--1,num_3,RCA,15,-1,51
+InFocus,Video Projector 15--1,num_4,RCA,15,-1,52
+InFocus,Video Projector 15--1,num_5,RCA,15,-1,53
+InFocus,Video Projector 15--1,num_6,RCA,15,-1,54
+InFocus,Video Projector 15--1,num_7,RCA,15,-1,55
+InFocus,Video Projector 15--1,num_8,RCA,15,-1,56
+InFocus,Video Projector 15--1,num_9,RCA,15,-1,57
+InFocus,Video Projector 15--1,info,RCA,15,-1,60
+InFocus,Video Projector 15--1,mute,RCA,15,-1,63
+InFocus,Video Projector 15--1,left,RCA,15,-1,86
+InFocus,Video Projector 15--1,right,RCA,15,-1,87
+InFocus,Video Projector 15--1,down,RCA,15,-1,88
+InFocus,Video Projector 15--1,up,RCA,15,-1,89
+InFocus,Video Projector 15--1,input,RCA,15,-1,163
+InFocus,Video Projector 15--1,ok,RCA,15,-1,244
+InFocus,Video Projector 78-135,power,NEC1,78,135,23
+InFocus,Video Projector 78-135,ok,NEC1,78,135,50
+InFocus,Video Projector 80-79,power,NEC1,80,79,2
+InFocus,Video Projector 80-79,menu,NEC1,80,79,17
+InFocus,Video Projector 80-79,input,NEC1,80,79,22
+InFocus,Video Projector 80-79,ok,NEC1,80,79,23
+JVC,Projector 115--1,up,JVC,115,-1,1
+JVC,Projector 115--1,down,JVC,115,-1,2
+JVC,Projector 115--1,exit,JVC,115,-1,3
+JVC,Projector 115--1,power,JVC,115,-1,5
+JVC,Projector 115--1,menu,JVC,115,-1,46
+JVC,Projector 115--1,ok,JVC,115,-1,47
+JVC,Projector 115--1,right,JVC,115,-1,52
+JVC,Projector 115--1,left,JVC,115,-1,54
+JVC,Projector 115--1,info,JVC,115,-1,116
+JVC,Projector 115--1,aspect,JVC,115,-1,119
+JVC,Video Projector 115--1,up,JVC,115,-1,1
+JVC,Video Projector 115--1,down,JVC,115,-1,2
+JVC,Video Projector 115--1,exit,JVC,115,-1,3
+JVC,Video Projector 115--1,back,JVC,115,-1,3
+JVC,Video Projector 115--1,power,JVC,115,-1,5
+JVC,Video Projector 115--1,input,JVC,115,-1,8
+JVC,Video Projector 115--1,info,JVC,115,-1,29
+JVC,Video Projector 115--1,menu,JVC,115,-1,46
+JVC,Video Projector 115--1,ok,JVC,115,-1,47
+JVC,Video Projector 115--1,right,JVC,115,-1,52
+JVC,Video Projector 115--1,left,JVC,115,-1,54
+JVC,Video Projector 115--1,aspect,JVC,115,-1,119
+JVC,Video Projector 131-85,mute,NEC1,131,85,147
+JVC,Video Projector 131-85,menu,NEC1,131,85,154
+Knoll,Video Projector 24-233,power,NEC1,24,233,8
+Knoll,Video Projector 24-233,ok,NEC1,24,233,23
+Knoll,Video Projector 24-233,menu,NEC1,24,233,70
+Knoll,Video Projector 24-233,mute,NEC1,24,233,71
+Knoll,Video Projector 24-233,right,NEC1,24,233,92
+Knoll,Video Projector 24-233,left,NEC1,24,233,93
+Knoll,Video Projector 24-233,up,NEC1,24,233,94
+Knoll,Video Projector 24-233,down,NEC1,24,233,95
+Marantz,Projector 0--1,info,RC5,0,-1,15
+Marantz,Projector 0--1,up,RC5,0,-1,28
+Marantz,Projector 0--1,down,RC5,0,-1,29
+Marantz,Projector 0--1,right,RC5,0,-1,43
+Marantz,Projector 0--1,left,RC5,0,-1,44
+Marantz,Projector 0--1,exit,RC5,0,-1,45
+Marantz,Projector 0--1,menu,RC5,0,-1,46
+Marantz,Projector 0--1,input,RC5,0,-1,56
+Marantz,Projector 0--1,ok,RC5,0,-1,87
+Marantz,Projector 0--1,aspect,RC5,0,-1,116
+Marantz,Video Projector 0--1,info,RC5,0,-1,15
+Marantz,Video Projector 0--1,up,RC5,0,-1,28
+Marantz,Video Projector 0--1,down,RC5,0,-1,29
+Marantz,Video Projector 0--1,right,RC5,0,-1,43
+Marantz,Video Projector 0--1,left,RC5,0,-1,44
+Marantz,Video Projector 0--1,exit,RC5,0,-1,45
+Marantz,Video Projector 0--1,menu,RC5,0,-1,46
+Marantz,Video Projector 0--1,input,RC5,0,-1,56
+Marantz,Video Projector 0--1,ok,RC5,0,-1,87
+Marantz,Video Projector 0--1,aspect,RC5,0,-1,116
+Marantz,Video Projector 13--1,power,Sharp,13,-1,86
+Mitsubishi,Video Projector 71--1,num_1,Mitsubishi,71,-1,0
+Mitsubishi,Video Projector 71--1,num_9,Mitsubishi,71,-1,1
+Mitsubishi,Video Projector 71--1,num_2,Mitsubishi,71,-1,8
+Mitsubishi,Video Projector 71--1,num_0,Mitsubishi,71,-1,9
+Mitsubishi,Video Projector 71--1,num_3,Mitsubishi,71,-1,16
+Mitsubishi,Video Projector 71--1,num_4,Mitsubishi,71,-1,24
+Mitsubishi,Video Projector 71--1,info,Mitsubishi,71,-1,27
+Mitsubishi,Video Projector 71--1,num_5,Mitsubishi,71,-1,32
+Mitsubishi,Video Projector 71--1,num_6,Mitsubishi,71,-1,40
+Mitsubishi,Video Projector 71--1,num_7,Mitsubishi,71,-1,48
+Mitsubishi,Video Projector 71--1,num_8,Mitsubishi,71,-1,56
+Mitsubishi,Video Projector 71--1,power,Mitsubishi,71,-1,66
+Mitsubishi,Video Projector 71--1,ok,Mitsubishi,71,-1,187
+NEC,Video Projector 24-233,settings,NEC1,24,233,6
+NEC,Video Projector 24-233,ok,NEC1,24,233,7
+NEC,Video Projector 24-233,power,NEC1,24,233,8
+NEC,Video Projector 24-233,aspect,NEC1,24,233,10
+NEC,Video Projector 24-233,info,NEC1,24,233,22
+NEC,Video Projector 24-233,num_0,NEC1,24,233,65
+NEC,Video Projector 24-233,menu,NEC1,24,233,70
+NEC,Video Projector 24-247,info,48-NEC1,24,247,7
+NEC,Video Projector 24-247,power,NEC1,24,247,8
+NEC,Video Projector 24-247,ok,48-NEC1,24,247,23
+NEC,Video Projector 24-247,subtitle,48-NEC1,24,247,74
+Optoma,Projector 50--1,power,nec1,50,-1,2
+Optoma,Projector 50--1,mode,nec1,50,-1,5
+Optoma,Projector 50--1,menu,nec1,50,-1,14
+Optoma,Projector 50--1,ok,nec1,50,-1,15
+Optoma,Projector 50--1,left,nec1,50,-1,16
+Optoma,Projector 50--1,vol_up,nec1,50,-1,17
+Optoma,Projector 50--1,right,nec1,50,-1,18
+Optoma,Projector 50--1,vol_down,nec1,50,-1,20
+Runco,Video Projector 1--1,power,Sharp,1,-1,10
+Runco,Video Projector 1--1,up,Sharp,1,-1,17
+Runco,Video Projector 1--1,down,Sharp,1,-1,18
+Runco,Video Projector 1--1,right,Sharp,1,-1,20
+Runco,Video Projector 1--1,left,Sharp,1,-1,21
+Runco,Video Projector 1--1,menu,Sharp,1,-1,23
+Runco,Video Projector 1--1,ok,Sharp,1,-1,47
+Runco,Video Projector 24-247,info,NEC1,24,247,7
+Runco,Video Projector 24-247,power,NEC1,24,247,8
+Runco,Video Projector 24-247,ok,NEC1,24,247,23
+Runco,Video Projector 24-247,num_1,NEC2,24,247,24
+Runco,Video Projector 24-247,num_2,NEC2,24,247,25
+Runco,Video Projector 24-247,num_3,NEC2,24,247,26
+Runco,Video Projector 24-247,num_4,NEC1,24,247,27
+Runco,Video Projector 24-247,num_5,NEC1,24,247,28
+Runco,Video Projector 24-247,num_6,NEC1,24,247,29
+Runco,Video Projector 24-247,up,NEC2,24,247,92
+Runco,Video Projector 24-247,down,NEC1,24,247,93
+Runco,Video Projector 24-247,right,NEC2,24,247,94
+Runco,Video Projector 24-247,left,NEC1,24,247,95
+Runco,Video Projector 5-1,left,Zenith,5,1,6
+Runco,Video Projector 5-1,input,Zenith,5,1,13
+Runco,Video Projector 5-1,power,Zenith,5,1,14
+Runco,Video Projector 5-1,right,Zenith,5,1,15
+Runco,Video Projector 5-1,num_0,Zenith,5,1,16
+Runco,Video Projector 5-1,num_1,Zenith,5,1,17
+Runco,Video Projector 5-1,num_2,Zenith,5,1,18
+Runco,Video Projector 5-1,num_3,Zenith,5,1,19
+Runco,Video Projector 5-1,num_4,Zenith,5,1,20
+Runco,Video Projector 5-1,num_5,Zenith,5,1,21
+Runco,Video Projector 5-1,num_6,Zenith,5,1,22
+Runco,Video Projector 5-1,num_7,Zenith,5,1,23
+Runco,Video Projector 5-1,num_8,Zenith,5,1,24
+Runco,Video Projector 5-1,num_9,Zenith,5,1,25
+Runco,Video Projector 5-1,ok,Zenith,5,1,28
+Runco,Video Projector 5-1,down,Zenith,5,1,29
+Runco,Video Projector 5-1,up,Zenith,5,1,30
+Runco,Video Projector 5-1,menu,Zenith,5,1,31
+Sanyo,Video Projector 48--1,power,NEC1,48,-1,0
+Sanyo,Video Projector 48--1,mute,NEC1,48,-1,11
+Sanyo,Video Projector 48--1,mode,NEC1,48,-1,28
+Sanyo,Video Projector 48--1,menu,NEC1,48,-1,28
+Sanyo,Video Projector 48--1,aspect,NEC1,48,-1,70
+Sharp,Video Projector 13--1,input,Sharp,13,-1,19
+Sharp,Video Projector 13--1,power,Sharp,13,-1,22
+Sharp,Video Projector 13--1,mute,Sharp,13,-1,23
+Sharp,Video Projector 13--1,info,Sharp,13,-1,57
+Sharp,Video Projector 13--1,ok,Sharp,13,-1,87
+Sharp,Video Projector 13--1,menu,Sharp,13,-1,196
+Sony,Video Projector 26-42,num_1,Sony20,26,42,81
+Sony,Video Projector 26-42,num_2,Sony20,26,42,82
+Sony,Video Projector 26-42,num_3,Sony20,26,42,83
+Sony,Video Projector 26-42,num_4,Sony20,26,42,84
+Sony,Video Projector 26-42,num_5,Sony20,26,42,85
+Sony,Video Projector 26-42,num_6,Sony20,26,42,86
+Sony,Video Projector 26-42,aspect,Sony20,26,42,107
+Sony,Video Projector 84--1,num_1,Sony15,84,-1,10
+Sony,Video Projector 84--1,num_2,Sony15,84,-1,11
+Sony,Video Projector 84--1,num_3,Sony15,84,-1,12
+Sony,Video Projector 84--1,num_4,Sony15,84,-1,13
+Sony,Video Projector 84--1,num_5,Sony15,84,-1,14
+Sony,Video Projector 84--1,num_6,Sony15,84,-1,15
+Sony,Video Projector 84--1,num_7,Sony15,84,-1,16
+Sony,Video Projector 84--1,num_8,Sony15,84,-1,17
+Sony,Video Projector 84--1,power,Sony15,84,-1,21
+Sony,Video Projector 84--1,menu,Sony15,84,-1,41
+Sony,Video Projector 84--1,right,Sony15,84,-1,51
+Sony,Video Projector 84--1,left,Sony15,84,-1,52
+Sony,Video Projector 84--1,up,Sony15,84,-1,53
+Sony,Video Projector 84--1,down,Sony15,84,-1,54
+Sony,Video Projector 84--1,input,Sony15,84,-1,87
+Sony,Video Projector 84--1,ok,Sony15,84,-1,90
+Sony,Video Projector 84--1,num_0,Sony15,84,-1,96
+Sony,Video Projector 84--1,num_9,Sony15,84,-1,105
+Vidikron,Video Projector 0--1,mute,RC5,0,-1,13
+Vidikron,Video Projector 0--1,input,RC5,0,-1,56
+Vidikron,Video Projector 0--1,info,RC5,0,-1,57
+Yamaha,Projector 209--1,aspect,NEC1,209,-1,35
+Yamaha,Projector 209--1,power,NEC1,209,-1,96
+Yamaha,Projector 209--1,up,NEC1,209,-1,108
+Yamaha,Projector 209--1,down,NEC1,209,-1,109
+Yamaha,Projector 209--1,left,NEC1,209,-1,110
+Yamaha,Projector 209--1,right,NEC1,209,-1,111
+Yamaha,Projector 209--1,ok,NEC1,209,-1,112
+Yamaha,Projector 209--1,menu,NEC1,209,-1,211
+Yamaha,Projector 209--1,input,NEC1,209,-1,214
+Yamaha,Projector 240--1,power,Proton,240,-1,65
+Yamaha,Projector 240--1,right,Proton,240,-1,129
+Yamaha,Projector 240--1,up,Proton,240,-1,130
+Yamaha,Projector 240--1,down,Proton,240,-1,131
+Yamaha,Projector 240--1,menu,Proton,240,-1,134
+Yamaha,Sound Projector 120--1,num_0,NEC1,120,-1,16
+Yamaha,Sound Projector 120--1,num_1,NEC1,120,-1,17
+Yamaha,Sound Projector 120--1,num_2,NEC1,120,-1,18
+Yamaha,Sound Projector 120--1,num_3,NEC1,120,-1,19
+Yamaha,Sound Projector 120--1,num_4,NEC1,120,-1,20
+Yamaha,Sound Projector 120--1,num_5,NEC1,120,-1,21
+Yamaha,Sound Projector 120--1,num_6,NEC1,120,-1,22
+Yamaha,Sound Projector 120--1,num_7,NEC1,120,-1,23
+Yamaha,Sound Projector 120--1,num_8,NEC1,120,-1,24
+Yamaha,Sound Projector 120--1,num_9,NEC1,120,-1,25
+Yamaha,Sound Projector 120--1,vol_up,NEC1,120,-1,30
+Yamaha,Sound Projector 120--1,vol_down,NEC1,120,-1,31
+Yamaha,Sound Projector 120--1,info,NEC1,120,-1,78
+Yamaha,Sound Projector 120--1,sleep,NEC1,120,-1,79
+Yamaha,Sound Projector 120--1,power,NEC1,120,-1,126
+Yamaha,Sound Projector 120--1,up,NEC1,120,-1,142
+Yamaha,Sound Projector 120--1,down,NEC1,120,-1,143
+Yamaha,Sound Projector 120--1,menu,NEC1,120,-1,157
+Yamaha,Sound Projector 120--1,right,NEC1,120,-1,158
+Yamaha,Sound Projector 120--1,left,NEC1,120,-1,159
+Yamaha,Sound Projector 120--1,back,NEC1,120,-1,192
+Yamaha,Video Projector 209--1,power,NEC1,209,-1,194
+Yamaha,Video Projector 209--1,up,NEC1,209,-1,204
+Yamaha,Video Projector 209--1,down,NEC1,209,-1,205
+Yamaha,Video Projector 209--1,menu,NEC1,209,-1,211
+Yamaha,Video Projector 209--1,aspect,NEC1,209,-1,234
+Zenith,Video Projector 5-1,left,Zenith,5,1,6
+Zenith,Video Projector 5-1,right,Zenith,5,1,15
+Zenith,Video Projector 5-1,down,Zenith,5,1,29
+Zenith,Video Projector 5-1,up,Zenith,5,1,30
+Zenith,Video Projector 6-0,settings,Zenith,6,0,9
+Zenith,Video Projector 6-0,power,Zenith,6,0,29

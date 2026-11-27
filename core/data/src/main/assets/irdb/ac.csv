@@ -1,0 +1,11 @@
+brand,model,button,protocol,device,subdevice,function
+Fedders,Air Conditioner 32--1,power,NEC1,32,-1,2
+Fedders,Air Conditioner 32--1,mode,NEC1,32,-1,9
+Fedders,Air Conditioner 32--1,sleep,NEC1,32,-1,25
+Fedders,Air Conditioner 32--1,fan,NEC1,32,-1,26
+Friedrich,Air Conditioner 1--1,power,RC5,1,-1,0
+Friedrich,Air Conditioner 1--1,fan,RC5,1,-1,10
+Friedrich,Air Conditioner 16--1,power,Fujitsu,16,-1,2
+Samsung,Air Conditioner 1-8,sleep,Samsung20,1,8,39
+Samsung,Air Conditioner 1-8,fan,Samsung20,1,8,52
+Samsung,Air Conditioner 1-8,power,Samsung20,1,8,63

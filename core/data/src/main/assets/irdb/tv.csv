@@ -1,0 +1,2522 @@
+brand,model,button,protocol,device,subdevice,function
+ADLER,TV 2--1,up,NEC1,2,-1,0
+ADLER,TV 2--1,down,NEC1,2,-1,1
+ADLER,TV 2--1,right,NEC1,2,-1,2
+ADLER,TV 2--1,left,NEC1,2,-1,3
+ADLER,TV 2--1,menu,NEC1,2,-1,4
+ADLER,TV 2--1,num_8,NEC1,2,-1,6
+ADLER,TV 2--1,mute,NEC1,2,-1,7
+ADLER,TV 2--1,power,NEC1,2,-1,10
+ADLER,TV 2--1,input,NEC1,2,-1,12
+ADLER,TV 2--1,num_1,NEC1,2,-1,17
+ADLER,TV 2--1,num_2,NEC1,2,-1,18
+ADLER,TV 2--1,num_3,NEC1,2,-1,19
+ADLER,TV 2--1,num_5,NEC1,2,-1,20
+ADLER,TV 2--1,num_6,NEC1,2,-1,21
+ADLER,TV 2--1,num_7,NEC1,2,-1,22
+ADLER,TV 2--1,num_9,NEC1,2,-1,23
+ADLER,TV 2--1,num_0,NEC1,2,-1,24
+ADLER,TV 2--1,exit,NEC1,2,-1,27
+ADLER,TV 2--1,ok,NEC1,2,-1,31
+ADLER,TV 2--1,guide,NEC1,2,-1,48
+ADLER,TV 2--1,play,NEC1,2,-1,52
+ADLER,TV 2--1,pause,NEC1,2,-1,53
+ADLER,TV 2--1,stop,NEC1,2,-1,56
+ADLER,TV 2--1,info,NEC1,2,-1,64
+ADLER,TV 2--1,settings,NEC1,2,-1,70
+ADLER,TV 2--1,text,NEC1,2,-1,72
+ADLER,TV 2--1,num_4,NEC1,2,-1,75
+ADLER,TV 2--1,sleep,NEC1,2,-1,98
+ADS,TV_Instant 2--1,stop,NEC,2,-1,7
+ADS,TV_Instant 2--1,ch_down,NEC,2,-1,8
+ADS,TV_Instant 2--1,ch_up,NEC,2,-1,11
+ADS,TV_Instant 2--1,ok,NEC,2,-1,14
+ADS,TV_Instant 2--1,up,NEC,2,-1,15
+ADS,TV_Instant 2--1,vol_up,NEC,2,-1,21
+ADS,TV_Instant 2--1,left,NEC,2,-1,22
+ADS,TV_Instant 2--1,info,NEC,2,-1,23
+ADS,TV_Instant 2--1,vol_down,NEC,2,-1,28
+ADS,TV_Instant 2--1,right,NEC,2,-1,30
+ADS,TV_Instant 2--1,menu,NEC,2,-1,31
+ADS,TV_Instant 2--1,play,NEC,2,-1,68
+ADS,TV_Instant 2--1,down,NEC,2,-1,70
+ADS,TV_Instant 2--1,num_8,NEC,2,-1,76
+ADS,TV_Instant 2--1,num_0,NEC,2,-1,77
+ADS,TV_Instant 2--1,num_5,NEC,2,-1,78
+ADS,TV_Instant 2--1,num_2,NEC,2,-1,79
+ADS,TV_Instant 2--1,ff,NEC,2,-1,80
+ADS,TV_Instant 2--1,next,NEC,2,-1,81
+ADS,TV_Instant 2--1,exit,NEC,2,-1,82
+ADS,TV_Instant 2--1,num_3,NEC,2,-1,83
+ADS,TV_Instant 2--1,num_7,NEC,2,-1,84
+ADS,TV_Instant 2--1,num_4,NEC,2,-1,86
+ADS,TV_Instant 2--1,num_1,NEC,2,-1,87
+ADS,TV_Instant 2--1,rewind,NEC,2,-1,88
+ADS,TV_Instant 2--1,prev,NEC,2,-1,89
+ADS,TV_Instant 2--1,power,NEC,2,-1,91
+ADS,TV_Instant 2--1,num_9,NEC,2,-1,92
+ADS,TV_Instant 2--1,num_6,NEC,2,-1,94
+ADS,TV_Instant 2--1,mute,NEC,2,-1,95
+ANITECH,TV 0--1,power,RC5,0,-1,12
+ANITECH,TV 0--1,mute,RC5,0,-1,13
+ANITECH,TV 0--1,info,RC5,0,-1,15
+ANITECH,TV 0--1,vol_up,RC5,0,-1,16
+ANITECH,TV 0--1,vol_down,RC5,0,-1,17
+ANITECH,TV 0--1,ch_up,RC5,0,-1,32
+ANITECH,TV 0--1,ch_down,RC5,0,-1,33
+ANITECH,TV 0--1,sleep,RC5,0,-1,38
+AOC,TV 0-189,power,NEC,0,189,1
+AOC,TV 0-189,mute,NEC,0,189,4
+AOC,TV 0-189,menu,NEC,0,189,10
+AOC,TV 0-189,right,NEC,0,189,12
+AOC,TV 0-189,left,NEC,0,189,16
+AOC,TV 0-189,sleep,NEC,0,189,19
+AOC,TV 0-189,num_1,NEC,0,189,21
+AOC,TV 0-189,num_2,NEC,0,189,22
+AOC,TV 0-189,num_3,NEC,0,189,23
+AOC,TV 0-189,up,NEC,0,189,24
+AOC,TV 0-189,num_4,NEC,0,189,25
+AOC,TV 0-189,num_5,NEC,0,189,26
+AOC,TV 0-189,num_6,NEC,0,189,27
+AOC,TV 0-189,down,NEC,0,189,28
+AOC,TV 0-189,num_7,NEC,0,189,29
+AOC,TV 0-189,num_8,NEC,0,189,30
+AOC,TV 0-189,num_9,NEC,0,189,31
+AOC,TV 0-189,info,NEC,0,189,64
+AOC,TV 0-189,num_0,NEC,0,189,65
+AOC,TV 0-189,last_ch,NEC,0,189,68
+Akai,Unknown_TV 0--1,subtitle,RC5,0,-1,10
+Akai,Unknown_TV 0--1,stop,RC5,0,-1,12
+Akai,Unknown_TV 0--1,num_0,RC5,0,-1,16
+Akai,Unknown_TV 0--1,num_1,RC5,0,-1,17
+Akai,Unknown_TV 0--1,num_2,RC5,0,-1,18
+Akai,Unknown_TV 0--1,num_3,RC5,0,-1,19
+Akai,Unknown_TV 0--1,num_4,RC5,0,-1,20
+Akai,Unknown_TV 0--1,num_5,RC5,0,-1,21
+Akai,Unknown_TV 0--1,num_6,RC5,0,-1,22
+Akai,Unknown_TV 0--1,num_7,RC5,0,-1,23
+Akai,Unknown_TV 0--1,num_8,RC5,0,-1,24
+Akai,Unknown_TV 0--1,num_9,RC5,0,-1,25
+Akai,Unknown_TV 0--1,down,RC5,0,-1,27
+Akai,Unknown_TV 0--1,up,RC5,0,-1,28
+Akai,Unknown_TV 0--1,power,RC5,0,-1,32
+Akai,Unknown_TV 0--1,right,RC5,0,-1,36
+Akai,Unknown_TV 0--1,left,RC5,0,-1,37
+Akai,Unknown_TV 0--1,ok,RC5,0,-1,40
+Akai,Unknown_TV 0--1,menu,RC5,0,-1,41
+Akai,Unknown_TV 0--1,mute,RC5,0,-1,43
+Akai,Unknown_TV 0--1,text,RC5,0,-1,49
+Apple,Apple TV 238-135,menu,Apple,238,135,1
+Apple,Apple TV 238-135,play,Apple,238,135,2
+Apple,Apple TV 238-135,pause,Apple,238,135,2
+Apple,Apple TV 238-135,power,Apple,238,135,2
+Apple,Apple TV 238-135,ok,Apple,238,135,2
+Apple,Apple TV 238-135,stop,Apple,238,135,2
+Apple,Apple TV 238-135,ff,Apple,238,135,3
+Apple,Apple TV 238-135,right,Apple,238,135,3
+Apple,Apple TV 238-135,left,Apple,238,135,4
+Apple,Apple TV 238-135,rewind,Apple,238,135,4
+Apple,Apple TV 238-135,up,Apple,238,135,5
+Apple,Apple TV 238-135,down,Apple,238,135,6
+Asus,Unknown_TVBox 134-107,num_0,NEC,134,107,0
+Asus,Unknown_TVBox 134-107,num_1,NEC,134,107,1
+Asus,Unknown_TVBox 134-107,num_2,NEC,134,107,2
+Asus,Unknown_TVBox 134-107,num_3,NEC,134,107,3
+Asus,Unknown_TVBox 134-107,num_4,NEC,134,107,4
+Asus,Unknown_TVBox 134-107,num_5,NEC,134,107,5
+Asus,Unknown_TVBox 134-107,num_6,NEC,134,107,6
+Asus,Unknown_TVBox 134-107,num_7,NEC,134,107,7
+Asus,Unknown_TVBox 134-107,num_8,NEC,134,107,8
+Asus,Unknown_TVBox 134-107,num_9,NEC,134,107,9
+Asus,Unknown_TVBox 134-107,ok,NEC,134,107,10
+Asus,Unknown_TVBox 134-107,ch_up,NEC,134,107,12
+Asus,Unknown_TVBox 134-107,ch_down,NEC,134,107,13
+Asus,Unknown_TVBox 134-107,vol_up,NEC,134,107,14
+Asus,Unknown_TVBox 134-107,vol_down,NEC,134,107,15
+Asus,Unknown_TVBox 134-107,mute,NEC,134,107,17
+Asus,Unknown_TVBox 134-107,power,NEC,134,107,18
+Asus,Unknown_TVBox 134-107,menu,NEC,134,107,19
+Asus,Unknown_TVBox 134-107,up,NEC,134,107,20
+Asus,Unknown_TVBox 134-107,down,NEC,134,107,21
+Asus,Unknown_TVBox 134-107,left,NEC,134,107,22
+Asus,Unknown_TVBox 134-107,right,NEC,134,107,23
+Asus,Unknown_TVBox 134-107,subtitle,NEC,134,107,24
+Asus,Unknown_TVBox 134-107,info,NEC,134,107,26
+Avermedia,Unknown_AVerTV5 0-237,num_1,NEC,0,237,1
+Avermedia,Unknown_AVerTV5 0-237,num_2,NEC,0,237,2
+Avermedia,Unknown_AVerTV5 0-237,num_3,NEC,0,237,3
+Avermedia,Unknown_AVerTV5 0-237,num_4,NEC,0,237,4
+Avermedia,Unknown_AVerTV5 0-237,num_5,NEC,0,237,5
+Avermedia,Unknown_AVerTV5 0-237,num_6,NEC,0,237,6
+Avermedia,Unknown_AVerTV5 0-237,num_7,NEC,0,237,7
+Avermedia,Unknown_AVerTV5 0-237,num_8,NEC,0,237,8
+Avermedia,Unknown_AVerTV5 0-237,num_9,NEC,0,237,9
+Avermedia,Unknown_AVerTV5 0-237,num_0,NEC,0,237,10
+Avermedia,Unknown_AVerTV5 0-237,sleep,NEC,0,237,12
+Avermedia,Unknown_AVerTV5 0-237,menu,NEC,0,237,16
+Avermedia,Unknown_AVerTV5 0-237,power,NEC,0,237,18
+Avermedia,Unknown_AVerTV5 0-237,prev,NEC,0,237,19
+Avermedia,Unknown_AVerTV5 0-237,text,NEC,0,237,20
+Avermedia,Unknown_AVerTV5 0-237,info,NEC,0,237,22
+Avermedia,Unknown_AVerTV5 0-237,mute,NEC,0,237,24
+Avermedia,Unknown_AVerTV5 0-237,vol_up,NEC,0,237,26
+Avermedia,Unknown_AVerTV5 0-237,ch_up,NEC,0,237,27
+Avermedia,Unknown_AVerTV5 0-237,vol_down,NEC,0,237,30
+Avermedia,Unknown_AVerTV5 0-237,ch_down,NEC,0,237,31
+Beko,Unknown_TV 0--1,subtitle,RC5,0,-1,10
+Beko,Unknown_TV 0--1,stop,RC5,0,-1,12
+Beko,Unknown_TV 0--1,num_0,RC5,0,-1,16
+Beko,Unknown_TV 0--1,num_1,RC5,0,-1,17
+Beko,Unknown_TV 0--1,num_2,RC5,0,-1,18
+Beko,Unknown_TV 0--1,num_3,RC5,0,-1,19
+Beko,Unknown_TV 0--1,num_4,RC5,0,-1,20
+Beko,Unknown_TV 0--1,num_5,RC5,0,-1,21
+Beko,Unknown_TV 0--1,num_6,RC5,0,-1,22
+Beko,Unknown_TV 0--1,num_7,RC5,0,-1,23
+Beko,Unknown_TV 0--1,num_8,RC5,0,-1,24
+Beko,Unknown_TV 0--1,num_9,RC5,0,-1,25
+Beko,Unknown_TV 0--1,power,RC5,0,-1,32
+Beko,Unknown_TV 0--1,vol_up,RC5,0,-1,36
+Beko,Unknown_TV 0--1,ok,RC5,0,-1,40
+Beko,Unknown_TV 0--1,menu,RC5,0,-1,41
+Beko,Unknown_TV 0--1,mute,RC5,0,-1,43
+Beko,Unknown_TV 0--1,text,RC5,0,-1,49
+ByDesign,LCD 71--1,power,JVC{2},71,-1,2
+ByDesign,LCD 71--1,ok,JVC{2},71,-1,4
+ByDesign,LCD 71--1,up,JVC{2},71,-1,10
+ByDesign,LCD 71--1,down,JVC{2},71,-1,18
+ByDesign,LCD 71--1,right,JVC{2},71,-1,34
+ByDesign,LCD 71--1,left,JVC{2},71,-1,42
+ByDesign,LCD 71--1,input,JVC{2},71,-1,58
+CIS BOX,HDTV ALL 1--1,guide,Sony12,1,-1,14
+CIS BOX,HDTV ALL 1--1,power,Sony12,1,-1,46
+CIS BOX,HDTV ALL 1--1,info,Sony12,1,-1,58
+CIS BOX,HDTV ALL 1--1,back,Sony12,1,-1,101
+CIS BOX,HDTV ALL 151--1,aspect,Sony15,151,-1,77
+CIS BOX,HDTV ALL 164--1,subtitle,Sony15,164,-1,16
+CIS BOX,HDTV ALL 26-26,num_1,Sony20,26,26,0
+CIS BOX,HDTV ALL 26-26,num_2,Sony20,26,26,1
+CIS BOX,HDTV ALL 26-26,num_3,Sony20,26,26,2
+CIS BOX,HDTV ALL 26-26,num_4,Sony20,26,26,3
+CIS BOX,HDTV ALL 26-26,num_5,Sony20,26,26,4
+CIS BOX,HDTV ALL 26-26,num_6,Sony20,26,26,5
+CIS BOX,HDTV ALL 26-26,num_7,Sony20,26,26,6
+CIS BOX,HDTV ALL 26-26,num_8,Sony20,26,26,7
+CIS BOX,HDTV ALL 26-26,num_9,Sony20,26,26,8
+CIS BOX,HDTV ALL 26-26,num_0,Sony20,26,26,15
+CIS BOX,Plasma 1--1,num_1,Sony12,1,-1,0
+CIS BOX,Plasma 1--1,num_2,Sony12,1,-1,1
+CIS BOX,Plasma 1--1,num_3,Sony12,1,-1,2
+CIS BOX,Plasma 1--1,num_4,Sony12,1,-1,3
+CIS BOX,Plasma 1--1,num_5,Sony12,1,-1,4
+CIS BOX,Plasma 1--1,num_6,Sony12,1,-1,5
+CIS BOX,Plasma 1--1,num_7,Sony12,1,-1,6
+CIS BOX,Plasma 1--1,num_8,Sony12,1,-1,7
+CIS BOX,Plasma 1--1,num_9,Sony12,1,-1,8
+CIS BOX,Plasma 1--1,num_0,Sony12,1,-1,15
+CIS BOX,Plasma 1--1,mute,Sony12,1,-1,20
+CIS BOX,Plasma 1--1,info,Sony12,1,-1,58
+CIS BOX,Plasma 1--1,menu,Sony12,1,-1,96
+CIS BOX,Plasma 1--1,ok,Sony12,1,-1,101
+CIS BOX,Plasma 164--1,aspect,Sony15,164,-1,61
+CIS BOX,TV 1--1,guide,Sony12,1,-1,14
+CIS BOX,TV 1--1,vol_up,Sony12,1,-1,18
+CIS BOX,TV 1--1,info,Sony12,1,-1,58
+CIS BOX,TV 1--1,exit,Sony12,1,-1,99
+CIS BOX,TV 26-26,num_1,Sony20,26,26,0
+CIS BOX,TV 26-26,num_2,Sony20,26,26,1
+CIS BOX,TV 26-26,num_3,Sony20,26,26,2
+CIS BOX,TV 26-26,num_4,Sony20,26,26,3
+CIS BOX,TV 26-26,num_5,Sony20,26,26,4
+CIS BOX,TV 26-26,num_6,Sony20,26,26,5
+CIS BOX,TV 26-26,num_7,Sony20,26,26,6
+CIS BOX,TV 26-26,num_8,Sony20,26,26,7
+CIS BOX,TV 26-26,num_9,Sony20,26,26,8
+CIS BOX,TV 26-26,num_0,Sony20,26,26,15
+CIS BOX,TV 84--1,right,Sony15,84,-1,51
+CIS BOX,TV 84--1,left,Sony15,84,-1,52
+CIS BOX,TV 84--1,up,Sony15,84,-1,53
+CIS BOX,TV 84--1,down,Sony15,84,-1,54
+Cce,Unknown_TV-CCE 4--1,ch_up,NEC,4,-1,0
+Cce,Unknown_TV-CCE 4--1,ch_down,NEC,4,-1,1
+Cce,Unknown_TV-CCE 4--1,vol_up,NEC,4,-1,2
+Cce,Unknown_TV-CCE 4--1,vol_down,NEC,4,-1,3
+Cce,Unknown_TV-CCE 4--1,right,NEC,4,-1,6
+Cce,Unknown_TV-CCE 4--1,left,NEC,4,-1,7
+Cce,Unknown_TV-CCE 4--1,power,NEC,4,-1,8
+Cce,Unknown_TV-CCE 4--1,mute,NEC,4,-1,9
+Cce,Unknown_TV-CCE 4--1,sleep,NEC,4,-1,14
+Cce,Unknown_TV-CCE 4--1,num_0,NEC,4,-1,16
+Cce,Unknown_TV-CCE 4--1,num_1,NEC,4,-1,17
+Cce,Unknown_TV-CCE 4--1,num_2,NEC,4,-1,18
+Cce,Unknown_TV-CCE 4--1,num_3,NEC,4,-1,19
+Cce,Unknown_TV-CCE 4--1,num_4,NEC,4,-1,20
+Cce,Unknown_TV-CCE 4--1,num_5,NEC,4,-1,21
+Cce,Unknown_TV-CCE 4--1,num_6,NEC,4,-1,22
+Cce,Unknown_TV-CCE 4--1,num_7,NEC,4,-1,23
+Cce,Unknown_TV-CCE 4--1,num_8,NEC,4,-1,24
+Cce,Unknown_TV-CCE 4--1,num_9,NEC,4,-1,25
+Cce,Unknown_TV-CCE 4--1,up,NEC,4,-1,64
+Cce,Unknown_TV-CCE 4--1,down,NEC,4,-1,65
+Cce,Unknown_TV-CCE 4--1,settings,NEC,4,-1,67
+Cce,Unknown_TV-CCE 4--1,ok,NEC,4,-1,68
+Coby,TV 0-127,num_8,NEC1,0,127,2
+Coby,TV 0-127,num_2,NEC1,0,127,6
+Coby,TV 0-127,num_5,NEC1,0,127,7
+Coby,TV 0-127,power,NEC1,0,127,10
+Coby,TV 0-127,mode,NEC1,0,127,11
+Coby,TV 0-127,num_1,NEC1,0,127,14
+Coby,TV 0-127,num_3,NEC1,0,127,15
+Coby,TV 0-127,num_4,NEC1,0,127,18
+Coby,TV 0-127,num_6,NEC1,0,127,19
+Coby,TV 0-127,num_7,NEC1,0,127,22
+Coby,TV 0-127,num_9,NEC1,0,127,23
+Coby,TV 0-127,num_0,NEC1,0,127,26
+Coby,TV 0-127,back,NEC1,0,127,27
+Coby,TV 0-127,mute,NEC1,0,127,76
+Coby,TV 0-127,guide,NEC1,0,127,79
+Coby,TV 0-127,info,NEC1,0,127,80
+Coby,TV 0-127,exit,NEC1,0,127,84
+Coby,TV 0-127,subtitle,NEC1,0,127,85
+Coby,TV 0-127,down,NEC1,0,127,86
+Coby,TV 0-127,sleep,NEC1,0,127,87
+Coby,TV 0-127,right,NEC1,0,127,88
+Coby,TV 0-127,menu,NEC1,0,127,89
+Coby,TV 0-127,ok,NEC1,0,127,90
+Coby,TV 0-127,left,NEC1,0,127,91
+Coby,TV 0-127,up,NEC1,0,127,94
+Commodore,Unknown_cdtv 0--1,num_1,RCA-38(Old),0,-1,1
+Commodore,Unknown_cdtv 0--1,right,RCA-38(Old),0,-1,4
+Commodore,Unknown_cdtv 0--1,num_7,RCA-38(Old),0,-1,5
+Commodore,Unknown_cdtv 0--1,vol_up,RCA-38(Old),0,-1,6
+Commodore,Unknown_cdtv 0--1,left,RCA-38(Old),0,-1,8
+Commodore,Unknown_cdtv 0--1,num_4,RCA-38(Old),0,-1,9
+Commodore,Unknown_cdtv 0--1,play,RCA-38(Old),0,-1,10
+Commodore,Unknown_cdtv 0--1,down,RCA-38(Old),0,-1,16
+Commodore,Unknown_cdtv 0--1,num_3,RCA-38(Old),0,-1,17
+Commodore,Unknown_cdtv 0--1,power,RCA-38(Old),0,-1,18
+Commodore,Unknown_cdtv 0--1,num_9,RCA-38(Old),0,-1,21
+Commodore,Unknown_cdtv 0--1,num_6,RCA-38(Old),0,-1,25
+Commodore,Unknown_cdtv 0--1,ff,RCA-38(Old),0,-1,26
+Commodore,Unknown_cdtv 0--1,up,RCA-38(Old),0,-1,32
+Commodore,Unknown_cdtv 0--1,num_2,RCA-38(Old),0,-1,33
+Commodore,Unknown_cdtv 0--1,num_8,RCA-38(Old),0,-1,37
+Commodore,Unknown_cdtv 0--1,num_5,RCA-38(Old),0,-1,41
+Commodore,Unknown_cdtv 0--1,stop,RCA-38(Old),0,-1,42
+Commodore,Unknown_cdtv 0--1,rewind,RCA-38(Old),0,-1,50
+Commodore,Unknown_cdtv 0--1,ok,RCA-38(Old),0,-1,53
+Commodore,Unknown_cdtv 0--1,num_0,RCA-38(Old),0,-1,57
+Commodore,Unknown_cdtv 0--1,vol_down,RCA-38(Old),0,-1,58
+Curtis Electronics,Unknown_TV 0--1,num_0,RC5,0,-1,0
+Curtis Electronics,Unknown_TV 0--1,num_1,RC5,0,-1,1
+Curtis Electronics,Unknown_TV 0--1,num_2,RC5,0,-1,2
+Curtis Electronics,Unknown_TV 0--1,num_3,RC5,0,-1,3
+Curtis Electronics,Unknown_TV 0--1,num_4,RC5,0,-1,4
+Curtis Electronics,Unknown_TV 0--1,num_5,RC5,0,-1,5
+Curtis Electronics,Unknown_TV 0--1,num_6,RC5,0,-1,6
+Curtis Electronics,Unknown_TV 0--1,num_7,RC5,0,-1,7
+Curtis Electronics,Unknown_TV 0--1,num_8,RC5,0,-1,8
+Curtis Electronics,Unknown_TV 0--1,num_9,RC5,0,-1,9
+Curtis Electronics,Unknown_TV 0--1,power,RC5,0,-1,12
+Curtis Electronics,Unknown_TV 0--1,mute,RC5,0,-1,13
+Curtis Electronics,Unknown_TV 0--1,right,RC5,0,-1,16
+Curtis Electronics,Unknown_TV 0--1,left,RC5,0,-1,17
+Curtis Electronics,Unknown_TV 0--1,up,RC5,0,-1,20
+Curtis Electronics,Unknown_TV 0--1,down,RC5,0,-1,21
+Curtis Electronics,Unknown_TV 0--1,ok,RC5,0,-1,32
+Curtis Electronics,Unknown_TV 0--1,input,RC5,0,-1,56
+Curtis Electronics,Unknown_TV 0--1,text,RC5,0,-1,60
+Dell,TV 0-28,power,MCE,0,28,1
+Dell,TV 0-28,ch_up,MCE,0,28,2
+Dell,TV 0-28,vol_up,MCE,0,28,5
+Dell,TV 0-28,ok,MCE,0,28,6
+Dell,TV 0-28,menu,MCE,0,28,8
+Dell,TV 0-28,mute,MCE,0,28,9
+Dell,TV 0-28,sleep,MCE,0,28,11
+Dell,TV 0-28,guide,MCE,0,28,33
+Dell,TV 0-28,info,MCE,0,28,34
+Dell,TV 0-28,num_0,MCE,0,28,48
+Dell,TV 0-28,num_1,MCE,0,28,49
+Dell,TV 0-28,num_2,MCE,0,28,50
+Dell,TV 0-28,num_3,MCE,0,28,51
+Dell,TV 0-28,num_4,MCE,0,28,52
+Dell,TV 0-28,num_5,MCE,0,28,53
+Dell,TV 0-28,num_6,MCE,0,28,54
+Dell,TV 0-28,num_7,MCE,0,28,55
+Dell,TV 0-28,num_8,MCE,0,28,56
+Dell,TV 0-28,num_9,MCE,0,28,57
+Dell,TV 0-28,up,MCE,0,28,96
+Dell,TV 0-28,left,MCE,0,28,98
+Dell,TV 0-28,right,MCE,0,28,99
+Digital Stream,HDTV Tuner 4-2,power,NEC1,4,2,0
+Digital Stream,HDTV Tuner 4-2,mute,NEC1,4,2,1
+Digital Stream,HDTV Tuner 4-2,num_1,NEC1,4,2,2
+Digital Stream,HDTV Tuner 4-2,num_2,NEC1,4,2,3
+Digital Stream,HDTV Tuner 4-2,num_3,NEC1,4,2,4
+Digital Stream,HDTV Tuner 4-2,num_4,NEC1,4,2,5
+Digital Stream,HDTV Tuner 4-2,num_5,NEC1,4,2,6
+Digital Stream,HDTV Tuner 4-2,num_6,NEC1,4,2,7
+Digital Stream,HDTV Tuner 4-2,num_7,NEC1,4,2,8
+Digital Stream,HDTV Tuner 4-2,num_8,NEC1,4,2,9
+Digital Stream,HDTV Tuner 4-2,num_9,NEC1,4,2,10
+Digital Stream,HDTV Tuner 4-2,subtitle,NEC1,4,2,11
+Digital Stream,HDTV Tuner 4-2,num_0,NEC1,4,2,12
+Digital Stream,HDTV Tuner 4-2,aspect,NEC1,4,2,14
+Digital Stream,HDTV Tuner 4-2,info,NEC1,4,2,16
+Digital Stream,HDTV Tuner 4-2,last_ch,NEC1,4,2,17
+Digital Stream,HDTV Tuner 4-2,settings,NEC1,4,2,18
+Digital Stream,HDTV Tuner 4-2,left,NEC1,4,2,21
+Digital Stream,HDTV Tuner 4-2,right,NEC1,4,2,23
+Digital Stream,HDTV Tuner 4-2,back,NEC1,4,2,26
+Digital Stream,HDTV Tuner 4-2,menu,NEC1,4,2,27
+Digital Stream,HDTV Tuner 4-2,sleep,NEC1,4,2,30
+Digital Stream,HDTV Tuner 4-2,exit,NEC1,4,2,65
+DigitalView,HDTV Tuner 128--1,power,NEC1,128,-1,1
+DigitalView,HDTV Tuner 128--1,num_3,NEC1,128,-1,2
+DigitalView,HDTV Tuner 128--1,num_2,NEC1,128,-1,3
+DigitalView,HDTV Tuner 128--1,num_1,NEC1,128,-1,4
+DigitalView,HDTV Tuner 128--1,num_4,NEC1,128,-1,5
+DigitalView,HDTV Tuner 128--1,num_5,NEC1,128,-1,6
+DigitalView,HDTV Tuner 128--1,num_6,NEC1,128,-1,7
+DigitalView,HDTV Tuner 128--1,num_9,NEC1,128,-1,8
+DigitalView,HDTV Tuner 128--1,num_8,NEC1,128,-1,9
+DigitalView,HDTV Tuner 128--1,num_7,NEC1,128,-1,10
+DigitalView,HDTV Tuner 128--1,num_0,NEC1,128,-1,12
+DigitalView,HDTV Tuner 128--1,menu,NEC1,128,-1,17
+DigitalView,HDTV Tuner 128--1,up,NEC1,128,-1,18
+DigitalView,HDTV Tuner 128--1,guide,NEC1,128,-1,19
+DigitalView,HDTV Tuner 128--1,right,NEC1,128,-1,20
+DigitalView,HDTV Tuner 128--1,ok,NEC1,128,-1,21
+DigitalView,HDTV Tuner 128--1,left,NEC1,128,-1,22
+DigitalView,HDTV Tuner 128--1,mute,NEC1,128,-1,23
+DigitalView,HDTV Tuner 128--1,down,NEC1,128,-1,24
+DigitalView,HDTV Tuner 128--1,exit,NEC1,128,-1,25
+DigitalView,HDTV Tuner 128--1,info,NEC1,128,-1,26
+DirecTV,HDTV Tuner 12--1,num_1,DirecTV,12,-1,1
+DirecTV,HDTV Tuner 12--1,num_2,DirecTV,12,-1,2
+DirecTV,HDTV Tuner 12--1,num_3,DirecTV,12,-1,3
+DirecTV,HDTV Tuner 12--1,num_4,DirecTV,12,-1,4
+DirecTV,HDTV Tuner 12--1,num_5,DirecTV,12,-1,5
+DirecTV,HDTV Tuner 12--1,num_6,DirecTV,12,-1,6
+DirecTV,HDTV Tuner 12--1,num_7,DirecTV,12,-1,7
+DirecTV,HDTV Tuner 12--1,num_8,DirecTV,12,-1,8
+DirecTV,HDTV Tuner 12--1,num_9,DirecTV,12,-1,9
+DirecTV,HDTV Tuner 12--1,power,DirecTV,12,-1,16
+DirecTV,HDTV Tuner 12--1,num_0,DirecTV,12,-1,17
+DirecTV,HDTV Tuner 12--1,ok,DirecTV,12,-1,19
+DirecTV,HDTV Tuner 12--1,menu,DirecTV,12,-1,32
+DirecTV,HDTV Tuner 12--1,up,DirecTV,12,-1,33
+DirecTV,HDTV Tuner 12--1,down,DirecTV,12,-1,34
+DirecTV,HDTV Tuner 12--1,left,DirecTV,12,-1,35
+DirecTV,HDTV Tuner 12--1,right,DirecTV,12,-1,36
+DirecTV,HDTV Tuner 12--1,exit,DirecTV,12,-1,38
+DirecTV,HDTV Tuner 12--1,back,DirecTV,12,-1,39
+DirecTV,HDTV Tuner 12--1,guide,DirecTV,12,-1,40
+DirecTV,HDTV Tuner 12--1,info,DirecTV,12,-1,46
+DirecTV,HDTV Tuner 12--1,mute,DirecTV,12,-1,91
+Durabrand,Unknown_PTV141 128-99,num_1,NEC,128,99,0
+Durabrand,Unknown_PTV141 128-99,num_2,NEC,128,99,1
+Durabrand,Unknown_PTV141 128-99,num_3,NEC,128,99,2
+Durabrand,Unknown_PTV141 128-99,num_4,NEC,128,99,3
+Durabrand,Unknown_PTV141 128-99,num_5,NEC,128,99,4
+Durabrand,Unknown_PTV141 128-99,num_6,NEC,128,99,5
+Durabrand,Unknown_PTV141 128-99,num_7,NEC,128,99,6
+Durabrand,Unknown_PTV141 128-99,num_8,NEC,128,99,7
+Durabrand,Unknown_PTV141 128-99,num_9,NEC,128,99,8
+Durabrand,Unknown_PTV141 128-99,num_0,NEC,128,99,9
+Durabrand,Unknown_PTV141 128-99,ch_up,NEC,128,99,10
+Durabrand,Unknown_PTV141 128-99,ch_down,NEC,128,99,11
+Durabrand,Unknown_PTV141 128-99,vol_up,NEC,128,99,12
+Durabrand,Unknown_PTV141 128-99,vol_down,NEC,128,99,13
+Durabrand,Unknown_PTV141 128-99,mute,NEC,128,99,14
+Durabrand,Unknown_PTV141 128-99,power,NEC,128,99,15
+Durabrand,Unknown_PTV141 128-99,info,NEC,128,99,16
+Durabrand,Unknown_PTV141 128-99,sleep,NEC,128,99,19
+Durabrand,Unknown_PTV141 128-99,menu,NEC,128,99,26
+Durabrand,Unknown_PTV141 128-99,next,NEC,128,99,30
+Durabrand,Unknown_PTV141 128-99,ok,NEC,128,99,85
+Dwin,Plasma 15--1,menu,RCA(Old),15,-1,115
+Dwin,Plasma 15--1,exit,RCA(Old),15,-1,116
+Dwin,Plasma 15--1,power,RCA(Old),15,-1,117
+Dwin,Plasma 15--1,up,RCA(Old),15,-1,135
+Dwin,Plasma 15--1,left,RCA(Old),15,-1,138
+Dwin,Plasma 15--1,right,RCA(Old),15,-1,139
+Dwin,Plasma 15--1,down,RCA(Old),15,-1,141
+Dwin,Plasma 15--1,info,RCA(Old),15,-1,142
+Dwin,TV 15--1,menu,RCA(Old),15,-1,115
+Dwin,TV 15--1,exit,RCA(Old),15,-1,116
+Dwin,TV 15--1,power,RCA(Old),15,-1,117
+Dwin,TV 15--1,up,RCA(Old),15,-1,135
+Dwin,TV 15--1,ok,RCA(Old),15,-1,136
+Dwin,TV 15--1,left,RCA(Old),15,-1,138
+Dwin,TV 15--1,right,RCA(Old),15,-1,139
+Dwin,TV 15--1,info,RCA(Old),15,-1,142
+Dwin,TV 15--1,guide,RCA(Old),15,-1,143
+Emerson,TV 0--1,num_1,NEC1,0,-1,5
+Emerson,TV 0--1,num_0,NEC1,0,-1,6
+Emerson,TV 0--1,ch_down,NEC1,0,-1,7
+Emerson,TV 0--1,num_7,NEC1,0,-1,8
+Emerson,TV 0--1,num_8,NEC1,0,-1,9
+Emerson,TV 0--1,num_9,NEC1,0,-1,10
+Emerson,TV 0--1,ch_up,NEC1,0,-1,11
+Emerson,TV 0--1,num_4,NEC1,0,-1,12
+Emerson,TV 0--1,num_5,NEC1,0,-1,13
+Emerson,TV 0--1,num_6,NEC1,0,-1,14
+Emerson,TV 0--1,vol_down,NEC1,0,-1,15
+Emerson,TV 0--1,num_2,NEC1,0,-1,17
+Emerson,TV 0--1,num_3,NEC1,0,-1,18
+Emerson,TV 0--1,vol_up,NEC1,0,-1,19
+Emerson,TV 0--1,sleep,NEC1,0,-1,24
+Emerson,TV 0--1,power,NEC1,0,-1,31
+Emerson,TV 135-34,rewind,NEC1,135,34,82
+Emerson,TV 135-34,ff,NEC1,135,34,83
+Emerson,TV 135-34,pause,NEC1,135,34,91
+Emerson,TV 135-34,mode,NEC1,135,34,92
+Emerson,TV 135-34,play,NEC1,135,34,94
+Emerson,TV 135-34,stop,NEC1,135,34,96
+Emerson,TV 135-34,ok,NEC1,135,34,114
+Emerson,TV 135-34,back,NEC1,135,34,115
+Emerson,TV 135-34,subtitle,NEC1,135,34,122
+Emerson,TV 135-34,right,NEC1,135,34,198
+Emerson,TV 135-34,left,NEC1,135,34,199
+Emerson,TV 135-34,ch_down,NEC1,135,34,200
+Emerson,TV 135-34,sleep,NEC1,135,34,203
+Emerson,TV 135-34,info,NEC1,135,34,207
+Emerson,TV 135-34,ch_up,NEC1,135,34,208
+Emerson,TV 135-34,num_1,NEC1,135,34,223
+Emerson,TV 135-34,power,NEC1,135,34,224
+Emerson,TV 135-34,num_2,NEC1,135,34,225
+Emerson,TV 135-34,num_3,NEC1,135,34,226
+Emerson,TV 135-34,num_4,NEC1,135,34,227
+Emerson,TV 135-34,num_5,NEC1,135,34,228
+Emerson,TV 135-34,num_6,NEC1,135,34,229
+Emerson,TV 135-34,num_7,NEC1,135,34,230
+Emerson,TV 135-34,num_8,NEC1,135,34,231
+Emerson,TV 135-34,num_9,NEC1,135,34,232
+Emerson,TV 135-34,num_0,NEC1,135,34,233
+Emerson,TV 135-34,settings,NEC1,135,34,239
+Emerson,TV 135-34,vol_up,NEC1,135,34,240
+Emerson,TV 135-34,vol_down,NEC1,135,34,241
+Emerson,TV 135-34,mute,NEC1,135,34,243
+Emerson,TV 135-34,up,NEC1,135,34,246
+Emerson,TV 135-34,down,NEC1,135,34,247
+Emerson,Unknown_emersontv 22-22,num_1,NECx1,22,22,0
+Emerson,Unknown_emersontv 22-22,num_2,NECx1,22,22,1
+Emerson,Unknown_emersontv 22-22,num_3,NECx1,22,22,2
+Emerson,Unknown_emersontv 22-22,num_4,NECx1,22,22,3
+Emerson,Unknown_emersontv 22-22,num_5,NECx1,22,22,4
+Emerson,Unknown_emersontv 22-22,num_6,NECx1,22,22,5
+Emerson,Unknown_emersontv 22-22,num_7,NECx1,22,22,6
+Emerson,Unknown_emersontv 22-22,num_8,NECx1,22,22,7
+Emerson,Unknown_emersontv 22-22,num_9,NECx1,22,22,8
+Emerson,Unknown_emersontv 22-22,num_0,NECx1,22,22,9
+Emerson,Unknown_emersontv 22-22,ch_up,NECx1,22,22,10
+Emerson,Unknown_emersontv 22-22,ch_down,NECx1,22,22,11
+Emerson,Unknown_emersontv 22-22,vol_up,NECx1,22,22,12
+Emerson,Unknown_emersontv 22-22,vol_down,NECx1,22,22,13
+Emerson,Unknown_emersontv 22-22,mute,NECx1,22,22,14
+Emerson,Unknown_emersontv 22-22,power,NECx1,22,22,15
+Emerson,Unknown_emersontv 22-22,sleep,NECx1,22,22,19
+Emerson,Unknown_emersontv 22-22,ok,NECx1,22,22,22
+Fast,TVS 28--1,mute,RC5,28,-1,13
+Fisher,TV 56--1,num_2,NEC1,56,-1,2
+Fisher,TV 56--1,num_3,NEC,56,-1,3
+Fisher,TV 56--1,num_4,NEC1,56,-1,4
+Fisher,TV 56--1,num_5,NEC1,56,-1,5
+Fisher,TV 56--1,num_6,NEC1,56,-1,6
+Fisher,TV 56--1,num_7,NEC2,56,-1,7
+Fisher,TV 56--1,num_8,NEC1,56,-1,8
+Fisher,TV 56--1,num_9,NEC1,56,-1,9
+Fisher,TV 56--1,sleep,NEC1,56,-1,13
+Fisher,TV 56--1,power,NEC2,56,-1,18
+Fisher,TV 56--1,mute,NEC1,56,-1,24
+Fujitsu,Plasma 132--1,power,Fujitsu,132,-1,0
+Fujitsu,Plasma 132--1,mode,Fujitsu,132,-1,3
+Fujitsu,Plasma 132--1,vol_up,Fujitsu,132,-1,32
+Fujitsu,Plasma 132--1,vol_down,Fujitsu,132,-1,33
+Fujitsu,Plasma 132--1,left,Fujitsu,132,-1,62
+Fujitsu,Plasma 132--1,right,Fujitsu,132,-1,63
+Fujitsu,Plasma 132--1,menu,Fujitsu,132,-1,64
+Fujitsu,Plasma 132--1,up,Fujitsu,132,-1,65
+Fujitsu,Plasma 132--1,down,Fujitsu,132,-1,66
+Fujitsu,Plasma 132--1,ok,Fujitsu,132,-1,91
+Fujitsu,Plasma 132-138,power,Fujitsu,132,138,0
+Fujitsu,Plasma 132-138,info,Fujitsu,132,138,8
+Fujitsu,Plasma 132-138,aspect,Fujitsu,132,138,18
+Fujitsu,Plasma 132-138,left,Fujitsu,132,138,32
+Fujitsu,Plasma 132-138,right,Fujitsu,132,138,33
+Fujitsu,Plasma 132-138,menu,Fujitsu,132,138,34
+Fujitsu,Plasma 132-138,up,Fujitsu,132,138,35
+Fujitsu,Plasma 132-138,down,Fujitsu,132,138,36
+Fujitsu,Plasma 132-138,ok,Fujitsu,132,138,38
+Fujitsu,Plasma 132-138,sleep,Fujitsu,132,138,65
+Fujitsu,Plasma 132-138,mode,Fujitsu,132,138,68
+Fujitsu,Plasma 132-139,power,Fujitsu,132,139,0
+Fujitsu,Plasma 132-140,vol_up,Fujitsu,132,140,16
+Fujitsu,Plasma 132-140,mute,Fujitsu,132,140,18
+Fujitsu,Plasma 132-141,num_1,Fujitsu,132,141,64
+Fujitsu,Plasma 132-141,num_2,Fujitsu,132,141,65
+Fujitsu,Plasma 132-141,num_3,Fujitsu,132,141,66
+Fujitsu,Plasma 132-141,num_4,Fujitsu,132,141,67
+Fujitsu,Plasma 132-141,num_5,Fujitsu,132,141,68
+Fujitsu,Plasma 132-141,num_6,Fujitsu,132,141,69
+Fujitsu,Plasma 132-141,num_7,Fujitsu,132,141,70
+Fujitsu,Plasma 132-141,num_8,Fujitsu,132,141,71
+Fujitsu,Plasma 132-141,num_9,Fujitsu,132,141,72
+Fujitsu,Plasma 132-141,num_0,Fujitsu,132,141,74
+Fujitsu,Plasma 132-141,info,Fujitsu,132,141,91
+Fujitsu,Plasma 132-141,guide,Fujitsu,132,141,92
+Fujitsu,Plasma 132-141,subtitle,Fujitsu,132,141,93
+Fujitsu,TV 132--1,power,Fujitsu,132,-1,1
+Fujitsu,TV 132--1,vol_up,Fujitsu,132,-1,32
+Fujitsu,TV 132--1,vol_down,Fujitsu,132,-1,33
+Fujitsu,TV 132--1,left,Fujitsu,132,-1,62
+Fujitsu,TV 132--1,right,Fujitsu,132,-1,63
+Fujitsu,TV 132--1,menu,Fujitsu,132,-1,64
+Fujitsu,TV 132--1,up,Fujitsu,132,-1,65
+Fujitsu,TV 132--1,down,Fujitsu,132,-1,66
+GE,TV 15--1,menu,RCA,15,-1,8
+GE,TV 15--1,power,RCA-38,15,-1,42
+GE,TV 15--1,num_0,RCA-38,15,-1,48
+GE,TV 15--1,num_1,RCA-38,15,-1,49
+GE,TV 15--1,num_2,RCA-38,15,-1,50
+GE,TV 15--1,num_3,RCA-38,15,-1,51
+GE,TV 15--1,num_4,RCA-38,15,-1,52
+GE,TV 15--1,num_5,RCA-38,15,-1,53
+GE,TV 15--1,num_6,RCA-38,15,-1,54
+GE,TV 15--1,num_7,RCA-38,15,-1,55
+GE,TV 15--1,num_8,RCA-38,15,-1,56
+GE,TV 15--1,num_9,RCA-38,15,-1,57
+GE,TV 15--1,info,RCA-38,15,-1,60
+GE,TV 15--1,mute,RCA-38,15,-1,63
+GE,TV 15--1,input,RCA,15,-1,163
+General Electric,TV 15--1,menu,RCA,15,-1,8
+General Electric,TV 15--1,power,RCA,15,-1,42
+General Electric,TV 15--1,num_0,RCA,15,-1,48
+General Electric,TV 15--1,num_1,RCA,15,-1,49
+General Electric,TV 15--1,num_2,RCA,15,-1,50
+General Electric,TV 15--1,num_3,RCA,15,-1,51
+General Electric,TV 15--1,num_4,RCA,15,-1,52
+General Electric,TV 15--1,num_5,RCA,15,-1,53
+General Electric,TV 15--1,num_6,RCA,15,-1,54
+General Electric,TV 15--1,num_7,RCA,15,-1,55
+General Electric,TV 15--1,num_8,RCA,15,-1,56
+General Electric,TV 15--1,num_9,RCA,15,-1,57
+General Electric,TV 15--1,info,RCA,15,-1,60
+General Electric,TV 15--1,mute,RCA,15,-1,63
+General Electric,TV 15--1,input,RCA,15,-1,163
+Generic,LED_TV 0-191,power,NEC1,0,191,0
+Generic,LED_TV 0-191,mute,NEC1,0,191,1
+Generic,LED_TV 0-191,num_1,NEC1,0,191,2
+Generic,LED_TV 0-191,num_2,NEC1,0,191,3
+Generic,LED_TV 0-191,num_3,NEC1,0,191,4
+Generic,LED_TV 0-191,num_4,NEC1,0,191,5
+Generic,LED_TV 0-191,num_5,NEC1,0,191,6
+Generic,LED_TV 0-191,num_6,NEC1,0,191,7
+Generic,LED_TV 0-191,num_7,NEC1,0,191,8
+Generic,LED_TV 0-191,num_8,NEC1,0,191,9
+Generic,LED_TV 0-191,num_9,NEC1,0,191,10
+Generic,LED_TV 0-191,num_0,NEC1,0,191,12
+Generic,LED_TV 0-191,sleep,NEC1,0,191,67
+Generic,LED_TV 0-191,up,NEC1,0,191,19
+Generic,LED_TV 0-191,left,NEC1,0,191,17
+Generic,LED_TV 0-191,right,NEC1,0,191,18
+Generic,LED_TV 0-191,down,NEC1,0,191,20
+Generic,LED_TV 0-191,ok,NEC1,0,191,16
+Generic,LED_TV 0-191,menu,NEC1,0,191,22
+Generic,LED_TV 0-191,exit,NEC1,0,191,21
+Generic,LED_TV 0-191,input,NEC1,0,191,15
+Generic,LED_TV 0-191,aspect,NEC1,0,191,68
+Generic,LED_TV 0-191,settings,NEC1,0,191,76
+Generic,LED_TV 0-191,rewind,NEC1,0,191,86
+Generic,LED_TV 0-191,ff,NEC1,0,191,87
+Generic,LED_TV 0-191,prev,NEC1,0,191,84
+Generic,LED_TV 0-191,play,NEC1,0,191,81
+Generic,LED_TV 0-191,stop,NEC1,0,191,82
+Gericom,Plasma 3--1,num_7,NEC2,3,-1,0
+Gericom,Plasma 3--1,mute,NEC2,3,-1,3
+Gericom,Plasma 3--1,ok,NEC2,3,-1,4
+Gericom,Plasma 3--1,info,NEC2,3,-1,6
+Gericom,Plasma 3--1,sleep,NEC2,3,-1,11
+Gericom,Plasma 3--1,power,NEC2,3,-1,17
+Gericom,Plasma 3--1,input,NEC2,3,-1,19
+Gericom,Plasma 3--1,num_5,NEC2,3,-1,20
+Gericom,Plasma 3--1,num_4,NEC2,3,-1,21
+Gericom,Plasma 3--1,exit,NEC2,3,-1,22
+Gericom,Plasma 3--1,guide,NEC2,3,-1,24
+Gericom,Plasma 3--1,last_ch,NEC2,3,-1,26
+Gericom,Plasma 3--1,num_9,NEC2,3,-1,27
+Gericom,Plasma 3--1,num_2,NEC2,3,-1,28
+Gericom,Plasma 3--1,num_1,NEC2,3,-1,29
+Gericom,Plasma 3--1,num_0,NEC2,3,-1,30
+Gericom,Plasma 3--1,num_8,NEC2,3,-1,31
+Gericom,Plasma 3--1,menu,NEC2,3,-1,67
+Gericom,Plasma 3--1,num_6,NEC2,3,-1,69
+Gericom,Plasma 3--1,num_3,NEC2,3,-1,70
+Gigabyte,Unknown_TV 134-107,ch_up,NEC,134,107,1
+Gigabyte,Unknown_TV 134-107,power,NEC,134,107,2
+Gigabyte,Unknown_TV 134-107,vol_down,NEC,134,107,4
+Gigabyte,Unknown_TV 134-107,mute,NEC,134,107,5
+Gigabyte,Unknown_TV 134-107,ch_down,NEC,134,107,6
+Gigabyte,Unknown_TV 134-107,vol_up,NEC,134,107,7
+Gigabyte,Unknown_TV 134-107,num_2,NEC,134,107,10
+Gigabyte,Unknown_TV 134-107,num_3,NEC,134,107,12
+Gigabyte,Unknown_TV 134-107,down,NEC,134,107,13
+Gigabyte,Unknown_TV 134-107,back,NEC,134,107,14
+Gigabyte,Unknown_TV 134-107,guide,NEC,134,107,18
+Gigabyte,Unknown_TV 134-107,num_1,NEC,134,107,23
+Gigabyte,Unknown_TV 134-107,num_0,NEC,134,107,24
+Gigabyte,Unknown_TV 134-107,last_ch,NEC,134,107,25
+Gigabyte,Unknown_TV 134-107,right,NEC,134,107,26
+Gigabyte,Unknown_TV 134-107,left,NEC,134,107,27
+Gigabyte,Unknown_TV 134-107,num_4,NEC,134,107,84
+Gigabyte,Unknown_TV 134-107,num_5,NEC,134,107,85
+Gigabyte,Unknown_TV 134-107,num_6,NEC,134,107,86
+Gigabyte,Unknown_TV 134-107,num_7,NEC,134,107,87
+Gigabyte,Unknown_TV 134-107,num_8,NEC,134,107,88
+Gigabyte,Unknown_TV 134-107,num_9,NEC,134,107,89
+Gigabyte,Unknown_TV 134-107,ok,NEC,134,107,90
+Gigabyte,Unknown_TV 134-107,up,NEC,134,107,91
+Grundig,TV 0--1,ok,Blaupunkt,0,-1,0
+Grundig,TV 0--1,mute,Blaupunkt,0,-1,1
+Grundig,TV 0--1,power,Blaupunkt,0,-1,2
+Grundig,TV 0--1,num_0,Blaupunkt,0,-1,16
+Grundig,TV 0--1,num_1,Blaupunkt,0,-1,17
+Grundig,TV 0--1,num_2,Blaupunkt,0,-1,18
+Grundig,TV 0--1,num_3,Blaupunkt,0,-1,19
+Grundig,TV 0--1,num_4,Blaupunkt,0,-1,20
+Grundig,TV 0--1,num_5,Blaupunkt,0,-1,21
+Grundig,TV 0--1,num_6,Blaupunkt,0,-1,22
+Grundig,TV 0--1,num_7,Blaupunkt,0,-1,23
+Grundig,TV 0--1,num_8,Blaupunkt,0,-1,24
+Grundig,TV 0--1,num_9,Blaupunkt,0,-1,25
+Grundig,TV 0--1,text,Blaupunkt,0,-1,48
+Hauppauge,Unknown_WinTV-HVR 4-15,num_0,MCE,4,15,0
+Hauppauge,Unknown_WinTV-HVR 4-15,num_1,MCE,4,15,1
+Hauppauge,Unknown_WinTV-HVR 4-15,num_2,MCE,4,15,2
+Hauppauge,Unknown_WinTV-HVR 4-15,num_3,MCE,4,15,3
+Hauppauge,Unknown_WinTV-HVR 4-15,num_4,MCE,4,15,4
+Hauppauge,Unknown_WinTV-HVR 4-15,num_5,MCE,4,15,5
+Hauppauge,Unknown_WinTV-HVR 4-15,num_6,MCE,4,15,6
+Hauppauge,Unknown_WinTV-HVR 4-15,num_7,MCE,4,15,7
+Hauppauge,Unknown_WinTV-HVR 4-15,num_8,MCE,4,15,8
+Hauppauge,Unknown_WinTV-HVR 4-15,num_9,MCE,4,15,9
+Hauppauge,Unknown_WinTV-HVR 4-15,ok,MCE,4,15,11
+Hauppauge,Unknown_WinTV-HVR 4-15,power,MCE,4,15,12
+Hauppauge,Unknown_WinTV-HVR 4-15,info,MCE,4,15,15
+Hauppauge,Unknown_WinTV-HVR 4-15,vol_up,MCE,4,15,16
+Hauppauge,Unknown_WinTV-HVR 4-15,vol_down,MCE,4,15,17
+Hauppauge,Unknown_WinTV-HVR 4-15,ch_up,MCE,4,15,18
+Hauppauge,Unknown_WinTV-HVR 4-15,ch_down,MCE,4,15,19
+Hauppauge,Unknown_WinTV-HVR 4-15,rewind,MCE,4,15,21
+Hauppauge,Unknown_WinTV-HVR 4-15,play,MCE,4,15,22
+Hauppauge,Unknown_WinTV-HVR 4-15,pause,MCE,4,15,24
+Hauppauge,Unknown_WinTV-HVR 4-15,stop,MCE,4,15,25
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_0,RC5,29,-1,0
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_1,RC5,29,-1,1
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_2,RC5,29,-1,2
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_3,RC5,29,-1,3
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_4,RC5,29,-1,4
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_5,RC5,29,-1,5
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_6,RC5,29,-1,6
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_7,RC5,29,-1,7
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_8,RC5,29,-1,8
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,num_9,RC5,29,-1,9
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,text,RC5,29,-1,10
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,menu,RC5,29,-1,13
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,mute,RC5,29,-1,15
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,vol_up,RC5,29,-1,16
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,vol_down,RC5,29,-1,17
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,ch_down,RC5,29,-1,18
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,up,RC5,29,-1,20
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,down,RC5,29,-1,21
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,left,RC5,29,-1,22
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,right,RC5,29,-1,23
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,ff,RC5,29,-1,30
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,back,RC5,29,-1,31
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,ch_up,RC5,29,-1,32
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,rewind,RC5,29,-1,36
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,ok,RC5,29,-1,37
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,pause,RC5,29,-1,48
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,play,RC5,29,-1,53
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,stop,RC5,29,-1,54
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,home,RC5,29,-1,59
+Hauppauge,Unknown_WinTV-HVR-950Q 29--1,power,RC5,29,-1,61
+Hewlett Packard,Plasma 18-17,num_0,MCE,18,17,0
+Hewlett Packard,Plasma 18-17,num_1,MCE,18,17,1
+Hewlett Packard,Plasma 18-17,num_2,MCE,18,17,2
+Hewlett Packard,Plasma 18-17,num_3,MCE,18,17,3
+Hewlett Packard,Plasma 18-17,num_4,MCE,18,17,4
+Hewlett Packard,Plasma 18-17,num_5,MCE,18,17,5
+Hewlett Packard,Plasma 18-17,num_6,MCE,18,17,6
+Hewlett Packard,Plasma 18-17,num_7,MCE,18,17,7
+Hewlett Packard,Plasma 18-17,num_8,MCE,18,17,8
+Hewlett Packard,Plasma 18-17,num_9,MCE,18,17,9
+Hewlett Packard,Plasma 18-17,power,MCE,18,17,12
+Hewlett Packard,Plasma 18-17,mute,MCE,18,17,13
+Hewlett Packard,Plasma 18-17,menu,MCE,18,17,84
+Hewlett Packard,Plasma 18-17,exit,MCE,18,17,85
+Hewlett Packard,Plasma 18-17,up,MCE,18,17,88
+Hewlett Packard,Plasma 18-17,down,MCE,18,17,89
+Hewlett Packard,Plasma 18-17,left,MCE,18,17,90
+Hewlett Packard,Plasma 18-17,right,MCE,18,17,91
+Hewlett Packard,Plasma 18-17,input,MCE,18,17,139
+Hewlett Packard,Plasma 18-17,sleep,MCE,18,17,168
+Hewlett Packard,Plasma 18-17,aspect,MCE,18,17,169
+Hewlett Packard,Plasma 18-17,back,MCE,18,17,215
+Hewlett Packard,Plasma 18-17,last_ch,MCE,18,17,220
+Hewlett Packard,Plasma 2-17,power,MCE,2,17,0
+Hewlett Packard,TV 18-17,num_0,MCE,18,17,0
+Hewlett Packard,TV 18-17,num_1,MCE,18,17,1
+Hewlett Packard,TV 18-17,num_2,MCE,18,17,2
+Hewlett Packard,TV 18-17,num_3,MCE,18,17,3
+Hewlett Packard,TV 18-17,num_4,MCE,18,17,4
+Hewlett Packard,TV 18-17,num_5,MCE,18,17,5
+Hewlett Packard,TV 18-17,num_6,MCE,18,17,6
+Hewlett Packard,TV 18-17,num_7,MCE,18,17,7
+Hewlett Packard,TV 18-17,num_8,MCE,18,17,8
+Hewlett Packard,TV 18-17,num_9,MCE,18,17,9
+Hewlett Packard,TV 18-17,power,MCE,18,17,12
+Hewlett Packard,TV 18-17,mute,MCE,18,17,13
+Hewlett Packard,TV 18-17,menu,MCE,18,17,84
+Hewlett Packard,TV 18-17,exit,MCE,18,17,85
+Hewlett Packard,TV 18-17,up,MCE,18,17,88
+Hewlett Packard,TV 18-17,down,MCE,18,17,89
+Hewlett Packard,TV 18-17,left,MCE,18,17,90
+Hewlett Packard,TV 18-17,right,MCE,18,17,91
+Hewlett Packard,TV 18-17,input,MCE,18,17,139
+Hewlett Packard,TV 18-17,sleep,MCE,18,17,168
+Hewlett Packard,TV 18-17,aspect,MCE,18,17,169
+Hewlett Packard,TV 18-17,back,MCE,18,17,215
+Hewlett Packard,TV 18-17,last_ch,MCE,18,17,220
+Hewlett Packard,TV 2-17,power,MCE,2,17,0
+Hitachi,Plasma 80--1,power,NEC1,80,-1,62
+Hitachi,Plasma 80-173,power,NEC1,80,173,0
+Hitachi,Plasma 80-173,mute,NEC1,80,173,5
+Hitachi,Plasma 80-173,last_ch,NEC1,80,173,7
+Hitachi,Plasma 80-173,menu,NEC1,80,173,19
+Hitachi,Plasma 80-173,up,NEC1,80,173,20
+Hitachi,Plasma 80-173,right,NEC1,80,173,22
+Hitachi,Plasma 80-173,left,NEC1,80,173,23
+Hitachi,Plasma 80-173,ok,NEC1,80,173,24
+Hitachi,Plasma 80-173,back,NEC1,80,173,26
+Hitachi,TV 12-251,input,NEC1,12,251,129
+Hitachi,TV 12-251,num_0,NEC1,12,251,132
+Hitachi,TV 12-251,num_1,NEC1,12,251,133
+Hitachi,TV 12-251,num_2,NEC1,12,251,134
+Hitachi,TV 12-251,num_3,NEC1,12,251,135
+Hitachi,TV 12-251,num_4,NEC1,12,251,136
+Hitachi,TV 12-251,num_5,NEC1,12,251,137
+Hitachi,TV 12-251,num_6,NEC1,12,251,138
+Hitachi,TV 12-251,num_7,NEC1,12,251,139
+Hitachi,TV 12-251,num_8,NEC1,12,251,140
+Hitachi,TV 12-251,num_9,NEC1,12,251,141
+Hitachi,TV 12-251,exit,NEC1,12,251,143
+Hitachi,TV 12-251,down,NEC1,12,251,144
+Hitachi,TV 12-251,guide,NEC1,12,251,146
+Hitachi,TV 12-251,info,NEC1,12,251,147
+Hitachi,TV 12-251,left,NEC1,12,251,148
+Hitachi,TV 12-251,power,NEC1,12,251,149
+Hitachi,TV 12-251,right,NEC1,12,251,151
+Hitachi,TV 12-251,up,NEC1,12,251,153
+Hitachi,TV 12-251,menu,NEC1,12,251,240
+Hitachi,TV 80--1,num_8,NEC1,80,-1,4
+Hitachi,TV 80--1,num_9,NEC1,80,-1,5
+Hitachi,TV 80--1,ok,NEC1,80,-1,6
+Hitachi,TV 80--1,input,NEC1,80,-1,9
+Hitachi,TV 80--1,aspect,NEC1,80,-1,9
+Hitachi,TV 80--1,last_ch,NEC1,80,-1,10
+Hitachi,TV 80--1,mute,NEC1,80,-1,11
+Hitachi,TV 80--1,num_0,NEC1,80,-1,12
+Hitachi,TV 80--1,num_1,NEC1,80,-1,13
+Hitachi,TV 80--1,num_2,NEC1,80,-1,14
+Hitachi,TV 80--1,num_3,NEC1,80,-1,15
+Hitachi,TV 80--1,info,NEC1,80,-1,16
+Hitachi,TV 80--1,sleep,NEC1,80,-1,17
+Hitachi,TV 80--1,vol_up,NEC1,80,-1,18
+Hitachi,TV 80--1,vol_down,NEC1,80,-1,21
+Hitachi,TV 80--1,power,NEC1,80,-1,23
+Hitachi,TV 80--1,ch_down,NEC1,80,-1,24
+Hitachi,TV 80--1,down,NEC1,80,-1,24
+Hitachi,TV 80--1,ch_up,NEC1,80,-1,25
+Hitachi,TV 80--1,up,NEC1,80,-1,25
+Hitachi,TV 80--1,num_4,NEC1,80,-1,28
+Hitachi,TV 80--1,num_5,NEC1,80,-1,29
+Hitachi,TV 80--1,num_6,NEC1,80,-1,30
+Hitachi,TV 80--1,num_7,NEC1,80,-1,31
+Hitachi,TV 80--1,guide,NEC1,80,-1,53
+Hitachi,TV 80--1,mode,NEC1,80,-1,60
+Hitachi,TV 80--1,rewind,NEC1,80,-1,69
+Hitachi,TV 80--1,play,NEC1,80,-1,70
+Hitachi,TV 80--1,ff,NEC1,80,-1,71
+Hitachi,TV 80--1,menu,NEC1,80,-1,83
+Hitachi,TV 80--1,pause,NEC1,80,-1,97
+Hitachi,TV 80--1,exit,NEC1,80,-1,100
+Hitachi,TV 80--1,right,NEC1,80,-1,114
+Hitachi,TV 80--1,left,NEC1,80,-1,115
+Hitachi,TV 80-173,power,NEC1,80,173,1
+Hitachi,TV 80-173,last_ch,NEC1,80,173,7
+Hitachi,TV 80-173,menu,NEC1,80,173,19
+Hitachi,TV 80-173,up,NEC1,80,173,20
+Hitachi,TV 80-173,right,NEC1,80,173,22
+Hitachi,TV 80-173,left,NEC1,80,173,23
+Hitachi,TV 80-173,ok,NEC1,80,173,24
+Hitachi,TV 80-173,back,NEC1,80,173,26
+Hitachi,TV 96--1,stop,NEC1,96,-1,11
+Hitachi,TV 96--1,guide,NEC1,96,-1,64
+Hitachi,Unknown_HFTV 71--1,num_1,Mitsubishi,71,-1,0
+Hitachi,Unknown_HFTV 71--1,num_9,Mitsubishi,71,-1,1
+Hitachi,Unknown_HFTV 71--1,power,Mitsubishi,71,-1,2
+Hitachi,Unknown_HFTV 71--1,num_2,Mitsubishi,71,-1,8
+Hitachi,Unknown_HFTV 71--1,num_0,Mitsubishi,71,-1,9
+Hitachi,Unknown_HFTV 71--1,ch_up,Mitsubishi,71,-1,10
+Hitachi,Unknown_HFTV 71--1,num_3,Mitsubishi,71,-1,16
+Hitachi,Unknown_HFTV 71--1,ch_down,Mitsubishi,71,-1,18
+Hitachi,Unknown_HFTV 71--1,num_4,Mitsubishi,71,-1,24
+Hitachi,Unknown_HFTV 71--1,sleep,Mitsubishi,71,-1,31
+Hitachi,Unknown_HFTV 71--1,num_5,Mitsubishi,71,-1,32
+Hitachi,Unknown_HFTV 71--1,vol_up,Mitsubishi,71,-1,34
+Hitachi,Unknown_HFTV 71--1,num_6,Mitsubishi,71,-1,40
+Hitachi,Unknown_HFTV 71--1,vol_down,Mitsubishi,71,-1,42
+Hitachi,Unknown_HFTV 71--1,num_7,Mitsubishi,71,-1,48
+Hitachi,Unknown_HFTV 71--1,mute,Mitsubishi,71,-1,50
+Hitachi,Unknown_HFTV 71--1,num_8,Mitsubishi,71,-1,56
+Humax,HDTV Tuner 0-16,power,NEC1,0,16,0
+Humax,HDTV Tuner 0-16,num_1,NEC1,0,16,3
+Humax,HDTV Tuner 0-16,num_2,NEC1,0,16,4
+Humax,HDTV Tuner 0-16,num_3,NEC1,0,16,5
+Humax,HDTV Tuner 0-16,num_4,NEC1,0,16,6
+Humax,HDTV Tuner 0-16,num_5,NEC1,0,16,7
+Humax,HDTV Tuner 0-16,num_6,NEC1,0,16,8
+Humax,HDTV Tuner 0-16,num_7,NEC1,0,16,9
+Humax,HDTV Tuner 0-16,num_8,NEC1,0,16,10
+Humax,HDTV Tuner 0-16,num_9,NEC1,0,16,11
+Humax,HDTV Tuner 0-16,num_0,NEC1,0,16,12
+Humax,HDTV Tuner 0-16,up,NEC1,0,16,17
+Humax,HDTV Tuner 0-16,left,NEC1,0,16,18
+Humax,HDTV Tuner 0-16,right,NEC1,0,16,20
+Humax,HDTV Tuner 0-16,down,NEC1,0,16,21
+Humax,HDTV Tuner 0-16,mute,NEC1,0,16,24
+Humax,HDTV Tuner 0-16,guide,NEC1,0,16,27
+Humax,HDTV Tuner 0-16,back,NEC1,0,16,65
+Humax,HDTV Tuner 0-16,info,NEC1,0,16,67
+Humax,HDTV Tuner 0-16,text,NEC1,0,16,73
+Humax,HDTV Tuner 0-16,sleep,NEC1,0,16,76
+Humax,HDTV Tuner 0-48,power,NEC1,0,48,0
+Humax,HDTV Tuner 0-48,num_1,NEC1,0,48,3
+Humax,HDTV Tuner 0-48,num_2,NEC1,0,48,4
+Humax,HDTV Tuner 0-48,num_3,NEC1,0,48,5
+Humax,HDTV Tuner 0-48,num_4,NEC1,0,48,6
+Humax,HDTV Tuner 0-48,num_5,NEC1,0,48,7
+Humax,HDTV Tuner 0-48,num_6,NEC1,0,48,8
+Humax,HDTV Tuner 0-48,num_7,NEC1,0,48,9
+Humax,HDTV Tuner 0-48,num_8,NEC1,0,48,10
+Humax,HDTV Tuner 0-48,num_9,NEC1,0,48,11
+Humax,HDTV Tuner 0-48,num_0,NEC1,0,48,12
+Humax,HDTV Tuner 0-48,info,NEC1,0,48,14
+Humax,HDTV Tuner 0-48,menu,NEC1,0,48,15
+Humax,HDTV Tuner 0-48,guide,NEC1,0,48,17
+Humax,HDTV Tuner 0-48,up,NEC1,0,48,18
+Humax,HDTV Tuner 0-48,left,NEC1,0,48,19
+Humax,HDTV Tuner 0-48,right,NEC1,0,48,21
+Humax,HDTV Tuner 0-48,down,NEC1,0,48,22
+Humax,HDTV Tuner 0-48,back,NEC1,0,48,24
+Humax,HDTV Tuner 0-48,exit,NEC1,0,48,27
+Humax,HDTV Tuner 0-48,subtitle,NEC1,0,48,64
+Humax,HDTV Tuner 0-65,power,NEC1,0,65,0
+Humax,HDTV Tuner 0-65,input,NEC1,0,65,2
+Humax,HDTV Tuner 0-65,num_1,NEC1,0,65,3
+Humax,HDTV Tuner 0-65,num_2,NEC1,0,65,4
+Humax,HDTV Tuner 0-65,num_3,NEC1,0,65,5
+Humax,HDTV Tuner 0-65,num_4,NEC1,0,65,6
+Humax,HDTV Tuner 0-65,num_5,NEC1,0,65,7
+Humax,HDTV Tuner 0-65,num_6,NEC1,0,65,8
+Humax,HDTV Tuner 0-65,num_7,NEC1,0,65,9
+Humax,HDTV Tuner 0-65,num_8,NEC1,0,65,10
+Humax,HDTV Tuner 0-65,num_9,NEC1,0,65,11
+Humax,HDTV Tuner 0-65,num_0,NEC1,0,65,12
+Humax,HDTV Tuner 0-65,menu,NEC1,0,65,14
+Humax,HDTV Tuner 0-65,up,NEC1,0,65,17
+Humax,HDTV Tuner 0-65,left,NEC1,0,65,18
+Humax,HDTV Tuner 0-65,right,NEC1,0,65,20
+Humax,HDTV Tuner 0-65,down,NEC1,0,65,21
+Humax,HDTV Tuner 0-65,exit,NEC1,0,65,22
+Humax,HDTV Tuner 0-65,guide,NEC1,0,65,27
+Humax,HDTV Tuner 0-65,info,NEC1,0,65,67
+Humax,HDTV Tuner 0-65,subtitle,NEC1,0,65,70
+Humax,HDTV Tuner 0-65,sleep,NEC1,0,65,76
+Humax,HDTV Tuner 0-65,text,NEC1,0,65,110
+Humax,HDTV Tuner 0-73,power,NEC1,0,73,0
+Humax,HDTV Tuner 0-73,num_1,NEC1,0,73,3
+Humax,HDTV Tuner 0-73,num_2,NEC1,0,73,4
+Humax,HDTV Tuner 0-73,num_3,NEC1,0,73,5
+Humax,HDTV Tuner 0-73,num_4,NEC1,0,73,6
+Humax,HDTV Tuner 0-73,num_5,NEC1,0,73,7
+Humax,HDTV Tuner 0-73,num_6,NEC1,0,73,8
+Humax,HDTV Tuner 0-73,num_7,NEC1,0,73,9
+Humax,HDTV Tuner 0-73,num_8,NEC1,0,73,10
+Humax,HDTV Tuner 0-73,num_9,NEC1,0,73,11
+Humax,HDTV Tuner 0-73,num_0,NEC1,0,73,12
+Humax,HDTV Tuner 0-73,up,NEC1,0,73,17
+Humax,HDTV Tuner 0-73,left,NEC1,0,73,18
+Humax,HDTV Tuner 0-73,right,NEC1,0,73,20
+Humax,HDTV Tuner 0-73,down,NEC1,0,73,21
+Humax,HDTV Tuner 0-73,back,NEC1,0,73,22
+Humax,HDTV Tuner 0-73,mute,NEC1,0,73,24
+Humax,HDTV Tuner 0-73,guide,NEC1,0,73,27
+Humax,HDTV Tuner 0-73,info,NEC1,0,73,67
+Humax,HDTV Tuner 0-73,text,NEC1,0,73,70
+InFocus,Plasma 7--1,input,NEC1,7,-1,133
+InFocus,Plasma 7--1,num_1,NEC1,7,-1,134
+InFocus,Plasma 7--1,power,NEC1,7,-1,135
+InFocus,Plasma 7--1,left,NEC1,7,-1,137
+InFocus,Plasma 7--1,num_3,NEC1,7,-1,138
+InFocus,Plasma 7--1,num_4,NEC1,7,-1,140
+InFocus,Plasma 7--1,down,NEC1,7,-1,141
+InFocus,Plasma 7--1,num_2,NEC1,7,-1,142
+InFocus,Plasma 7--1,num_5,NEC1,7,-1,143
+InFocus,Plasma 7--1,menu,NEC1,7,-1,144
+InFocus,Plasma 7--1,mute,NEC1,7,-1,145
+InFocus,Plasma 7--1,num_7,NEC1,7,-1,156
+InFocus,Plasma 7--1,num_0,NEC1,7,-1,157
+InFocus,Plasma 7--1,num_8,NEC1,7,-1,159
+InFocus,Plasma 7--1,sleep,NEC1,7,-1,192
+InFocus,Plasma 7--1,num_9,NEC1,7,-1,196
+InFocus,Plasma 7--1,num_6,NEC1,7,-1,204
+InFocus,Plasma 7--1,info,NEC1,7,-1,212
+InFocus,Plasma 7--1,up,NEC1,7,-1,217
+InFocus,Plasma 7--1,aspect,NEC1,7,-1,220
+InFocus,Plasma 7--1,right,NEC1,7,-1,221
+Insignia,TV 134-5,num_1,NEC1,134,5,0
+Insignia,TV 134-5,num_2,NEC1,134,5,1
+Insignia,TV 134-5,num_3,NEC1,134,5,2
+Insignia,TV 134-5,num_4,NEC1,134,5,3
+Insignia,TV 134-5,num_5,NEC1,134,5,4
+Insignia,TV 134-5,num_6,NEC1,134,5,5
+Insignia,TV 134-5,num_7,NEC1,134,5,6
+Insignia,TV 134-5,num_8,NEC1,134,5,7
+Insignia,TV 134-5,num_9,NEC1,134,5,8
+Insignia,TV 134-5,num_0,NEC1,134,5,9
+Insignia,TV 134-5,mute,NEC1,134,5,14
+Insignia,TV 134-5,power,NEC1,134,5,15
+Insignia,TV 134-5,sleep,NEC1,134,5,19
+Insignia,TV 134-5,menu,NEC1,134,5,20
+Insignia,TV 134-5,right,NEC1,134,5,21
+Insignia,TV 134-5,left,NEC1,134,5,22
+Insignia,TV 134-5,info,NEC,134,5,23
+Insignia,TV 134-5,ok,NEC1,134,5,24
+Insignia,TV 134-5,exit,NEC1,134,5,27
+Insignia,TV 134-5,input,NEC1,134,5,29
+Insignia,TV 134-5,up,NEC1,134,5,66
+Insignia,TV 134-5,down,NEC1,134,5,67
+Insignia,TV 134-5,aspect,NEC1,134,5,68
+Insignia,TV 134-5,guide,NEC1,134,5,69
+JVC,LCD 15--1,input,JVC,15,-1,26
+JVC,LCD 3--1,info,JVC,3,-1,4
+JVC,LCD 3--1,ok,JVC,3,-1,10
+JVC,LCD 3--1,power,JVC,3,-1,23
+JVC,LCD 3--1,mute,JVC,3,-1,28
+JVC,LCD 3--1,num_0,JVC,3,-1,32
+JVC,LCD 3--1,num_1,JVC,3,-1,33
+JVC,LCD 3--1,num_2,JVC,3,-1,34
+JVC,LCD 3--1,num_3,JVC,3,-1,35
+JVC,LCD 3--1,num_4,JVC,3,-1,36
+JVC,LCD 3--1,num_5,JVC,3,-1,37
+JVC,LCD 3--1,num_6,JVC,3,-1,38
+JVC,LCD 3--1,num_7,JVC,3,-1,39
+JVC,LCD 3--1,num_8,JVC,3,-1,40
+JVC,LCD 3--1,num_9,JVC,3,-1,41
+JVC,LCD 3--1,right,JVC,3,-1,90
+JVC,LCD 3--1,left,JVC,3,-1,91
+JVC,LCD 3--1,menu,JVC,3,-1,122
+JVC,LCD 3--1,down,JVC,3,-1,123
+JVC,LCD 3--1,up,JVC,3,-1,124
+JVC,LCD 3--1,back,JVC,3,-1,230
+JVC,LCD 35--1,text,JVC,35,-1,19
+JVC,LCD TV 3--1,info,JVC,3,-1,4
+JVC,LCD TV 3--1,down,JVC,3,-1,24
+JVC,LCD TV 3--1,up,JVC,3,-1,25
+JVC,LCD TV 3--1,right,JVC,3,-1,30
+JVC,LCD TV 3--1,left,JVC,3,-1,31
+JVC,LCD TV 3--1,menu,JVC,3,-1,122
+JVC,Plasma 31--1,power,JVC,31,-1,218
+JVC,TV 15--1,ok,JVC,15,-1,17
+JVC,TV 15--1,guide,JVC,15,-1,125
+JVC,TV 3--1,sleep,JVC,3,-1,3
+JVC,TV 3--1,info,JVC,3,-1,4
+JVC,TV 3--1,back,JVC,3,-1,5
+JVC,TV 3--1,ok,JVC,3,-1,10
+JVC,TV 3--1,power,JVC,3,-1,23
+JVC,TV 3--1,down,JVC,3,-1,24
+JVC,TV 3--1,ch_down,JVC,3,-1,24
+JVC,TV 3--1,up,JVC,3,-1,25
+JVC,TV 3--1,ch_up,JVC,3,-1,25
+JVC,TV 3--1,mute,JVC,3,-1,28
+JVC,TV 3--1,right,JVC,3,-1,30
+JVC,TV 3--1,vol_up,JVC,3,-1,30
+JVC,TV 3--1,left,JVC,3,-1,31
+JVC,TV 3--1,vol_down,JVC,3,-1,31
+JVC,TV 3--1,num_0,JVC,3,-1,32
+JVC,TV 3--1,num_1,JVC,3,-1,33
+JVC,TV 3--1,num_2,JVC,3,-1,34
+JVC,TV 3--1,num_3,JVC,3,-1,35
+JVC,TV 3--1,num_4,JVC,3,-1,36
+JVC,TV 3--1,num_5,JVC,3,-1,37
+JVC,TV 3--1,num_6,JVC,3,-1,38
+JVC,TV 3--1,num_7,JVC,3,-1,39
+JVC,TV 3--1,num_8,JVC,3,-1,40
+JVC,TV 3--1,num_9,JVC,3,-1,41
+JVC,TV 3--1,ff,JVC,3,-1,90
+JVC,TV 3--1,menu,JVC,3,-1,122
+JVC,TV 3--1,aspect,JVC,3,-1,147
+JVC,TV 3--1,exit,JVC,3,-1,230
+JVC,TV 31--1,power,JVC,31,-1,218
+KAWA,Unknown_TV 11-11,num_0,NECx1,11,11,0
+KAWA,Unknown_TV 11-11,num_1,NECx1,11,11,1
+KAWA,Unknown_TV 11-11,num_2,NECx1,11,11,2
+KAWA,Unknown_TV 11-11,num_3,NECx1,11,11,3
+KAWA,Unknown_TV 11-11,num_4,NECx1,11,11,4
+KAWA,Unknown_TV 11-11,num_5,NECx1,11,11,5
+KAWA,Unknown_TV 11-11,num_6,NECx1,11,11,6
+KAWA,Unknown_TV 11-11,num_7,NECx1,11,11,7
+KAWA,Unknown_TV 11-11,num_8,NECx1,11,11,8
+KAWA,Unknown_TV 11-11,num_9,NECx1,11,11,9
+KAWA,Unknown_TV 11-11,power,NECx1,11,11,10
+KAWA,Unknown_TV 11-11,input,NECx1,11,11,12
+KAWA,Unknown_TV 11-11,vol_up,NECx1,11,11,14
+KAWA,Unknown_TV 11-11,vol_down,NECx1,11,11,15
+KAWA,Unknown_TV 11-11,mute,NECx1,11,11,20
+KAWA,Unknown_TV 11-11,ch_up,NECx1,11,11,22
+KAWA,Unknown_TV 11-11,ch_down,NECx1,11,11,23
+KAWA,Unknown_TV 11-11,subtitle,NECx1,11,11,25
+Kworld,Unknown_VS-PRV-TV 134-107,num_1,NEC,134,107,0
+Kworld,Unknown_VS-PRV-TV 134-107,num_2,NEC,134,107,1
+Kworld,Unknown_VS-PRV-TV 134-107,num_3,NEC,134,107,2
+Kworld,Unknown_VS-PRV-TV 134-107,num_4,NEC,134,107,3
+Kworld,Unknown_VS-PRV-TV 134-107,num_5,NEC,134,107,4
+Kworld,Unknown_VS-PRV-TV 134-107,num_6,NEC,134,107,5
+Kworld,Unknown_VS-PRV-TV 134-107,num_7,NEC,134,107,6
+Kworld,Unknown_VS-PRV-TV 134-107,num_8,NEC,134,107,7
+Kworld,Unknown_VS-PRV-TV 134-107,num_9,NEC,134,107,8
+Kworld,Unknown_VS-PRV-TV 134-107,num_0,NEC,134,107,10
+Kworld,Unknown_VS-PRV-TV 134-107,ok,NEC,134,107,11
+Kworld,Unknown_VS-PRV-TV 134-107,back,NEC,134,107,14
+Kworld,Unknown_VS-PRV-TV 134-107,ch_up,NEC,134,107,16
+Kworld,Unknown_VS-PRV-TV 134-107,ch_down,NEC,134,107,17
+Kworld,Unknown_VS-PRV-TV 134-107,vol_down,NEC,134,107,18
+Kworld,Unknown_VS-PRV-TV 134-107,vol_up,NEC,134,107,19
+Kworld,Unknown_VS-PRV-TV 134-107,mute,NEC,134,107,20
+Kworld,Unknown_VS-PRV-TV 134-107,stop,NEC,134,107,26
+Kworld,Unknown_VS-PRV-TV 134-107,power,NEC,134,107,29
+Kworld,Unknown_VS-PRV-TV 134-107,home,NEC,134,107,31
+Kworld,Unknown_VS-PRV-TV 134-107,up,NEC,134,107,32
+Kworld,Unknown_VS-PRV-TV 134-107,down,NEC,134,107,33
+Kworld,Unknown_VS-PRV-TV 134-107,text,NEC,134,107,34
+Kworld,Unknown_VS-PRV-TV 134-107,rewind,NEC,134,107,64
+Kworld,Unknown_VS-PRV-TV 134-107,ff,NEC,134,107,65
+Kworld,Unknown_VS-PRV-TV 134-107,left,NEC,134,107,66
+Kworld,Unknown_VS-PRV-TV 134-107,right,NEC,134,107,67
+Kworld,Unknown_VS-PRV-TV 134-107,play,NEC,134,107,68
+Kworld,Unknown_VS-PRV-TV 134-107,sleep,NEC,134,107,74
+Kworld,Unknown_VS-PRV-TV 134-107,info,NEC,134,107,75
+LG,HDTV Tuner 247--1,power,NEC1,247,-1,208
+LG,Plasma 1-1,mute,NEC1,1,1,10
+LG,Plasma 1-1,power,NEC1,1,1,28
+LG,Plasma 4--1,right,NEC1,4,-1,6
+LG,Plasma 4--1,left,NEC1,4,-1,7
+LG,Plasma 4--1,power,NEC1,4,-1,8
+LG,Plasma 4--1,mute,NEC1,4,-1,9
+LG,Plasma 4--1,input,NEC1,4,-1,11
+LG,Plasma 4--1,sleep,NEC1,4,-1,14
+LG,Plasma 4--1,num_0,NEC1,4,-1,16
+LG,Plasma 4--1,num_1,NEC1,4,-1,17
+LG,Plasma 4--1,num_2,NEC1,4,-1,18
+LG,Plasma 4--1,num_3,NEC1,4,-1,19
+LG,Plasma 4--1,num_4,NEC1,4,-1,20
+LG,Plasma 4--1,num_5,NEC1,4,-1,21
+LG,Plasma 4--1,num_6,NEC1,4,-1,22
+LG,Plasma 4--1,num_7,NEC1,4,-1,23
+LG,Plasma 4--1,num_8,NEC1,4,-1,24
+LG,Plasma 4--1,num_9,NEC1,4,-1,25
+LG,Plasma 4--1,back,NEC1,4,-1,26
+LG,Plasma 4--1,last_ch,NEC1,4,-1,26
+LG,Plasma 4--1,text,NEC1,4,-1,32
+LG,Plasma 4--1,subtitle,NEC1,4,-1,57
+LG,Plasma 4--1,up,NEC1,4,-1,64
+LG,Plasma 4--1,down,NEC1,4,-1,65
+LG,Plasma 4--1,menu,NEC1,4,-1,67
+LG,Plasma 4--1,ok,NEC1,4,-1,68
+LG,Plasma 4--1,exit,NEC1,4,-1,91
+LG,Plasma 4--1,aspect,NEC1,4,-1,121
+LG,Plasma 4--1,info,NEC1,4,-1,170
+LG,Plasma 4--1,guide,NEC1,4,-1,171
+LG,TV 1-1,mute,NEC1,1,1,10
+LG,TV 1-1,power,NEC1,1,1,28
+LG,TV 4--1,up,NEC1,4,-1,0
+LG,TV 4--1,left,NEC1,4,-1,1
+LG,TV 4--1,down,NEC1,4,-1,1
+LG,TV 4--1,ch_down,NEC1,4,-1,1
+LG,TV 4--1,right,NEC1,4,-1,2
+LG,TV 4--1,power,NEC1,4,-1,8
+LG,TV 4--1,mute,NEC1,4,-1,9
+LG,TV 4--1,input,NEC1,4,-1,11
+LG,TV 4--1,sleep,NEC1,4,-1,14
+LG,TV 4--1,num_0,NEC1,4,-1,16
+LG,TV 4--1,num_1,NEC1,4,-1,17
+LG,TV 4--1,num_2,NEC1,4,-1,18
+LG,TV 4--1,num_3,NEC1,4,-1,19
+LG,TV 4--1,num_4,NEC1,4,-1,20
+LG,TV 4--1,num_5,NEC1,4,-1,21
+LG,TV 4--1,num_6,NEC1,4,-1,22
+LG,TV 4--1,num_7,NEC1,4,-1,23
+LG,TV 4--1,num_8,NEC1,4,-1,24
+LG,TV 4--1,num_9,NEC1,4,-1,25
+LG,TV 4--1,last_ch,NEC1,4,-1,26
+LG,TV 4--1,text,NEC1,4,-1,32
+LG,TV 4--1,back,NEC1,4,-1,40
+LG,TV 4--1,mode,NEC1,4,-1,51
+LG,TV 4--1,subtitle,NEC1,4,-1,57
+LG,TV 4--1,aspect,NEC1,4,-1,65
+LG,TV 4--1,menu,NEC1,4,-1,67
+LG,TV 4--1,ok,NEC1,4,-1,68
+LG,TV 4--1,exit,NEC1,4,-1,91
+LG,TV 4--1,next,NEC1,4,-1,142
+LG,TV 4--1,ff,NEC1,4,-1,142
+LG,TV 4--1,prev,NEC1,4,-1,143
+LG,TV 4--1,rewind,NEC1,4,-1,143
+LG,TV 4--1,guide,NEC1,4,-1,169
+LG,TV 4--1,info,NEC1,4,-1,170
+LG,TV 4--1,play,NEC1,4,-1,176
+LG,TV 4--1,stop,NEC1,4,-1,177
+LG,TV 4--1,pause,NEC1,4,-1,186
+LXI,TV 4--1,ch_up,NEC1,4,-1,0
+LXI,TV 4--1,ch_down,NEC1,4,-1,1
+LXI,TV 4--1,vol_up,NEC1,4,-1,2
+LXI,TV 4--1,vol_down,NEC1,4,-1,3
+LXI,TV 4--1,power,NEC1,4,-1,8
+LXI,TV 4--1,mute,NEC1,4,-1,9
+LXI,TV 4--1,sleep,NEC1,4,-1,14
+LXI,TV 4--1,num_0,NEC1,4,-1,16
+LXI,TV 4--1,num_1,NEC1,4,-1,17
+LXI,TV 4--1,num_2,NEC1,4,-1,18
+LXI,TV 4--1,num_3,NEC1,4,-1,19
+LXI,TV 4--1,num_4,NEC1,4,-1,20
+LXI,TV 4--1,num_5,NEC1,4,-1,21
+LXI,TV 4--1,num_6,NEC1,4,-1,22
+LXI,TV 4--1,num_7,NEC1,4,-1,23
+LXI,TV 4--1,num_8,NEC1,4,-1,24
+LXI,TV 4--1,num_9,NEC1,4,-1,25
+LXI,TV 4--1,last_ch,NEC1,4,-1,26
+LXI,TV 4--1,info,NEC1,4,-1,30
+LXI,TV 4--1,ok,NEC1,4,-1,76
+Loewe,TV 0--1,num_0,RC5,0,-1,0
+Loewe,TV 0--1,num_1,RC5,0,-1,1
+Loewe,TV 0--1,num_2,RC5,0,-1,2
+Loewe,TV 0--1,num_3,RC5,0,-1,3
+Loewe,TV 0--1,num_4,RC5,0,-1,4
+Loewe,TV 0--1,num_5,RC5,0,-1,5
+Loewe,TV 0--1,num_6,RC5,0,-1,6
+Loewe,TV 0--1,num_7,RC5,0,-1,7
+Loewe,TV 0--1,num_8,RC5,0,-1,8
+Loewe,TV 0--1,num_9,RC5,0,-1,9
+Loewe,TV 0--1,menu,RC5,0,-1,11
+Loewe,TV 0--1,power,RC5,0,-1,12
+Loewe,TV 0--1,mute,RC5,0,-1,13
+Loewe,TV 0--1,guide,RC5,0,-1,15
+Loewe,TV 0--1,right,RC5,0,-1,16
+Loewe,TV 0--1,left,RC5,0,-1,17
+Loewe,TV 0--1,vol_up,RC5,0,-1,20
+Loewe,TV 0--1,vol_down,RC5,0,-1,21
+Loewe,TV 0--1,up,RC5,0,-1,32
+Loewe,TV 0--1,down,RC5,0,-1,33
+Loewe,TV 0--1,ok,RC5,0,-1,38
+Loewe,TV 0--1,info,RC5,0,-1,39
+Loewe,TV 0--1,text,RC5,0,-1,60
+Loewe,TV 0--1,exit,RC5,0,-1,63
+Loewe,TV 0--1,sleep,RC5,0,-1,91
+Loewe,TV 6--1,pause,RC5,6,-1,41
+Loewe,TV 6--1,rewind,RC5,6,-1,50
+Loewe,TV 6--1,ff,RC5,6,-1,52
+Loewe,TV 6--1,play,RC5,6,-1,53
+Loewe,TV 6--1,stop,RC5,6,-1,54
+MAGNASONIC,Unknown_TV 131-122,ch_up,NEC,131,122,0
+MAGNASONIC,Unknown_TV 131-122,ch_down,NEC,131,122,1
+MAGNASONIC,Unknown_TV 131-122,vol_up,NEC,131,122,2
+MAGNASONIC,Unknown_TV 131-122,vol_down,NEC,131,122,3
+MAGNASONIC,Unknown_TV 131-122,num_0,NEC,131,122,5
+MAGNASONIC,Unknown_TV 131-122,power,NEC,131,122,8
+MAGNASONIC,Unknown_TV 131-122,sleep,NEC,131,122,14
+MAGNASONIC,Unknown_TV 131-122,num_1,NEC,131,122,17
+MAGNASONIC,Unknown_TV 131-122,num_2,NEC,131,122,18
+MAGNASONIC,Unknown_TV 131-122,num_3,NEC,131,122,19
+MAGNASONIC,Unknown_TV 131-122,num_4,NEC,131,122,20
+MAGNASONIC,Unknown_TV 131-122,num_5,NEC,131,122,21
+MAGNASONIC,Unknown_TV 131-122,num_6,NEC,131,122,22
+MAGNASONIC,Unknown_TV 131-122,num_7,NEC,131,122,23
+MAGNASONIC,Unknown_TV 131-122,num_8,NEC,131,122,24
+MAGNASONIC,Unknown_TV 131-122,num_9,NEC,131,122,25
+Magnavox,TV 0--1,num_0,RC5,0,-1,0
+Magnavox,TV 0--1,num_1,RC5,0,-1,1
+Magnavox,TV 0--1,num_2,RC5,0,-1,2
+Magnavox,TV 0--1,num_3,RC5,0,-1,3
+Magnavox,TV 0--1,num_4,RC5,0,-1,4
+Magnavox,TV 0--1,num_5,RC5,0,-1,5
+Magnavox,TV 0--1,num_6,RC5,0,-1,6
+Magnavox,TV 0--1,num_7,RC5,0,-1,7
+Magnavox,TV 0--1,num_8,RC5,0,-1,8
+Magnavox,TV 0--1,num_9,RC5,0,-1,9
+Magnavox,TV 0--1,power,RC5,0,-1,12
+Magnavox,TV 0--1,mute,RC5,0,-1,13
+Magnavox,TV 0--1,info,RC5,0,-1,15
+Magnavox,TV 0--1,ok,RC5,0,-1,26
+Magnavox,TV 0--1,home,RC5,0,-1,27
+Magnavox,TV 0--1,menu,RC5,0,-1,59
+Marantz,Plasma 24--1,power,NEC1,24,-1,8
+Marantz,Plasma 24--1,mute,NEC1,24,-1,9
+Marantz,Plasma 24--1,info,NEC1,24,-1,15
+Marantz,Plasma 24-24,up,NEC1,24,24,176
+Marantz,Plasma 24-24,down,NEC1,24,24,177
+Marantz,Plasma 24-24,left,NEC1,24,24,178
+Marantz,Plasma 24-24,right,NEC1,24,24,179
+Marantz,Plasma 24-24,menu,NEC1,24,24,180
+Marantz,Plasma 24-24,ok,NEC1,24,24,181
+Marantz,Plasma 24-24,power,NEC1,24,24,192
+Marantz,Plasma 24-24,aspect,NEC1,24,24,203
+Marantz,Plasma 24-247,power,NEC1,24,247,8
+Marantz,Plasma 80--1,input,NEC1,80,-1,9
+Marantz,Plasma 80--1,mute,NEC1,80,-1,11
+Marantz,Plasma 80--1,power,NEC1,80,-1,23
+Marantz,Plasma 80--1,menu,NEC1,80,-1,83
+Marantz,Plasma 80--1,up,NEC1,80,-1,112
+Marantz,Plasma 80--1,down,NEC1,80,-1,113
+Marantz,Plasma 80--1,right,NEC1,80,-1,114
+Marantz,Plasma 80--1,left,NEC1,80,-1,115
+Marantz,Plasma Displays 24--1,power,NEC1,24,-1,8
+Marantz,Plasma Displays 24--1,mute,NEC1,24,-1,9
+Marantz,Plasma Displays 24--1,info,NEC1,24,-1,15
+Marantz,Plasma Displays 24-24,down,NEC1,24,24,177
+Marantz,Plasma Displays 24-24,left,NEC1,24,24,178
+Marantz,Plasma Displays 24-24,right,NEC1,24,24,179
+Marantz,Plasma Displays 24-24,power,NEC1,24,24,192
+Marantz,Plasma Displays 24-24,aspect,NEC1,24,24,203
+Marantz,TV 0--1,power,RC5,0,-1,12
+Marantz,TV 24--1,power,NEC1,24,-1,8
+Marantz,TV 24--1,mute,NEC1,24,-1,9
+Marantz,TV 24--1,info,NEC1,24,-1,15
+Marantz,TV 24-24,up,NEC1,24,24,176
+Marantz,TV 24-24,down,NEC1,24,24,177
+Marantz,TV 24-24,left,NEC1,24,24,178
+Marantz,TV 24-24,right,NEC1,24,24,179
+Marantz,TV 24-24,menu,NEC1,24,24,180
+Marantz,TV 24-24,ok,NEC1,24,24,181
+Marantz,TV 24-24,power,NEC1,24,24,192
+Marantz,TV 24-24,aspect,NEC1,24,24,203
+Marantz,TV 24-247,power,NEC1,24,247,8
+Marantz,TV 80--1,input,NEC1,80,-1,9
+Marantz,TV 80--1,mute,NEC1,80,-1,11
+Marantz,TV 80--1,power,NEC1,80,-1,23
+Marantz,TV 80--1,menu,NEC1,80,-1,83
+Marantz,TV 80--1,up,NEC1,80,-1,112
+Marantz,TV 80--1,down,NEC1,80,-1,113
+Marantz,TV 80--1,right,NEC1,80,-1,114
+Marantz,TV 80--1,left,NEC1,80,-1,115
+Maxx,Plasma 32-64,power,NEC1,32,64,0
+Maxx,Plasma 96--1,power,NEC1,96,-1,0
+Maxx,Plasma 96--1,num_0,NEC1,96,-1,3
+Maxx,Plasma 96--1,num_1,NEC1,96,-1,4
+Maxx,Plasma 96--1,num_2,NEC1,96,-1,5
+Maxx,Plasma 96--1,num_4,NEC1,96,-1,7
+Maxx,Plasma 96--1,num_5,NEC1,96,-1,8
+Maxx,Plasma 96--1,num_6,NEC1,96,-1,9
+Maxx,Plasma 96--1,num_7,NEC1,96,-1,10
+Maxx,Plasma 96--1,num_8,NEC1,96,-1,11
+Maxx,Plasma 96--1,num_9,NEC1,96,-1,12
+Maxx,Plasma 96--1,back,NEC1,96,-1,15
+Maxx,Plasma 96--1,exit,NEC1,96,-1,16
+Maxx,Plasma 96--1,info,NEC1,96,-1,17
+Maxx,Plasma 96--1,menu,NEC1,96,-1,19
+Maxx,Plasma 96--1,left,NEC1,96,-1,28
+Maxx,Plasma 96--1,down,NEC1,96,-1,29
+Maxx,Plasma 96--1,up,NEC1,96,-1,68
+Maxx,Plasma 96--1,mute,NEC1,96,-1,69
+Maxx,Plasma 96--1,right,NEC1,96,-1,72
+Maxx,Plasma 96--1,ok,NEC1,96,-1,81
+Maxx,Plasma 96--1,sleep,NEC1,96,-1,84
+Maxx,Plasma 96--1,input,NEC1,96,-1,92
+Maxx,Plasma 96--1,num_3,NEC1,96,-1,95
+Memorex,TV 4--1,power,NEC1,4,-1,8
+Memorex,TV 4--1,mute,NEC1,4,-1,9
+Memorex,TV 4--1,num_0,NEC1,4,-1,16
+Memorex,TV 4--1,num_1,NEC1,4,-1,17
+Memorex,TV 4--1,num_2,NEC1,4,-1,18
+Memorex,TV 4--1,num_3,NEC1,4,-1,19
+Memorex,TV 4--1,num_4,NEC1,4,-1,20
+Memorex,TV 4--1,num_5,NEC1,4,-1,21
+Memorex,TV 4--1,num_6,NEC1,4,-1,22
+Memorex,TV 4--1,num_7,NEC1,4,-1,23
+Memorex,TV 4--1,num_8,NEC1,4,-1,24
+Memorex,TV 4--1,num_9,NEC1,4,-1,25
+Memorex,TV 4--1,last_ch,NEC1,4,-1,26
+Memorex,TV 4--1,info,NEC1,4,-1,27
+Mitsubishi,HDTV Receiver 12-251,input,NEC1,12,251,1
+Mitsubishi,HDTV Receiver 12-251,num_0,NEC1,12,251,4
+Mitsubishi,HDTV Receiver 12-251,num_4,NEC1,12,251,8
+Mitsubishi,HDTV Receiver 12-251,num_5,NEC1,12,251,9
+Mitsubishi,HDTV Receiver 12-251,num_6,NEC1,12,251,10
+Mitsubishi,HDTV Receiver 12-251,num_7,NEC1,12,251,11
+Mitsubishi,HDTV Receiver 12-251,num_8,NEC1,12,251,12
+Mitsubishi,HDTV Receiver 12-251,num_9,NEC1,12,251,13
+Mitsubishi,HDTV Receiver 12-251,exit,NEC1,12,251,15
+Mitsubishi,HDTV Receiver 12-251,down,NEC1,12,251,16
+Mitsubishi,HDTV Receiver 12-251,info,NEC1,12,251,19
+Mitsubishi,HDTV Receiver 12-251,left,NEC1,12,251,20
+Mitsubishi,HDTV Receiver 12-251,power,NEC1,12,251,21
+Mitsubishi,HDTV Receiver 12-251,right,NEC1,12,251,23
+Mitsubishi,HDTV Receiver 12-251,ok,NEC1,12,251,24
+Mitsubishi,HDTV Receiver 12-251,up,NEC1,12,251,25
+Mitsubishi,TV 1--1,num_1,Sharp,1,-1,1
+Mitsubishi,TV 1--1,num_2,Sharp,1,-1,2
+Mitsubishi,TV 1--1,num_3,Sharp,1,-1,3
+Mitsubishi,TV 1--1,num_4,Sharp,1,-1,4
+Mitsubishi,TV 1--1,num_5,Sharp,1,-1,5
+Mitsubishi,TV 1--1,num_6,Sharp,1,-1,6
+Mitsubishi,TV 1--1,num_7,Sharp,1,-1,7
+Mitsubishi,TV 1--1,num_8,Sharp,1,-1,8
+Mitsubishi,TV 1--1,num_9,Sharp,1,-1,9
+Mitsubishi,TV 1--1,num_0,Sharp,1,-1,10
+Mitsubishi,TV 1--1,power,Sharp,1,-1,22
+Mitsubishi,TV 1--1,mute,Sharp,1,-1,23
+Mitsubishi,TV 1--1,info,Sharp,1,-1,27
+Mitsubishi,TV 1--1,menu,Sharp,1,-1,32
+Mitsubishi,TV 71--1,num_1,Mitsubishi,71,-1,0
+Mitsubishi,TV 71--1,num_9,Mitsubishi,71,-1,1
+Mitsubishi,TV 71--1,power,Mitsubishi,71,-1,2
+Mitsubishi,TV 71--1,exit,Mitsubishi,71,-1,7
+Mitsubishi,TV 71--1,num_2,Mitsubishi,71,-1,8
+Mitsubishi,TV 71--1,num_0,Mitsubishi,71,-1,9
+Mitsubishi,TV 71--1,ch_up,Mitsubishi,71,-1,10
+Mitsubishi,TV 71--1,num_3,Mitsubishi,71,-1,16
+Mitsubishi,TV 71--1,ch_down,Mitsubishi,71,-1,18
+Mitsubishi,TV 71--1,sleep,Mitsubishi,71,-1,23
+Mitsubishi,TV 71--1,num_4,Mitsubishi,71,-1,24
+Mitsubishi,TV 71--1,input,Mitsubishi,71,-1,26
+Mitsubishi,TV 71--1,info,Mitsubishi,71,-1,27
+Mitsubishi,TV 71--1,num_5,Mitsubishi,71,-1,32
+Mitsubishi,TV 71--1,vol_up,Mitsubishi,71,-1,34
+Mitsubishi,TV 71--1,num_6,Mitsubishi,71,-1,40
+Mitsubishi,TV 71--1,vol_down,Mitsubishi,71,-1,42
+Mitsubishi,TV 71--1,num_7,Mitsubishi,71,-1,48
+Mitsubishi,TV 71--1,mute,Mitsubishi,71,-1,50
+Mitsubishi,TV 71--1,ok,Mitsubishi,71,-1,53
+Mitsubishi,TV 71--1,num_8,Mitsubishi,71,-1,56
+Mitsubishi,TV 71--1,up,Mitsubishi,71,-1,65
+Mitsubishi,TV 71--1,mode,Mitsubishi,71,-1,67
+Mitsubishi,TV 71--1,down,Mitsubishi,71,-1,73
+Mitsubishi,TV 71--1,menu,Mitsubishi,71,-1,82
+Mitsubishi,TV 71--1,guide,Mitsubishi,71,-1,99
+Mitsubishi,TV 71--1,left,Mitsubishi,71,-1,101
+Mitsubishi,TV 71--1,right,Mitsubishi,71,-1,109
+Mitsubishi,TV 71--1,home,Mitsubishi,71,-1,125
+Mitsubishi,TV 87--1,input,Mitsubishi,87,-1,58
+Mitsubishi,Unknown_tv 71--1,num_1,Mitsubishi,71,-1,0
+Mitsubishi,Unknown_tv 71--1,num_9,Mitsubishi,71,-1,1
+Mitsubishi,Unknown_tv 71--1,power,Mitsubishi,71,-1,2
+Mitsubishi,Unknown_tv 71--1,text,Mitsubishi,71,-1,6
+Mitsubishi,Unknown_tv 71--1,num_2,Mitsubishi,71,-1,8
+Mitsubishi,Unknown_tv 71--1,num_0,Mitsubishi,71,-1,9
+Mitsubishi,Unknown_tv 71--1,ch_up,Mitsubishi,71,-1,10
+Mitsubishi,Unknown_tv 71--1,info,Mitsubishi,71,-1,13
+Mitsubishi,Unknown_tv 71--1,num_3,Mitsubishi,71,-1,16
+Mitsubishi,Unknown_tv 71--1,ch_down,Mitsubishi,71,-1,18
+Mitsubishi,Unknown_tv 71--1,num_4,Mitsubishi,71,-1,24
+Mitsubishi,Unknown_tv 71--1,num_5,Mitsubishi,71,-1,32
+Mitsubishi,Unknown_tv 71--1,vol_up,Mitsubishi,71,-1,34
+Mitsubishi,Unknown_tv 71--1,mode,Mitsubishi,71,-1,37
+Mitsubishi,Unknown_tv 71--1,num_6,Mitsubishi,71,-1,40
+Mitsubishi,Unknown_tv 71--1,vol_down,Mitsubishi,71,-1,42
+Mitsubishi,Unknown_tv 71--1,num_7,Mitsubishi,71,-1,48
+Mitsubishi,Unknown_tv 71--1,mute,Mitsubishi,71,-1,50
+Mitsubishi,Unknown_tv 71--1,num_8,Mitsubishi,71,-1,56
+Mitsubishi,Unknown_tv 71--1,input,Mitsubishi,71,-1,58
+Mitsubishi,Unknown_tv 71--1,right,Mitsubishi,71,-1,65
+Mitsubishi,Unknown_tv 71--1,left,Mitsubishi,71,-1,73
+Mitsubishi,Unknown_tv 71--1,menu,Mitsubishi,71,-1,82
+Mitsubishi,Unknown_tv 71--1,up,Mitsubishi,71,-1,100
+Mitsubishi,Unknown_tv 71--1,down,Mitsubishi,71,-1,108
+Mitsubishi,Unknown_tv 71--1,next,Mitsubishi,71,-1,109
+Mitsubishi,Unknown_tv 71--1,ok,Mitsubishi,71,-1,123
+Motorola,Unknown_4dtv 0--1,right,G.I.4DTV,0,-1,1
+Motorola,Unknown_4dtv 0--1,exit,G.I.4DTV,0,-1,5
+Motorola,Unknown_4dtv 0--1,power,G.I.4DTV,0,-1,6
+Motorola,Unknown_4dtv 0--1,num_8,G.I.4DTV,0,-1,9
+Motorola,Unknown_4dtv 0--1,num_7,G.I.4DTV,0,-1,10
+Motorola,Unknown_4dtv 0--1,ch_up,G.I.4DTV,0,-1,11
+Motorola,Unknown_4dtv 0--1,num_9,G.I.4DTV,0,-1,14
+Motorola,Unknown_4dtv 0--1,num_1,G.I.4DTV,0,-1,15
+Motorola,Unknown_4dtv 0--1,ch_down,G.I.4DTV,0,-1,16
+Motorola,Unknown_4dtv 0--1,num_2,G.I.4DTV,0,-1,17
+Motorola,Unknown_4dtv 0--1,num_3,G.I.4DTV,0,-1,18
+Motorola,Unknown_4dtv 0--1,num_4,G.I.4DTV,0,-1,23
+Motorola,Unknown_4dtv 0--1,last_ch,G.I.4DTV,0,-1,24
+Motorola,Unknown_4dtv 0--1,num_5,G.I.4DTV,0,-1,25
+Motorola,Unknown_4dtv 0--1,num_6,G.I.4DTV,0,-1,27
+Motorola,Unknown_4dtv 0--1,ok,G.I.4DTV,0,-1,28
+Motorola,Unknown_4dtv 0--1,left,G.I.4DTV,0,-1,29
+Motorola,Unknown_4dtv 0--1,info,G.I.4DTV,0,-1,30
+Motorola,Unknown_4dtv 0--1,down,G.I.4DTV,0,-1,32
+Motorola,Unknown_4dtv 0--1,up,G.I.4DTV,0,-1,35
+Motorola,Unknown_4dtv 0--1,num_0,G.I.4DTV,0,-1,36
+NEC,TV 24--1,power,NEC1,24,-1,8
+NEC,TV 24--1,mute,NEC1,24,-1,9
+NEC,TV 24--1,info,NEC1,24,-1,15
+NEC,TV 24-24,power,NEC1,24,24,192
+NEC,TV 24-24,aspect,NEC1,24,24,203
+NEC,TV 4--1,power,NEC1,4,-1,8
+NEC,TV 4--1,mute,NEC1,4,-1,10
+NEC,TV 4--1,num_0,NEC1,4,-1,16
+NEC,TV 4--1,num_1,NEC1,4,-1,17
+NEC,TV 4--1,num_2,NEC1,4,-1,18
+NEC,TV 4--1,num_3,NEC1,4,-1,19
+NEC,TV 4--1,num_4,NEC1,4,-1,20
+NEC,TV 4--1,num_5,NEC1,4,-1,21
+NEC,TV 4--1,num_6,NEC1,4,-1,22
+NEC,TV 4--1,num_7,NEC1,4,-1,23
+NEC,TV 4--1,num_8,NEC1,4,-1,24
+NEC,TV 4--1,num_9,NEC1,4,-1,25
+NEC,TV 4--1,sleep,NEC1,4,-1,26
+NEC,TV 4--1,last_ch,NEC1,4,-1,27
+NET TV,TV 2--1,info,Proton,2,-1,0
+NET TV,TV 2--1,sleep,Proton,2,-1,7
+NET TV,TV 2--1,back,Proton,2,-1,8
+NET TV,TV 2--1,mute,Proton,2,-1,9
+NET TV,TV 2--1,exit,Proton,2,-1,12
+NET TV,TV 2--1,power,Proton,2,-1,14
+NET TV,TV 2--1,num_0,Proton,2,-1,16
+NET TV,TV 2--1,num_1,Proton,2,-1,17
+NET TV,TV 2--1,num_2,Proton,2,-1,18
+NET TV,TV 2--1,num_3,Proton,2,-1,19
+NET TV,TV 2--1,num_4,Proton,2,-1,20
+NET TV,TV 2--1,num_5,Proton,2,-1,21
+NET TV,TV 2--1,num_6,Proton,2,-1,22
+NET TV,TV 2--1,num_7,Proton,2,-1,23
+NET TV,TV 2--1,num_8,Proton,2,-1,24
+NET TV,TV 2--1,num_9,Proton,2,-1,25
+NET TV,TV 2--1,mode,Proton,2,-1,88
+Nagra,Unknown_TVA 8--1,num_0,NEC,8,-1,0
+Nagra,Unknown_TVA 8--1,num_1,NEC,8,-1,1
+Nagra,Unknown_TVA 8--1,num_2,NEC,8,-1,2
+Nagra,Unknown_TVA 8--1,num_3,NEC,8,-1,3
+Nagra,Unknown_TVA 8--1,num_4,NEC,8,-1,4
+Nagra,Unknown_TVA 8--1,num_5,NEC,8,-1,5
+Nagra,Unknown_TVA 8--1,num_6,NEC,8,-1,6
+Nagra,Unknown_TVA 8--1,num_7,NEC,8,-1,7
+Nagra,Unknown_TVA 8--1,num_8,NEC,8,-1,8
+Nagra,Unknown_TVA 8--1,num_9,NEC,8,-1,9
+Nagra,Unknown_TVA 8--1,power,NEC,8,-1,10
+Nagra,Unknown_TVA 8--1,mute,NEC,8,-1,11
+Nagra,Unknown_TVA 8--1,menu,NEC,8,-1,12
+Nagra,Unknown_TVA 8--1,vol_down,NEC,8,-1,14
+Nagra,Unknown_TVA 8--1,ch_down,NEC,8,-1,16
+Nagra,Unknown_TVA 8--1,up,NEC,8,-1,17
+Nagra,Unknown_TVA 8--1,down,NEC,8,-1,18
+Nagra,Unknown_TVA 8--1,left,NEC,8,-1,19
+Nagra,Unknown_TVA 8--1,right,NEC,8,-1,20
+Nagra,Unknown_TVA 8--1,ok,NEC,8,-1,29
+Nagra,Unknown_TVA 8--1,vol_up,NEC,8,-1,31
+Nagra,Unknown_TVA 8--1,ch_up,NEC,8,-1,32
+Onida,Unknown_TVE 3--1,sleep,JVC,3,-1,3
+Onida,Unknown_TVE 3--1,info,JVC,3,-1,4
+Onida,Unknown_TVE 3--1,power,JVC,3,-1,23
+Onida,Unknown_TVE 3--1,ch_up,JVC,3,-1,25
+Onida,Unknown_TVE 3--1,mute,JVC,3,-1,28
+Onida,Unknown_TVE 3--1,vol_up,JVC,3,-1,30
+Onida,Unknown_TVE 3--1,vol_down,JVC,3,-1,31
+Onida,Unknown_TVE 3--1,num_0,JVC,3,-1,32
+Onida,Unknown_TVE 3--1,num_1,JVC,3,-1,33
+Onida,Unknown_TVE 3--1,num_2,JVC,3,-1,34
+Onida,Unknown_TVE 3--1,num_3,JVC,3,-1,35
+Onida,Unknown_TVE 3--1,num_4,JVC,3,-1,36
+Onida,Unknown_TVE 3--1,num_5,JVC,3,-1,37
+Onida,Unknown_TVE 3--1,num_6,JVC,3,-1,38
+Onida,Unknown_TVE 3--1,num_7,JVC,3,-1,39
+Onida,Unknown_TVE 3--1,num_8,JVC,3,-1,40
+Onida,Unknown_TVE 3--1,num_9,JVC,3,-1,41
+Onida,Unknown_TVE 3--1,menu,JVC,3,-1,122
+Open Box,TV sat receiver 128-255,up,NEC1,128,255,0
+Open Box,TV sat receiver 128-255,down,NEC1,128,255,1
+Open Box,TV sat receiver 128-255,right,NEC1,128,255,2
+Open Box,TV sat receiver 128-255,left,NEC1,128,255,3
+Open Box,TV sat receiver 128-255,menu,NEC1,128,255,4
+Open Box,TV sat receiver 128-255,play,NEC1,128,255,7
+Open Box,TV sat receiver 128-255,pause,NEC1,128,255,11
+Open Box,TV sat receiver 128-255,mute,NEC1,128,255,13
+Open Box,TV sat receiver 128-255,ff,NEC1,128,255,14
+Open Box,TV sat receiver 128-255,aspect,NEC1,128,255,15
+Open Box,TV sat receiver 128-255,num_0,NEC1,128,255,16
+Open Box,TV sat receiver 128-255,num_1,NEC1,128,255,17
+Open Box,TV sat receiver 128-255,num_2,NEC1,128,255,18
+Open Box,TV sat receiver 128-255,num_3,NEC1,128,255,19
+Open Box,TV sat receiver 128-255,num_4,NEC1,128,255,20
+Open Box,TV sat receiver 128-255,num_5,NEC1,128,255,21
+Open Box,TV sat receiver 128-255,num_6,NEC1,128,255,22
+Open Box,TV sat receiver 128-255,num_7,NEC1,128,255,23
+Open Box,TV sat receiver 128-255,num_8,NEC1,128,255,24
+Open Box,TV sat receiver 128-255,num_9,NEC1,128,255,25
+Open Box,TV sat receiver 128-255,exit,NEC1,128,255,27
+Open Box,TV sat receiver 128-255,rewind,NEC1,128,255,29
+Open Box,TV sat receiver 128-255,info,NEC1,128,255,30
+Open Box,TV sat receiver 128-255,ok,NEC1,128,255,31
+Open Box,TV sat receiver 128-255,sleep,NEC1,128,255,70
+Open Box,TV sat receiver 128-255,text,NEC1,128,255,71
+Open Box,TV sat receiver 128-255,subtitle,NEC1,128,255,92
+Open Box,TV sat receiver 128-255,stop,NEC1,128,255,94
+Panasonic,HDTV Tuner 128-2,num_1,Panasonic,128,2,160
+Panasonic,HDTV Tuner 128-2,num_2,Panasonic,128,2,161
+Panasonic,HDTV Tuner 128-2,num_3,Panasonic,128,2,162
+Panasonic,HDTV Tuner 128-2,num_4,Panasonic,128,2,163
+Panasonic,HDTV Tuner 128-2,num_5,Panasonic,128,2,164
+Panasonic,HDTV Tuner 128-2,num_6,Panasonic,128,2,165
+Panasonic,HDTV Tuner 128-2,num_7,Panasonic,128,2,166
+Panasonic,HDTV Tuner 128-2,num_8,Panasonic,128,2,167
+Panasonic,HDTV Tuner 128-2,num_9,Panasonic,128,2,168
+Panasonic,HDTV Tuner 128-2,num_0,Panasonic,128,2,169
+Panasonic,HDTV Tuner 128-2,info,Panasonic,128,2,185
+Panasonic,HDTV Tuner 128-2,power,Panasonic,128,2,189
+Panasonic,HDTV Tuner 128-2,ok,Panasonic,128,2,195
+Panasonic,HDTV Tuner 128-2,guide,Panasonic,128,2,197
+Panasonic,HDTV Tuner 128-2,exit,Panasonic,128,2,198
+Panasonic,HDTV Tuner 128-2,up,Panasonic,128,2,202
+Panasonic,HDTV Tuner 128-2,down,Panasonic,128,2,203
+Panasonic,HDTV Tuner 128-2,left,Panasonic,128,2,205
+Panasonic,HDTV Tuner 128-2,right,Panasonic,128,2,206
+Panasonic,TV 128-0,sleep,Panasonic,128,0,15
+Panasonic,TV 128-0,num_1,Panasonic,128,0,16
+Panasonic,TV 128-0,num_2,Panasonic,128,0,17
+Panasonic,TV 128-0,num_3,Panasonic,128,0,18
+Panasonic,TV 128-0,num_4,Panasonic,128,0,19
+Panasonic,TV 128-0,num_5,Panasonic,128,0,20
+Panasonic,TV 128-0,num_6,Panasonic,128,0,21
+Panasonic,TV 128-0,num_7,Panasonic,128,0,22
+Panasonic,TV 128-0,num_8,Panasonic,128,0,23
+Panasonic,TV 128-0,num_9,Panasonic,128,0,24
+Panasonic,TV 128-0,vol_up,Panasonic,128,0,32
+Panasonic,TV 128-0,vol_down,Panasonic,128,0,33
+Panasonic,TV 128-0,ch_up,Panasonic,128,0,52
+Panasonic,TV 128-0,ch_down,Panasonic,128,0,53
+Panasonic,TV 128-0,power,Panasonic,128,0,62
+Panasonic,TV 128-0,up,Panasonic,128,0,74
+Panasonic,TV 128-0,down,Panasonic,128,0,75
+Panasonic,TV 128-0,left,Panasonic,128,0,78
+Panasonic,TV 128-0,right,Panasonic,128,0,79
+Panasonic,TV 128-0,menu,Panasonic,128,0,82
+Panasonic,TV 128-0,exit,Panasonic,128,0,211
+Panasonic,TV 128-0,back,Panasonic,128,0,212
+Panasonic,TV 128-1,subtitle,Panasonic,128,1,5
+Panasonic,TV 128-9,guide,Panasonic,128,9,135
+Panasonic,TV 128-9,pause,Panasonic,128,9,193
+Panasonic,TV 128-9,play,Panasonic,128,9,192
+Panasonic,TV 128-9,stop,Panasonic,128,9,194
+Panasonic,TV 128-9,ff,Panasonic,128,9,195
+Panasonic,TV 128-9,rewind,Panasonic,128,9,196
+Panasonic,TV 128-9,prev,Panasonic,128,9,220
+Panasonic,TV 128-9,next,Panasonic,128,9,221
+Panasonic,Unknown_TV 0--1,mute,Panasonic_Old,0,-1,0
+Panasonic,Unknown_TV 0--1,sleep,Panasonic_Old,0,-1,11
+Panasonic,Unknown_TV 0--1,num_1,Panasonic_Old,0,-1,16
+Panasonic,Unknown_TV 0--1,num_2,Panasonic_Old,0,-1,17
+Panasonic,Unknown_TV 0--1,num_3,Panasonic_Old,0,-1,18
+Panasonic,Unknown_TV 0--1,num_4,Panasonic_Old,0,-1,19
+Panasonic,Unknown_TV 0--1,num_5,Panasonic_Old,0,-1,20
+Panasonic,Unknown_TV 0--1,num_6,Panasonic_Old,0,-1,21
+Panasonic,Unknown_TV 0--1,num_7,Panasonic_Old,0,-1,22
+Panasonic,Unknown_TV 0--1,num_8,Panasonic_Old,0,-1,23
+Panasonic,Unknown_TV 0--1,num_9,Panasonic_Old,0,-1,24
+Panasonic,Unknown_TV 0--1,num_0,Panasonic_Old,0,-1,25
+Panasonic,Unknown_TV 0--1,power,Panasonic_Old,0,-1,32
+Panasonic,Unknown_TV 0--1,ch_up,Panasonic_Old,0,-1,34
+Panasonic,Unknown_TV 0--1,ch_down,Panasonic_Old,0,-1,35
+Panasonic,Unknown_TV 0--1,vol_up,Panasonic_Old,0,-1,36
+Panasonic,Unknown_TV 0--1,vol_down,Panasonic_Old,0,-1,37
+Philips,TV 0--1,num_0,RC5,0,-1,0
+Philips,TV 0--1,num_1,RC5,0,-1,1
+Philips,TV 0--1,num_2,RC5,0,-1,2
+Philips,TV 0--1,num_3,RC5,0,-1,3
+Philips,TV 0--1,num_4,RC5,0,-1,4
+Philips,TV 0--1,num_5,RC5,0,-1,5
+Philips,TV 0--1,num_6,RC5,0,-1,6
+Philips,TV 0--1,num_7,RC5,0,-1,7
+Philips,TV 0--1,num_8,RC5,0,-1,8
+Philips,TV 0--1,num_9,RC5,0,-1,9
+Philips,TV 0--1,power,RC5,0,-1,12
+Philips,TV 0--1,mute,RC5,0,-1,13
+Philips,TV 0--1,exit,RC5,0,-1,15
+Philips,TV 0--1,info,RC5,0,-1,15
+Philips,TV 0--1,up,RC5,0,-1,28
+Philips,TV 0--1,down,RC5,0,-1,29
+Philips,TV 0--1,sleep,RC5,0,-1,38
+Philips,TV 0--1,right,RC5,0,-1,43
+Philips,TV 0--1,left,RC5,0,-1,44
+Philips,TV 0--1,menu,RC5,0,-1,46
+Philips,Unknown_TV 0--1,num_0,RC5,0,-1,0
+Philips,Unknown_TV 0--1,num_1,RC5,0,-1,1
+Philips,Unknown_TV 0--1,num_2,RC5,0,-1,2
+Philips,Unknown_TV 0--1,num_3,RC5,0,-1,3
+Philips,Unknown_TV 0--1,num_4,RC5,0,-1,4
+Philips,Unknown_TV 0--1,num_5,RC5,0,-1,5
+Philips,Unknown_TV 0--1,num_6,RC5,0,-1,6
+Philips,Unknown_TV 0--1,num_7,RC5,0,-1,7
+Philips,Unknown_TV 0--1,num_8,RC5,0,-1,8
+Philips,Unknown_TV 0--1,num_9,RC5,0,-1,9
+Philips,Unknown_TV 0--1,power,RC5,0,-1,12
+Philips,Unknown_TV 0--1,mute,RC5,0,-1,13
+Philips,Unknown_TV 0--1,vol_up,RC5,0,-1,16
+Philips,Unknown_TV 0--1,vol_down,RC5,0,-1,17
+Philips,Unknown_TV 0--1,sleep,RC5,0,-1,55
+Philips,Unknown_TV 0--1,input,RC5,0,-1,56
+Pinnacle Systems,Unknown_PCTV 7--1,mute,RC5,7,-1,0
+Pinnacle Systems,Unknown_PCTV 7--1,exit,RC5,7,-1,3
+Pinnacle Systems,Unknown_PCTV 7--1,rewind,RC5,7,-1,4
+Pinnacle Systems,Unknown_PCTV 7--1,stop,RC5,7,-1,5
+Pinnacle Systems,Unknown_PCTV 7--1,play,RC5,7,-1,6
+Pinnacle Systems,Unknown_PCTV 7--1,ff,RC5,7,-1,7
+Pinnacle Systems,Unknown_PCTV 7--1,num_1,RC5,7,-1,8
+Pinnacle Systems,Unknown_PCTV 7--1,num_2,RC5,7,-1,9
+Pinnacle Systems,Unknown_PCTV 7--1,num_3,RC5,7,-1,10
+Pinnacle Systems,Unknown_PCTV 7--1,vol_up,RC5,7,-1,11
+Pinnacle Systems,Unknown_PCTV 7--1,num_4,RC5,7,-1,12
+Pinnacle Systems,Unknown_PCTV 7--1,num_5,RC5,7,-1,13
+Pinnacle Systems,Unknown_PCTV 7--1,num_6,RC5,7,-1,14
+Pinnacle Systems,Unknown_PCTV 7--1,vol_down,RC5,7,-1,15
+Pinnacle Systems,Unknown_PCTV 7--1,num_7,RC5,7,-1,16
+Pinnacle Systems,Unknown_PCTV 7--1,num_8,RC5,7,-1,17
+Pinnacle Systems,Unknown_PCTV 7--1,num_9,RC5,7,-1,18
+Pinnacle Systems,Unknown_PCTV 7--1,ch_up,RC5,7,-1,19
+Pinnacle Systems,Unknown_PCTV 7--1,num_0,RC5,7,-1,21
+Pinnacle Systems,Unknown_PCTV 7--1,ch_down,RC5,7,-1,23
+Pioneer,TV 170--1,num_0,Pioneer,170,-1,0
+Pioneer,TV 170--1,num_1,Pioneer,170,-1,1
+Pioneer,TV 170--1,num_2,Pioneer,170,-1,2
+Pioneer,TV 170--1,num_3,Pioneer,170,-1,3
+Pioneer,TV 170--1,num_4,Pioneer,170,-1,4
+Pioneer,TV 170--1,num_5,Pioneer,170,-1,5
+Pioneer,TV 170--1,num_6,Pioneer,170,-1,6
+Pioneer,TV 170--1,num_7,Pioneer,170,-1,7
+Pioneer,TV 170--1,num_8,Pioneer,170,-1,8
+Pioneer,TV 170--1,num_9,Pioneer,170,-1,9
+Pioneer,TV 170--1,power,Pioneer,170,-1,28
+Pioneer,TV 170--1,ok,Pioneer,170,-1,31
+Pioneer,TV 170--1,sleep,Pioneer,170,-1,72
+Pioneer,TV 170--1,mute,Pioneer,170,-1,73
+Pioneer,TV 170--1,info,Pioneer,170,-1,74
+Pioneer,TV 170--1,input,Pioneer,170,-1,87
+Pioneer,TV 170--1,back,Pioneer,170,-1,92
+Pioneer,TV 170--1,menu,Pioneer,170,-1,139
+Pioneer,TV 170--1,right,Pioneer,170,-1,148
+Pioneer,TV 170--1,left,Pioneer,170,-1,149
+Pioneer,TV 170--1,up,Pioneer,170,-1,150
+Pioneer,TV 170--1,down,Pioneer,170,-1,151
+Pioneer,TV 170--1,mode,Pioneer,170,-1,211
+PixelView,Unknown_PlayTV 134-107,num_1,NEC,134,107,1
+PixelView,Unknown_PlayTV 134-107,num_0,NEC,134,107,2
+PixelView,Unknown_PlayTV 134-107,num_4,NEC,134,107,5
+PixelView,Unknown_PlayTV 134-107,num_7,NEC,134,107,6
+PixelView,Unknown_PlayTV 134-107,play,NEC,134,107,8
+PixelView,Unknown_PlayTV 134-107,num_5,NEC,134,107,9
+PixelView,Unknown_PlayTV 134-107,num_8,NEC,134,107,10
+PixelView,Unknown_PlayTV 134-107,num_2,NEC,134,107,11
+PixelView,Unknown_PlayTV 134-107,ff,NEC,134,107,12
+PixelView,Unknown_PlayTV 134-107,mode,NEC,134,107,14
+PixelView,Unknown_PlayTV 134-107,pause,NEC,134,107,15
+PixelView,Unknown_PlayTV 134-107,num_9,NEC,134,107,18
+PixelView,Unknown_PlayTV 134-107,ch_down,NEC,134,107,20
+PixelView,Unknown_PlayTV 134-107,num_6,NEC,134,107,21
+PixelView,Unknown_PlayTV 134-107,ch_up,NEC,134,107,22
+PixelView,Unknown_PlayTV 134-107,vol_down,NEC,134,107,23
+PixelView,Unknown_PlayTV 134-107,mute,NEC,134,107,24
+PixelView,Unknown_PlayTV 134-107,num_3,NEC,134,107,27
+PixelView,Unknown_PlayTV 134-107,aspect,NEC,134,107,28
+PixelView,Unknown_PlayTV 134-107,stop,NEC,134,107,29
+PixelView,Unknown_PlayTV 134-107,power,NEC,134,107,30
+PixelView,Unknown_PlayTV 134-107,vol_up,NEC,134,107,31
+Proscan,TV 15--1,menu,RCA-38,15,-1,8
+Proscan,TV 15--1,guide,RCA,15,-1,26
+Proscan,TV 15--1,last_ch,RCA-38,15,-1,39
+Proscan,TV 15--1,num_0,RCA-38,15,-1,48
+Proscan,TV 15--1,num_1,RCA-38,15,-1,49
+Proscan,TV 15--1,num_2,RCA-38,15,-1,50
+Proscan,TV 15--1,num_3,RCA-38,15,-1,51
+Proscan,TV 15--1,num_4,RCA-38,15,-1,52
+Proscan,TV 15--1,num_5,RCA-38,15,-1,53
+Proscan,TV 15--1,num_6,RCA-38,15,-1,54
+Proscan,TV 15--1,num_7,RCA-38,15,-1,55
+Proscan,TV 15--1,num_8,RCA-38,15,-1,56
+Proscan,TV 15--1,num_9,RCA-38,15,-1,57
+Proscan,TV 15--1,power,RCA,15,-1,58
+Proscan,TV 15--1,info,RCA-38,15,-1,60
+Proscan,TV 15--1,mute,RCA-38,15,-1,63
+Proton,TV 17--1,power,Proton,17,-1,8
+Proton,TV 17--1,mute,Proton,17,-1,9
+Proton,TV 17--1,info,Proton,17,-1,13
+Proton,TV 17--1,ok,Proton,17,-1,158
+Proton,TV 3--1,power,Proton,3,-1,0
+Proton,TV 3--1,input,Proton,3,-1,4
+Proton,TV 3--1,last_ch,Proton,3,-1,5
+Proton,TV 3--1,sleep,Proton,3,-1,12
+Proton,TV 3--1,mute,Proton,3,-1,15
+Proton,TV 3--1,ok,Proton,3,-1,17
+Proton,TV 3--1,num_1,Proton,3,-1,20
+Proton,TV 3--1,num_2,Proton,3,-1,21
+Proton,TV 3--1,num_3,Proton,3,-1,22
+Proton,TV 3--1,num_4,Proton,3,-1,24
+Proton,TV 3--1,num_5,Proton,3,-1,25
+Proton,TV 3--1,num_6,Proton,3,-1,26
+Proton,TV 3--1,num_7,Proton,3,-1,28
+Proton,TV 3--1,num_8,Proton,3,-1,29
+Proton,TV 3--1,num_9,Proton,3,-1,30
+Proton,TV 3--1,num_0,Proton,3,-1,31
+Proton,TV 4--1,power,NEC1,4,-1,8
+Proton,TV 4--1,mute,NEC1,4,-1,9
+Proton,TV 4--1,num_0,NEC1,4,-1,16
+Proton,TV 4--1,num_1,NEC1,4,-1,17
+Proton,TV 4--1,num_2,NEC1,4,-1,18
+Proton,TV 4--1,num_3,NEC1,4,-1,19
+Proton,TV 4--1,num_4,NEC1,4,-1,20
+Proton,TV 4--1,num_5,NEC1,4,-1,21
+Proton,TV 4--1,num_6,NEC1,4,-1,22
+Proton,TV 4--1,num_7,NEC1,4,-1,23
+Proton,TV 4--1,num_8,NEC1,4,-1,24
+Proton,TV 4--1,num_9,NEC1,4,-1,25
+Quasar,TV 128-0,sleep,Panasonic,128,0,15
+Quasar,TV 128-0,num_1,Panasonic,128,0,16
+Quasar,TV 128-0,num_2,Panasonic,128,0,17
+Quasar,TV 128-0,num_3,Panasonic,128,0,18
+Quasar,TV 128-0,num_4,Panasonic,128,0,19
+Quasar,TV 128-0,num_5,Panasonic,128,0,20
+Quasar,TV 128-0,num_6,Panasonic,128,0,21
+Quasar,TV 128-0,num_7,Panasonic,128,0,22
+Quasar,TV 128-0,num_8,Panasonic,128,0,23
+Quasar,TV 128-0,num_9,Panasonic,128,0,24
+Quasar,TV 128-0,num_0,Panasonic,128,0,25
+Quasar,TV 128-0,mute,Panasonic,128,0,50
+Quasar,TV 128-0,last_ch,Panasonic,128,0,57
+Quasar,TV 128-0,power,Panasonic,128,0,61
+RCA,TV 15--1,menu,RCA,15,-1,8
+RCA,TV 15--1,guide,RCA,15,-1,26
+RCA,TV 15--1,last_ch,RCA-38,15,-1,39
+RCA,TV 15--1,power,RCA,15,-1,42
+RCA,TV 15--1,ch_down,RCA,15,-1,44
+RCA,TV 15--1,ch_up,RCA,15,-1,45
+RCA,TV 15--1,vol_down,RCA,15,-1,46
+RCA,TV 15--1,vol_up,RCA,15,-1,47
+RCA,TV 15--1,num_0,RCA,15,-1,48
+RCA,TV 15--1,num_1,RCA,15,-1,49
+RCA,TV 15--1,num_2,RCA,15,-1,50
+RCA,TV 15--1,num_3,RCA,15,-1,51
+RCA,TV 15--1,num_4,RCA,15,-1,52
+RCA,TV 15--1,num_5,RCA,15,-1,53
+RCA,TV 15--1,num_6,RCA,15,-1,54
+RCA,TV 15--1,num_7,RCA,15,-1,55
+RCA,TV 15--1,num_8,RCA,15,-1,56
+RCA,TV 15--1,num_9,RCA,15,-1,57
+RCA,TV 15--1,info,RCA,15,-1,60
+RCA,TV 15--1,mute,RCA-38,15,-1,63
+RCA,TV 15--1,left,RCA,15,-1,86
+RCA,TV 15--1,right,RCA,15,-1,87
+RCA,TV 15--1,down,RCA,15,-1,88
+RCA,TV 15--1,up,RCA,15,-1,89
+RCA,TV 15--1,input,RCA-38,15,-1,163
+RCA,Unknown_TV 15--1,power,RCA-38,15,-1,42
+RCA,Unknown_TV 15--1,vol_down,RCA-38,15,-1,44
+RCA,Unknown_TV 15--1,vol_up,RCA-38,15,-1,45
+RCA,Unknown_TV 15--1,info,RCA-38,15,-1,60
+RCA,Unknown_TV 15--1,play,RCA-38,15,-1,63
+RCA,Unknown_TV 15--1,ok,RCA-38,15,-1,244
+Samsung,Rear Projection DLP TV 7-7,power,NECx2,7,7,152
+Samsung,TV 7-7,power,NECx2,7,7,2
+Samsung,TV 7-7,num_1,NECx2,7,7,4
+Samsung,TV 7-7,num_2,NECx2,7,7,5
+Samsung,TV 7-7,num_3,NECx2,7,7,6
+Samsung,TV 7-7,num_4,NECx2,7,7,8
+Samsung,TV 7-7,num_5,NECx2,7,7,9
+Samsung,TV 7-7,num_6,NECx2,7,7,10
+Samsung,TV 7-7,num_7,NECx2,7,7,12
+Samsung,TV 7-7,num_8,NECx2,7,7,13
+Samsung,TV 7-7,num_9,NECx2,7,7,14
+Samsung,TV 7-7,mute,NECx2,7,7,15
+Samsung,TV 7-7,num_0,NECx2,7,7,17
+Samsung,TV 7-7,menu,NECx2,7,7,26
+Samsung,TV 7-7,info,NECx2,7,7,31
+Samsung,TV 7-7,exit,NECx2,7,7,45
+Samsung,TV 7-7,guide,NECx2,7,7,79
+Samsung,TV 7-7,back,NECx2,7,7,88
+Samsung,TV 7-7,up,NECx2,7,7,96
+Samsung,TV 7-7,down,NECx2,7,7,97
+Samsung,TV 7-7,right,NECx2,7,7,98
+Samsung,TV 7-7,left,NECx2,7,7,101
+Samsung,TV 7-7,ok,NECx2,7,7,104
+Samsung,Unknown_TV 7-7,power,NECx2,7,7,2
+Samsung,Unknown_TV 7-7,sleep,NECx2,7,7,3
+Samsung,Unknown_TV 7-7,num_1,NECx2,7,7,4
+Samsung,Unknown_TV 7-7,num_2,NECx2,7,7,5
+Samsung,Unknown_TV 7-7,num_3,NECx2,7,7,6
+Samsung,Unknown_TV 7-7,vol_up,NECx2,7,7,7
+Samsung,Unknown_TV 7-7,num_4,NECx2,7,7,8
+Samsung,Unknown_TV 7-7,num_5,NECx2,7,7,9
+Samsung,Unknown_TV 7-7,num_6,NECx2,7,7,10
+Samsung,Unknown_TV 7-7,vol_down,NECx2,7,7,11
+Samsung,Unknown_TV 7-7,num_7,NECx2,7,7,12
+Samsung,Unknown_TV 7-7,num_8,NECx2,7,7,13
+Samsung,Unknown_TV 7-7,num_9,NECx2,7,7,14
+Samsung,Unknown_TV 7-7,mute,NECx2,7,7,15
+Samsung,Unknown_TV 7-7,ch_down,NECx2,7,7,16
+Samsung,Unknown_TV 7-7,num_0,NECx2,7,7,17
+Samsung,Unknown_TV 7-7,ch_up,NECx2,7,7,18
+Samsung,Unknown_TV 7-7,menu,NECx2,7,7,26
+Samsung,Unknown_TV 7-7,info,NECx2,7,7,31
+Sanyo,TV 56--1,num_0,NEC1,56,-1,0
+Sanyo,TV 56--1,num_1,NEC1,56,-1,1
+Sanyo,TV 56--1,num_2,NEC1,56,-1,2
+Sanyo,TV 56--1,num_3,NEC1,56,-1,3
+Sanyo,TV 56--1,num_4,NEC1,56,-1,4
+Sanyo,TV 56--1,num_5,NEC1,56,-1,5
+Sanyo,TV 56--1,num_6,NEC1,56,-1,6
+Sanyo,TV 56--1,num_7,NEC1,56,-1,7
+Sanyo,TV 56--1,num_8,NEC1,56,-1,8
+Sanyo,TV 56--1,num_9,NEC1,56,-1,9
+Sanyo,TV 56--1,info,NEC1,56,-1,12
+Sanyo,TV 56--1,sleep,NEC1,56,-1,13
+Sanyo,TV 56--1,subtitle,NEC1,56,-1,17
+Sanyo,TV 56--1,power,NEC1,56,-1,18
+Sanyo,TV 56--1,menu,NEC1,56,-1,23
+Sanyo,TV 56--1,mute,NEC1,56,-1,24
+Sanyo,TV 56--1,last_ch,NEC1,56,-1,25
+Sanyo,Unknown_TV 56--1,num_0,NEC,56,-1,0
+Sanyo,Unknown_TV 56--1,num_1,NEC,56,-1,1
+Sanyo,Unknown_TV 56--1,num_2,NEC,56,-1,2
+Sanyo,Unknown_TV 56--1,num_3,NEC,56,-1,3
+Sanyo,Unknown_TV 56--1,num_4,NEC,56,-1,4
+Sanyo,Unknown_TV 56--1,num_5,NEC,56,-1,5
+Sanyo,Unknown_TV 56--1,num_6,NEC,56,-1,6
+Sanyo,Unknown_TV 56--1,num_7,NEC,56,-1,7
+Sanyo,Unknown_TV 56--1,num_8,NEC,56,-1,8
+Sanyo,Unknown_TV 56--1,num_9,NEC,56,-1,9
+Sanyo,Unknown_TV 56--1,info,NEC,56,-1,12
+Sanyo,Unknown_TV 56--1,sleep,NEC,56,-1,13
+Sanyo,Unknown_TV 56--1,vol_up,NEC,56,-1,14
+Sanyo,Unknown_TV 56--1,vol_down,NEC,56,-1,15
+Sanyo,Unknown_TV 56--1,power,NEC,56,-1,18
+Sanyo,Unknown_TV 56--1,menu,NEC,56,-1,23
+Sanyo,Unknown_TV 56--1,ch_down,NEC,56,-1,25
+Sanyo,Unknown_sanyo-tv01 56--1,num_0,NEC,56,-1,0
+Sanyo,Unknown_sanyo-tv01 56--1,num_1,NEC,56,-1,1
+Sanyo,Unknown_sanyo-tv01 56--1,num_2,NEC,56,-1,2
+Sanyo,Unknown_sanyo-tv01 56--1,num_3,NEC,56,-1,3
+Sanyo,Unknown_sanyo-tv01 56--1,num_4,NEC,56,-1,4
+Sanyo,Unknown_sanyo-tv01 56--1,num_5,NEC,56,-1,5
+Sanyo,Unknown_sanyo-tv01 56--1,num_6,NEC,56,-1,6
+Sanyo,Unknown_sanyo-tv01 56--1,num_7,NEC,56,-1,7
+Sanyo,Unknown_sanyo-tv01 56--1,num_8,NEC,56,-1,8
+Sanyo,Unknown_sanyo-tv01 56--1,num_9,NEC,56,-1,9
+Sanyo,Unknown_sanyo-tv01 56--1,ch_up,NEC,56,-1,10
+Sanyo,Unknown_sanyo-tv01 56--1,ch_down,NEC,56,-1,11
+Sanyo,Unknown_sanyo-tv01 56--1,info,NEC,56,-1,12
+Sanyo,Unknown_sanyo-tv01 56--1,sleep,NEC,56,-1,13
+Sanyo,Unknown_sanyo-tv01 56--1,vol_up,NEC,56,-1,14
+Sanyo,Unknown_sanyo-tv01 56--1,vol_down,NEC,56,-1,15
+Sanyo,Unknown_sanyo-tv01 56--1,power,NEC,56,-1,18
+Sanyo,Unknown_sanyo-tv01 56--1,settings,NEC,56,-1,23
+Sanyo,Unknown_sanyo-tv01 56--1,mute,NEC,56,-1,24
+Sanyo,Unknown_sanyo-tv01 56--1,menu,NEC,56,-1,31
+Seleco,TV 0--1,power,Barco,0,-1,1
+Seleco,TV 0--1,num_1,Barco,0,-1,16
+Seleco,TV 0--1,num_2,Barco,0,-1,17
+Seleco,TV 0--1,num_3,Barco,0,-1,18
+Seleco,TV 0--1,num_4,Barco,0,-1,19
+Seleco,TV 0--1,num_5,Barco,0,-1,20
+Seleco,TV 0--1,num_6,Barco,0,-1,21
+Seleco,TV 0--1,num_7,Barco,0,-1,22
+Seleco,TV 0--1,num_8,Barco,0,-1,23
+Seleco,TV 0--1,num_9,Barco,0,-1,24
+Seleco,TV 0--1,num_0,Barco,0,-1,25
+Seleco,TV 0--1,text,Barco,0,-1,32
+Sharp,TV 1--1,num_1,Sharp{2},1,-1,1
+Sharp,TV 1--1,num_2,Sharp,1,-1,2
+Sharp,TV 1--1,num_3,Sharp,1,-1,3
+Sharp,TV 1--1,num_4,Sharp,1,-1,4
+Sharp,TV 1--1,num_5,Sharp,1,-1,5
+Sharp,TV 1--1,num_6,Sharp,1,-1,6
+Sharp,TV 1--1,num_7,Sharp,1,-1,7
+Sharp,TV 1--1,num_8,Sharp,1,-1,8
+Sharp,TV 1--1,num_9,Sharp,1,-1,9
+Sharp,TV 1--1,num_0,Sharp,1,-1,10
+Sharp,TV 1--1,power,Sharp,1,-1,22
+Sharp,TV 1--1,mute,Sharp,1,-1,23
+Sharp,TV 1--1,info,Sharp,1,-1,27
+Sharp,TV 1--1,menu,Sharp,1,-1,32
+Sharp,TV 1--1,last_ch,Sharp,1,-1,47
+Sony,TV 1--1,num_1,Sony12,1,-1,0
+Sony,TV 1--1,num_2,Sony12,1,-1,1
+Sony,TV 1--1,num_3,Sony12,1,-1,2
+Sony,TV 1--1,num_4,Sony12,1,-1,3
+Sony,TV 1--1,num_5,Sony12,1,-1,4
+Sony,TV 1--1,num_6,Sony12,1,-1,5
+Sony,TV 1--1,num_7,Sony12,1,-1,6
+Sony,TV 1--1,num_8,Sony12,1,-1,7
+Sony,TV 1--1,num_9,Sony12,1,-1,8
+Sony,TV 1--1,num_0,Sony12,1,-1,9
+Sony,TV 1--1,ok,Sony12,1,-1,11
+Sony,TV 1--1,guide,Sony12,1,-1,14
+Sony,TV 1--1,ch_up,Sony12,1,-1,16
+Sony,TV 1--1,ch_down,Sony12,1,-1,17
+Sony,TV 1--1,vol_up,Sony12,1,-1,18
+Sony,TV 1--1,vol_down,Sony12,1,-1,19
+Sony,TV 1--1,mute,Sony12,1,-1,20
+Sony,TV 1--1,power,Sony12,1,-1,46
+Sony,TV 1--1,right,Sony12,1,-1,51
+Sony,TV 1--1,left,Sony12,1,-1,52
+Sony,TV 1--1,sleep,Sony12,1,-1,54
+Sony,TV 1--1,info,Sony12,1,-1,58
+Sony,TV 1--1,last_ch,Sony12,1,-1,59
+Sony,TV 1--1,text,Sony12,1,-1,63
+Sony,TV 1--1,menu,Sony12,1,-1,96
+Sony,TV 1--1,exit,Sony12,1,-1,99
+Sony,TV 1--1,up,Sony12,1,-1,116
+Sony,TV 1--1,down,Sony12,1,-1,117
+Sony,TV 151--1,stop,Sony15,151,-1,24
+Sony,TV 151--1,pause,Sony15,151,-1,25
+Sony,TV 151--1,play,Sony15,151,-1,26
+Sony,TV 151--1,rewind,Sony15,151,-1,27
+Sony,TV 151--1,ff,Sony15,151,-1,28
+Sony,TV 151--1,subtitle,Sony15,151,-1,40
+Sony,TV 151--1,prev,Sony15,151,-1,60
+Sony,TV 151--1,next,Sony15,151,-1,61
+Sony,TV 164--1,subtitle,Sony15,164,-1,16
+Sony,TV 164--1,aspect,Sony15,164,-1,50
+Sony,TV 164--1,mode,Sony15,164,-1,119
+Sony,TV 183--1,guide,Sony15,183,-1,110
+Sony,TV 3--1,aspect,Sony12,3,-1,79
+Sony,TV 84--1,menu,Sony15,84,-1,41
+Sony,TV 84--1,power,Sony15,84,-1,46
+Sony,TV 84--1,right,Sony15,84,-1,51
+Sony,TV 84--1,left,Sony15,84,-1,52
+Sony,TV 84--1,up,Sony15,84,-1,53
+Sony,TV 84--1,down,Sony15,84,-1,54
+Sony,Unknown_sonytv 1--1,num_1,Sony12,1,-1,0
+Sony,Unknown_sonytv 1--1,num_2,Sony12,1,-1,1
+Sony,Unknown_sonytv 1--1,num_3,Sony12,1,-1,2
+Sony,Unknown_sonytv 1--1,num_4,Sony12,1,-1,3
+Sony,Unknown_sonytv 1--1,num_5,Sony12,1,-1,4
+Sony,Unknown_sonytv 1--1,num_6,Sony12,1,-1,5
+Sony,Unknown_sonytv 1--1,num_7,Sony12,1,-1,6
+Sony,Unknown_sonytv 1--1,num_8,Sony12,1,-1,7
+Sony,Unknown_sonytv 1--1,num_9,Sony12,1,-1,8
+Sony,Unknown_sonytv 1--1,num_0,Sony12,1,-1,9
+Sony,Unknown_sonytv 1--1,vol_up,Sony12,1,-1,18
+Sony,Unknown_sonytv 1--1,vol_down,Sony12,1,-1,19
+Sony,Unknown_sonytv 1--1,mute,Sony12,1,-1,20
+Sony,Unknown_sonytv 1--1,power,Sony12,1,-1,21
+Sony,Unknown_sonytv 1--1,sleep,Sony12,1,-1,54
+Sony,Unknown_sonytv 1--1,info,Sony12,1,-1,58
+Sony,Unknown_sonytv 1--1,text,Sony12,1,-1,63
+Sony,Unknown_sonytv 1--1,ok,Sony12,1,-1,124
+Sony,Unknown_tv 1--1,num_1,Sony12,1,-1,0
+Sony,Unknown_tv 1--1,num_2,Sony12,1,-1,1
+Sony,Unknown_tv 1--1,num_3,Sony12,1,-1,2
+Sony,Unknown_tv 1--1,num_4,Sony12,1,-1,3
+Sony,Unknown_tv 1--1,num_5,Sony12,1,-1,4
+Sony,Unknown_tv 1--1,num_6,Sony12,1,-1,5
+Sony,Unknown_tv 1--1,num_7,Sony12,1,-1,6
+Sony,Unknown_tv 1--1,num_8,Sony12,1,-1,7
+Sony,Unknown_tv 1--1,num_9,Sony12,1,-1,8
+Sony,Unknown_tv 1--1,num_0,Sony12,1,-1,9
+Sony,Unknown_tv 1--1,ok,Sony12,1,-1,11
+Sony,Unknown_tv 1--1,ch_up,Sony12,1,-1,16
+Sony,Unknown_tv 1--1,ch_down,Sony12,1,-1,17
+Sony,Unknown_tv 1--1,vol_up,Sony12,1,-1,18
+Sony,Unknown_tv 1--1,vol_down,Sony12,1,-1,19
+Sony,Unknown_tv 1--1,mute,Sony12,1,-1,20
+Sony,Unknown_tv 1--1,power,Sony12,1,-1,21
+Sony,Unknown_tv 1--1,subtitle,Sony12,1,-1,40
+Sony,Unknown_tv 1--1,sleep,Sony12,1,-1,54
+Sony,Unknown_tv 1--1,info,Sony12,1,-1,96
+Sony,Unknown_tv 1--1,exit,Sony12,1,-1,99
+Sony,Unknown_tv 1--1,input,Sony12,1,-1,117
+Sony,Unknown_tv 2--1,num_1,Sony12,2,-1,0
+Sony,Unknown_tv 2--1,num_2,Sony12,2,-1,1
+Sony,Unknown_tv 2--1,num_3,Sony12,2,-1,2
+Sony,Unknown_tv 2--1,num_4,Sony12,2,-1,3
+Sony,Unknown_tv 2--1,num_5,Sony12,2,-1,4
+Sony,Unknown_tv 2--1,num_6,Sony12,2,-1,5
+Sony,Unknown_tv 2--1,num_7,Sony12,2,-1,6
+Sony,Unknown_tv 2--1,num_8,Sony12,2,-1,7
+Sony,Unknown_tv 2--1,num_9,Sony12,2,-1,8
+Sony,Unknown_tv 2--1,num_0,Sony12,2,-1,9
+Sony,Unknown_tv 2--1,ok,Sony12,2,-1,11
+Sony,Unknown_tv 2--1,ch_up,Sony12,2,-1,16
+Sony,Unknown_tv 2--1,ch_down,Sony12,2,-1,17
+Sony,Unknown_tv 2--1,vol_up,Sony12,2,-1,18
+Sony,Unknown_tv 2--1,vol_down,Sony12,2,-1,19
+Sony,Unknown_tv 2--1,power,Sony12,2,-1,21
+Sony,Unknown_tv 2--1,stop,Sony12,2,-1,24
+Sony,Unknown_tv 2--1,pause,Sony12,2,-1,25
+Sony,Unknown_tv 2--1,play,Sony12,2,-1,26
+Sony,Unknown_tv 2--1,sleep,Sony12,2,-1,54
+Sony,Unknown_tv 2--1,up,Sony12,2,-1,66
+Sony,Unknown_tv 2--1,down,Sony12,2,-1,67
+Sony,Unknown_tv 2--1,menu,Sony12,2,-1,77
+Sony,Unknown_tv 2--1,input,Sony12,2,-1,79
+Sony,Unknown_tv 2--1,next,Sony12,2,-1,93
+Sony,Unknown_tv 2--1,info,Sony12,2,-1,96
+Sony,Unknown_tv 2--1,right,Sony12,2,-1,97
+Sony,Unknown_tv 2--1,left,Sony12,2,-1,98
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_0,RC5,10,-1,0
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_1,RC5,10,-1,1
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_2,RC5,10,-1,2
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_3,RC5,10,-1,3
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_4,RC5,10,-1,4
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_5,RC5,10,-1,5
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_6,RC5,10,-1,6
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_7,RC5,10,-1,7
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_8,RC5,10,-1,8
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,num_9,RC5,10,-1,9
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,ff,RC5,10,-1,10
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,rewind,RC5,10,-1,11
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,power,RC5,10,-1,12
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,vol_up,RC5,10,-1,16
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,vol_down,RC5,10,-1,17
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,ch_up,RC5,10,-1,32
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,ch_down,RC5,10,-1,33
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,exit,RC5,10,-1,40
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,mute,RC5,10,-1,70
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,play,RC5,10,-1,79
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,up,RC5,10,-1,80
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,down,RC5,10,-1,81
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,left,RC5,10,-1,85
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,right,RC5,10,-1,86
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,ok,RC5,10,-1,87
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,pause,RC5,10,-1,97
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,menu,RC5,10,-1,106
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,text,RC5,10,-1,107
+Supportplus,Unknown_SP-URC-LCD-F15 10--1,stop,RC5,10,-1,108
+Symphonic,TV 41--1,sleep,Emerson,41,-1,11
+Symphonic,TV 41--1,info,Emerson,41,-1,15
+Symphonic,TV 41--1,num_1,Emerson,41,-1,31
+Symphonic,TV 41--1,power,Emerson,41,-1,32
+Symphonic,TV 41--1,num_2,Emerson,41,-1,33
+Symphonic,TV 41--1,num_3,Emerson,41,-1,34
+Symphonic,TV 41--1,num_4,Emerson,41,-1,35
+Symphonic,TV 41--1,num_5,Emerson,41,-1,36
+Symphonic,TV 41--1,num_6,Emerson,41,-1,37
+Symphonic,TV 41--1,num_7,Emerson,41,-1,38
+Symphonic,TV 41--1,num_8,Emerson,41,-1,39
+Symphonic,TV 41--1,num_9,Emerson,41,-1,40
+Symphonic,TV 41--1,num_0,Emerson,41,-1,41
+Symphonic,TV 41--1,ok,Emerson,41,-1,46
+Symphonic,TV 41--1,menu,Emerson,41,-1,47
+Symphonic,TV 41--1,mute,Emerson,41,-1,51
+TCL,TV 15--1,menu,RCA-38,15,-1,8
+TCL,TV 15--1,guide,RCA-38,15,-1,26
+TCL,TV 15--1,power,RCA-38,15,-1,42
+TCL,TV 15--1,num_0,RCA-38,15,-1,48
+TCL,TV 15--1,num_1,RCA-38,15,-1,49
+TCL,TV 15--1,num_2,RCA-38,15,-1,50
+TCL,TV 15--1,num_3,RCA-38,15,-1,51
+TCL,TV 15--1,num_4,RCA-38,15,-1,52
+TCL,TV 15--1,num_5,RCA-38,15,-1,53
+TCL,TV 15--1,num_6,RCA-38,15,-1,54
+TCL,TV 15--1,num_7,RCA-38,15,-1,55
+TCL,TV 15--1,num_8,RCA-38,15,-1,56
+TCL,TV 15--1,num_9,RCA-38,15,-1,57
+TCL,TV 15--1,info,RCA-38,15,-1,60
+TCL,TV 15--1,mute,RCA-38,15,-1,63
+TCL,TV 15--1,left,RCA-38,15,-1,86
+TCL,TV 15--1,right,RCA-38,15,-1,87
+TCL,TV 15--1,down,RCA-38,15,-1,88
+TCL,TV 15--1,up,RCA-38,15,-1,89
+TCL,TV 15--1,input,RCA-38,15,-1,163
+TCL,TV 15--1,stop,RCA-38,15,-1,228
+TCL,TV 15--1,play,RCA-38,15,-1,232
+TCL,TV 15--1,ok,RCA-38,15,-1,244
+TCUAG,Unknown_TVBOX 6--1,mute,Proton,6,-1,0
+TCUAG,Unknown_TVBOX 6--1,num_1,Proton,6,-1,2
+TCUAG,Unknown_TVBOX 6--1,num_2,Proton,6,-1,3
+TCUAG,Unknown_TVBOX 6--1,num_3,Proton,6,-1,4
+TCUAG,Unknown_TVBOX 6--1,num_4,Proton,6,-1,5
+TCUAG,Unknown_TVBOX 6--1,num_5,Proton,6,-1,6
+TCUAG,Unknown_TVBOX 6--1,num_6,Proton,6,-1,7
+TCUAG,Unknown_TVBOX 6--1,num_7,Proton,6,-1,8
+TCUAG,Unknown_TVBOX 6--1,num_8,Proton,6,-1,9
+TCUAG,Unknown_TVBOX 6--1,num_9,Proton,6,-1,10
+TCUAG,Unknown_TVBOX 6--1,num_0,Proton,6,-1,11
+TCUAG,Unknown_TVBOX 6--1,up,Proton,6,-1,13
+TCUAG,Unknown_TVBOX 6--1,left,Proton,6,-1,15
+TCUAG,Unknown_TVBOX 6--1,menu,Proton,6,-1,16
+TCUAG,Unknown_TVBOX 6--1,right,Proton,6,-1,17
+TCUAG,Unknown_TVBOX 6--1,down,Proton,6,-1,18
+TCUAG,Unknown_TVBOX 6--1,rewind,Proton,6,-1,22
+TCUAG,Unknown_TVBOX 6--1,ff,Proton,6,-1,24
+TCUAG,Unknown_TVBOX 6--1,stop,Proton,6,-1,26
+TCUAG,Unknown_TVBOX 6--1,pause,Proton,6,-1,52
+TCUAG,Unknown_TVBOX 6--1,guide,Proton,6,-1,54
+TELEFUNKEN,TV_1127 7--1,num_1,RECS80,7,-1,0
+TELEFUNKEN,TV_1127 7--1,num_4,RECS80,7,-1,1
+TELEFUNKEN,TV_1127 7--1,num_7,RECS80,7,-1,2
+TELEFUNKEN,TV_1127 7--1,mute,RECS80,7,-1,5
+TELEFUNKEN,TV_1127 7--1,num_2,RECS80,7,-1,8
+TELEFUNKEN,TV_1127 7--1,num_5,RECS80,7,-1,9
+TELEFUNKEN,TV_1127 7--1,num_8,RECS80,7,-1,10
+TELEFUNKEN,TV_1127 7--1,num_0,RECS80,7,-1,14
+TELEFUNKEN,TV_1127 7--1,num_3,RECS80,7,-1,16
+TELEFUNKEN,TV_1127 7--1,num_6,RECS80,7,-1,17
+TELEFUNKEN,TV_1127 7--1,num_9,RECS80,7,-1,18
+TELEFUNKEN,TV_1127 7--1,power,RECS80,7,-1,29
+TELEFUNKEN,TV_1127 7--1,vol_up,RECS80,7,-1,41
+TELEFUNKEN,TV_1127 7--1,vol_down,RECS80,7,-1,42
+TELEFUNKEN,TV_RC-1345 5--1,num_1,RECS80,5,-1,0
+TELEFUNKEN,TV_RC-1345 5--1,num_4,RECS80,5,-1,1
+TELEFUNKEN,TV_RC-1345 5--1,num_7,RECS80,5,-1,2
+TELEFUNKEN,TV_RC-1345 5--1,mute,RECS80,5,-1,5
+TELEFUNKEN,TV_RC-1345 5--1,num_2,RECS80,5,-1,8
+TELEFUNKEN,TV_RC-1345 5--1,num_5,RECS80,5,-1,9
+TELEFUNKEN,TV_RC-1345 5--1,num_8,RECS80,5,-1,10
+TELEFUNKEN,TV_RC-1345 5--1,num_0,RECS80,5,-1,14
+TELEFUNKEN,TV_RC-1345 5--1,num_3,RECS80,5,-1,16
+TELEFUNKEN,TV_RC-1345 5--1,num_6,RECS80,5,-1,17
+TELEFUNKEN,TV_RC-1345 5--1,num_9,RECS80,5,-1,18
+TELEFUNKEN,TV_RC-1345 5--1,power,RECS80,5,-1,29
+TELEFUNKEN,TV_RC-1345 5--1,vol_up,RECS80,5,-1,41
+TELEFUNKEN,TV_RC-1345 5--1,vol_down,RECS80,5,-1,42
+Telemann,PC HDTV Tuner Card 8--1,input,NEC1,8,-1,16
+Telemann,PC HDTV Tuner Card 8--1,mute,NEC1,8,-1,30
+Tesla,Unknown_32LCD70WDGHD 1--1,exit,RC5,1,-1,10
+Tesla,Unknown_32LCD70WDGHD 1--1,power,RC5,1,-1,12
+Tesla,Unknown_32LCD70WDGHD 1--1,mute,RC5,1,-1,13
+Tesla,Unknown_32LCD70WDGHD 1--1,vol_up,RC5,1,-1,16
+Tesla,Unknown_32LCD70WDGHD 1--1,vol_down,RC5,1,-1,17
+Tesla,Unknown_32LCD70WDGHD 1--1,info,RC5,1,-1,18
+Tesla,Unknown_32LCD70WDGHD 1--1,down,RC5,1,-1,19
+Tesla,Unknown_32LCD70WDGHD 1--1,up,RC5,1,-1,20
+Tesla,Unknown_32LCD70WDGHD 1--1,left,RC5,1,-1,21
+Tesla,Unknown_32LCD70WDGHD 1--1,right,RC5,1,-1,22
+Tesla,Unknown_32LCD70WDGHD 1--1,ch_up,RC5,1,-1,32
+Tesla,Unknown_32LCD70WDGHD 1--1,menu,RC5,1,-1,48
+Tesla,Unknown_32LCD70WDGHD 1--1,ok,RC5,1,-1,53
+Tesla,Unknown_32LCD70WDGHD 1--1,input,RC5,1,-1,56
+Tesla,Unknown_32LCD70WDGHD 1--1,text,RC5,1,-1,60
+Thomson,Unknown_TV 7--1,num_1,RECS80,7,-1,0
+Thomson,Unknown_TV 7--1,num_4,RECS80,7,-1,1
+Thomson,Unknown_TV 7--1,num_7,RECS80,7,-1,2
+Thomson,Unknown_TV 7--1,mute,RECS80,7,-1,5
+Thomson,Unknown_TV 7--1,num_2,RECS80,7,-1,8
+Thomson,Unknown_TV 7--1,num_5,RECS80,7,-1,9
+Thomson,Unknown_TV 7--1,num_8,RECS80,7,-1,10
+Thomson,Unknown_TV 7--1,num_0,RECS80,7,-1,14
+Thomson,Unknown_TV 7--1,num_3,RECS80,7,-1,16
+Thomson,Unknown_TV 7--1,num_6,RECS80,7,-1,17
+Thomson,Unknown_TV 7--1,num_9,RECS80,7,-1,18
+Thomson,Unknown_TV 7--1,power,RECS80,7,-1,29
+Thomson,Unknown_TV 7--1,ch_up,RECS80,7,-1,31
+Thomson,Unknown_TV 7--1,ch_down,RECS80,7,-1,32
+Thomson,Unknown_TV 7--1,vol_up,RECS80,7,-1,41
+Thomson,Unknown_TV 7--1,vol_down,RECS80,7,-1,42
+Thomson,Unknown_TV 7--1,info,RECS80,7,-1,62
+Toshiba,TV 64--1,num_0,NEC1,64,-1,0
+Toshiba,TV 64--1,num_1,NEC1,64,-1,1
+Toshiba,TV 64--1,num_2,NEC1,64,-1,2
+Toshiba,TV 64--1,num_3,NEC1,64,-1,3
+Toshiba,TV 64--1,num_4,NEC1,64,-1,4
+Toshiba,TV 64--1,num_5,NEC1,64,-1,5
+Toshiba,TV 64--1,num_6,NEC1,64,-1,6
+Toshiba,TV 64--1,num_7,NEC1,64,-1,7
+Toshiba,TV 64--1,num_8,NEC1,64,-1,8
+Toshiba,TV 64--1,num_9,NEC1,64,-1,9
+Toshiba,TV 64--1,mute,NEC1,64,-1,16
+Toshiba,TV 64--1,power,NEC1,64,-1,18
+Toshiba,TV 64--1,ok,NEC1,64,-1,23
+Toshiba,TV 64--1,last_ch,NEC1,64,-1,28
+Toshiba,TV 64--1,exit,NEC1,64,-1,88
+Toshiba,Unknown_TOSHTV 64--1,num_0,Pioneer,64,-1,0
+Toshiba,Unknown_TOSHTV 64--1,num_1,Pioneer,64,-1,1
+Toshiba,Unknown_TOSHTV 64--1,num_2,Pioneer,64,-1,2
+Toshiba,Unknown_TOSHTV 64--1,num_3,Pioneer,64,-1,3
+Toshiba,Unknown_TOSHTV 64--1,num_4,Pioneer,64,-1,4
+Toshiba,Unknown_TOSHTV 64--1,num_5,Pioneer,64,-1,5
+Toshiba,Unknown_TOSHTV 64--1,num_6,Pioneer,64,-1,6
+Toshiba,Unknown_TOSHTV 64--1,num_7,Pioneer,64,-1,7
+Toshiba,Unknown_TOSHTV 64--1,num_8,Pioneer,64,-1,8
+Toshiba,Unknown_TOSHTV 64--1,num_9,Pioneer,64,-1,9
+Toshiba,Unknown_TOSHTV 64--1,mute,Pioneer,64,-1,16
+Toshiba,Unknown_TOSHTV 64--1,power,Pioneer,64,-1,18
+Toshiba,Unknown_TOSHTV 64--1,vol_up,Pioneer,64,-1,26
+Toshiba,Unknown_TOSHTV 64--1,ch_up,Pioneer,64,-1,27
+Toshiba,Unknown_TOSHTV 64--1,vol_down,Pioneer,64,-1,30
+Toshiba,Unknown_TOSHTV 64--1,ch_down,Pioneer,64,-1,31
+Trutech,Unknown_TV 0-1,num_5,Aiwa,0,1,1
+Trutech,Unknown_TV 0-1,num_6,Aiwa,0,1,2
+Trutech,Unknown_TV 0-1,num_8,Aiwa,0,1,4
+Trutech,Unknown_TV 0-1,num_9,Aiwa,0,1,5
+Trutech,Unknown_TV 0-1,ok,Aiwa,0,1,8
+Trutech,Unknown_TV 0-1,input,Aiwa,0,1,10
+Trutech,Unknown_TV 0-1,num_3,Aiwa,0,1,15
+Trutech,Unknown_TV 0-1,ch_up,Aiwa,0,1,16
+Trutech,Unknown_TV 0-1,power,Aiwa,0,1,18
+Trutech,Unknown_TV 0-1,vol_up,Aiwa,0,1,19
+Trutech,Unknown_TV 0-1,ch_down,Aiwa,0,1,20
+Trutech,Unknown_TV 0-1,num_1,Aiwa,0,1,22
+Trutech,Unknown_TV 0-1,vol_down,Aiwa,0,1,23
+Trutech,Unknown_TV 0-1,num_7,Aiwa,0,1,25
+Trutech,Unknown_TV 0-1,num_2,Aiwa,0,1,26
+Trutech,Unknown_TV 0-1,num_0,Aiwa,0,1,27
+Trutech,Unknown_TV 0-1,menu,Aiwa,0,1,30
+Trutech,Unknown_TV 0-1,num_4,Aiwa,0,1,31
+Trutech,Unknown_TV 0-1,exit,Aiwa,0,1,72
+Trutech,Unknown_TV 0-1,sleep,Aiwa,0,1,74
+Trutech,Unknown_TV 0-1,mute,Aiwa,0,1,75
+Twinhan,Unknown_DTV 0--1,num_2,NEC,0,-1,1
+Twinhan,Unknown_DTV 0--1,ch_down,NEC,0,-1,2
+Twinhan,Unknown_DTV 0--1,num_1,NEC,0,-1,3
+Twinhan,Unknown_DTV 0--1,ch_up,NEC,0,-1,5
+Twinhan,Unknown_DTV 0--1,num_3,NEC,0,-1,6
+Twinhan,Unknown_DTV 0--1,num_4,NEC,0,-1,9
+Twinhan,Unknown_DTV 0--1,vol_down,NEC,0,-1,10
+Twinhan,Unknown_DTV 0--1,exit,NEC,0,-1,12
+Twinhan,Unknown_DTV 0--1,num_7,NEC,0,-1,13
+Twinhan,Unknown_DTV 0--1,text,NEC,0,-1,15
+Twinhan,Unknown_DTV 0--1,mute,NEC,0,-1,16
+Twinhan,Unknown_DTV 0--1,ff,NEC,0,-1,18
+Twinhan,Unknown_DTV 0--1,play,NEC,0,-1,20
+Twinhan,Unknown_DTV 0--1,num_0,NEC,0,-1,21
+Twinhan,Unknown_DTV 0--1,power,NEC,0,-1,22
+Twinhan,Unknown_DTV 0--1,num_8,NEC,0,-1,25
+Twinhan,Unknown_DTV 0--1,stop,NEC,0,-1,26
+Twinhan,Unknown_DTV 0--1,num_9,NEC,0,-1,27
+Twinhan,Unknown_DTV 0--1,guide,NEC,0,-1,28
+Twinhan,Unknown_DTV 0--1,num_5,NEC,0,-1,29
+Twinhan,Unknown_DTV 0--1,vol_up,NEC,0,-1,30
+Twinhan,Unknown_DTV 0--1,num_6,NEC,0,-1,31
+Twinhan,Unknown_DTV 0--1,rewind,NEC,0,-1,64
+Twinhan,Unknown_DTV 0--1,prev,NEC,0,-1,72
+Typhoon,Unknown_DTV 0--1,num_2,NEC,0,-1,1
+Typhoon,Unknown_DTV 0--1,ch_down,NEC,0,-1,2
+Typhoon,Unknown_DTV 0--1,num_1,NEC,0,-1,3
+Typhoon,Unknown_DTV 0--1,ch_up,NEC,0,-1,5
+Typhoon,Unknown_DTV 0--1,num_3,NEC,0,-1,6
+Typhoon,Unknown_DTV 0--1,num_4,NEC,0,-1,9
+Typhoon,Unknown_DTV 0--1,vol_down,NEC,0,-1,10
+Typhoon,Unknown_DTV 0--1,exit,NEC,0,-1,12
+Typhoon,Unknown_DTV 0--1,num_7,NEC,0,-1,13
+Typhoon,Unknown_DTV 0--1,text,NEC,0,-1,15
+Typhoon,Unknown_DTV 0--1,mute,NEC,0,-1,16
+Typhoon,Unknown_DTV 0--1,ff,NEC,0,-1,18
+Typhoon,Unknown_DTV 0--1,play,NEC,0,-1,20
+Typhoon,Unknown_DTV 0--1,num_0,NEC,0,-1,21
+Typhoon,Unknown_DTV 0--1,power,NEC,0,-1,22
+Typhoon,Unknown_DTV 0--1,num_8,NEC,0,-1,25
+Typhoon,Unknown_DTV 0--1,stop,NEC,0,-1,26
+Typhoon,Unknown_DTV 0--1,num_9,NEC,0,-1,27
+Typhoon,Unknown_DTV 0--1,guide,NEC,0,-1,28
+Typhoon,Unknown_DTV 0--1,num_5,NEC,0,-1,29
+Typhoon,Unknown_DTV 0--1,vol_up,NEC,0,-1,30
+Typhoon,Unknown_DTV 0--1,num_6,NEC,0,-1,31
+Typhoon,Unknown_DTV 0--1,rewind,NEC,0,-1,64
+Typhoon,Unknown_DTV 0--1,prev,NEC,0,-1,72
+Universal,Unknown_tv 1--1,vol_up,Sony12,1,-1,18
+Universal,Unknown_tv 1--1,vol_down,Sony12,1,-1,19
+Universal,Unknown_tv 1--1,mute,Sony12,1,-1,20
+Vestel,Unknown_TV 0--1,num_0,RC5,0,-1,0
+Vestel,Unknown_TV 0--1,num_1,RC5,0,-1,1
+Vestel,Unknown_TV 0--1,num_2,RC5,0,-1,2
+Vestel,Unknown_TV 0--1,num_3,RC5,0,-1,3
+Vestel,Unknown_TV 0--1,num_4,RC5,0,-1,4
+Vestel,Unknown_TV 0--1,num_5,RC5,0,-1,5
+Vestel,Unknown_TV 0--1,num_6,RC5,0,-1,6
+Vestel,Unknown_TV 0--1,num_7,RC5,0,-1,7
+Vestel,Unknown_TV 0--1,num_8,RC5,0,-1,8
+Vestel,Unknown_TV 0--1,num_9,RC5,0,-1,9
+Vestel,Unknown_TV 0--1,mute,RC5,0,-1,13
+Vestel,Unknown_TV 0--1,info,RC5,0,-1,18
+Vestel,Unknown_TV 0--1,left,RC5,0,-1,21
+Vestel,Unknown_TV 0--1,right,RC5,0,-1,22
+Vestel,Unknown_TV 0--1,up,RC5,0,-1,32
+Vestel,Unknown_TV 0--1,down,RC5,0,-1,33
+Vestel,Unknown_TV 0--1,menu,RC5,0,-1,48
+Vestel,Unknown_TV 0--1,ok,RC5,0,-1,53
+Vivax,TV 2--1,up,NEC1,2,-1,0
+Vivax,TV 2--1,down,NEC1,2,-1,1
+Vivax,TV 2--1,right,NEC1,2,-1,2
+Vivax,TV 2--1,left,NEC1,2,-1,3
+Vivax,TV 2--1,menu,NEC1,2,-1,4
+Vivax,TV 2--1,num_8,NEC1,2,-1,6
+Vivax,TV 2--1,mute,NEC1,2,-1,7
+Vivax,TV 2--1,power,NEC1,2,-1,10
+Vivax,TV 2--1,input,NEC1,2,-1,12
+Vivax,TV 2--1,num_1,NEC1,2,-1,17
+Vivax,TV 2--1,num_2,NEC1,2,-1,18
+Vivax,TV 2--1,num_3,NEC1,2,-1,19
+Vivax,TV 2--1,num_5,NEC1,2,-1,20
+Vivax,TV 2--1,num_6,NEC1,2,-1,21
+Vivax,TV 2--1,num_7,NEC1,2,-1,22
+Vivax,TV 2--1,num_9,NEC1,2,-1,23
+Vivax,TV 2--1,num_0,NEC1,2,-1,24
+Vivax,TV 2--1,exit,NEC1,2,-1,27
+Vivax,TV 2--1,ok,NEC1,2,-1,31
+Vivax,TV 2--1,guide,NEC1,2,-1,48
+Vivax,TV 2--1,play,NEC1,2,-1,52
+Vivax,TV 2--1,pause,NEC1,2,-1,53
+Vivax,TV 2--1,stop,NEC1,2,-1,56
+Vivax,TV 2--1,info,NEC1,2,-1,64
+Vivax,TV 2--1,settings,NEC1,2,-1,70
+Vivax,TV 2--1,text,NEC1,2,-1,72
+Vivax,TV 2--1,num_4,NEC1,2,-1,75
+Vivax,TV 2--1,sleep,NEC1,2,-1,98
+WD,Unknown_HDTVMediaPlayerV1 132-121,down,NEC,132,121,0
+WD,Unknown_HDTVMediaPlayerV1 132-121,next,NEC,132,121,1
+WD,Unknown_HDTVMediaPlayerV1 132-121,prev,NEC,132,121,2
+WD,Unknown_HDTVMediaPlayerV1 132-121,stop,NEC,132,121,4
+WD,Unknown_HDTVMediaPlayerV1 132-121,up,NEC,132,121,5
+WD,Unknown_HDTVMediaPlayerV1 132-121,home,NEC,132,121,6
+WD,Unknown_HDTVMediaPlayerV1 132-121,left,NEC,132,121,7
+WD,Unknown_HDTVMediaPlayerV1 132-121,ok,NEC,132,121,8
+WD,Unknown_HDTVMediaPlayerV1 132-121,right,NEC,132,121,9
+WD,Unknown_HDTVMediaPlayerV1 132-121,play,NEC,132,121,10
+WD,Unknown_HDTVMediaPlayerV1 132-121,power,NEC,132,121,18
+WD,Unknown_HDTVMediaPlayerV1 132-121,back,NEC,132,121,27
+WD,Unknown_HDTVMediaPlayerV1 132-121,ff,NEC,132,121,30
+WD,Unknown_HDTVMediaPlayerV1 132-121,rewind,NEC,132,121,31
+WD,Unknown_TV 132-121,down,NEC,132,121,0
+WD,Unknown_TV 132-121,next,NEC,132,121,1
+WD,Unknown_TV 132-121,prev,NEC,132,121,2
+WD,Unknown_TV 132-121,stop,NEC,132,121,4
+WD,Unknown_TV 132-121,up,NEC,132,121,5
+WD,Unknown_TV 132-121,home,NEC,132,121,6
+WD,Unknown_TV 132-121,left,NEC,132,121,7
+WD,Unknown_TV 132-121,ok,NEC,132,121,8
+WD,Unknown_TV 132-121,right,NEC,132,121,9
+WD,Unknown_TV 132-121,play,NEC,132,121,10
+WD,Unknown_TV 132-121,power,NEC,132,121,18
+WD,Unknown_TV 132-121,back,NEC,132,121,27
+WD,Unknown_TV 132-121,ff,NEC,132,121,30
+WD,Unknown_TV 132-121,rewind,NEC,132,121,31
+Yamaha,Plasma 80--1,power,NEC1,80,-1,1
+Yamaha,Plasma 80--1,vol_up,NEC1,80,-1,3
+Yamaha,Plasma 80--1,vol_down,NEC1,80,-1,4
+Yamaha,Plasma 80--1,mute,NEC1,80,-1,5
+Yamaha,Plasma 80--1,last_ch,NEC1,80,-1,7
+Yamaha,Plasma 80--1,menu,NEC1,80,-1,19
+Yamaha,Plasma 80--1,up,NEC1,80,-1,20
+Yamaha,Plasma 80--1,down,NEC1,80,-1,21
+Yamaha,Plasma 80--1,right,NEC1,80,-1,22
+Yamaha,Plasma 80--1,left,NEC1,80,-1,23
+Yamaha,Plasma 80--1,ok,NEC1,80,-1,24
+Yamaha,Plasma 80--1,back,NEC1,80,-1,26
+Yamaha,Unknown_Y-TV-1004 4--1,ch_up,NEC,4,-1,0
+Yamaha,Unknown_Y-TV-1004 4--1,ch_down,NEC,4,-1,1
+Yamaha,Unknown_Y-TV-1004 4--1,vol_up,NEC,4,-1,2
+Yamaha,Unknown_Y-TV-1004 4--1,vol_down,NEC,4,-1,3
+Yamaha,Unknown_Y-TV-1004 4--1,mute,NEC,4,-1,9
+Yamaha,Unknown_Y-TV-1004 4--1,num_0,NEC,4,-1,16
+Yamaha,Unknown_Y-TV-1004 4--1,num_1,NEC,4,-1,17
+Yamaha,Unknown_Y-TV-1004 4--1,num_2,NEC,4,-1,18
+Yamaha,Unknown_Y-TV-1004 4--1,num_3,NEC,4,-1,19
+Yamaha,Unknown_Y-TV-1004 4--1,num_4,NEC,4,-1,20
+Yamaha,Unknown_Y-TV-1004 4--1,num_5,NEC,4,-1,21
+Yamaha,Unknown_Y-TV-1004 4--1,num_6,NEC,4,-1,22
+Yamaha,Unknown_Y-TV-1004 4--1,num_7,NEC,4,-1,23
+Yamaha,Unknown_Y-TV-1004 4--1,num_8,NEC,4,-1,24
+Yamaha,Unknown_Y-TV-1004 4--1,num_9,NEC,4,-1,25
+Yuan,Unknown_SmartVDO 128--1,mute,NEC,128,-1,0
+Yuan,Unknown_SmartVDO 128--1,power,NEC,128,-1,3
+Yuan,Unknown_SmartVDO 128--1,num_1,NEC,128,-1,4
+Yuan,Unknown_SmartVDO 128--1,num_2,NEC,128,-1,5
+Yuan,Unknown_SmartVDO 128--1,num_3,NEC,128,-1,6
+Yuan,Unknown_SmartVDO 128--1,vol_up,NEC,128,-1,7
+Yuan,Unknown_SmartVDO 128--1,num_4,NEC,128,-1,8
+Yuan,Unknown_SmartVDO 128--1,num_5,NEC,128,-1,9
+Yuan,Unknown_SmartVDO 128--1,num_6,NEC,128,-1,10
+Yuan,Unknown_SmartVDO 128--1,vol_down,NEC,128,-1,11
+Yuan,Unknown_SmartVDO 128--1,num_7,NEC,128,-1,12
+Yuan,Unknown_SmartVDO 128--1,num_8,NEC,128,-1,13
+Yuan,Unknown_SmartVDO 128--1,num_9,NEC,128,-1,14
+Yuan,Unknown_SmartVDO 128--1,ch_up,NEC,128,-1,15
+Yuan,Unknown_SmartVDO 128--1,exit,NEC,128,-1,16
+Yuan,Unknown_SmartVDO 128--1,num_0,NEC,128,-1,17
+Yuan,Unknown_SmartVDO 128--1,ok,NEC,128,-1,18
+Yuan,Unknown_SmartVDO 128--1,ch_down,NEC,128,-1,19
+Yuan,Unknown_SmartVDO 128--1,up,NEC,128,-1,21
+Yuan,Unknown_SmartVDO 128--1,info,NEC,128,-1,23
+Yuan,Unknown_SmartVDO 128--1,left,NEC,128,-1,24
+Yuan,Unknown_SmartVDO 128--1,menu,NEC,128,-1,25
+Yuan,Unknown_SmartVDO 128--1,right,NEC,128,-1,26
+Yuan,Unknown_SmartVDO 128--1,down,NEC,128,-1,29
+Yuan,Unknown_SmartVDO 128--1,stop,NEC,128,-1,68
+Yuan,Unknown_SmartVDO 128--1,pause,NEC,128,-1,69
+Yuan,Unknown_SmartVDO 128--1,play,NEC,128,-1,70
+Yuan,Unknown_SmartVDO 128--1,aspect,NEC,128,-1,72
+Zenith,TV 5-1,ch_down,Zenith,5,1,1
+Zenith,TV 5-1,vol_down,Zenith,5,1,2
+Zenith,TV 5-1,left,Zenith,5,1,6
+Zenith,TV 5-1,ch_up,Zenith,5,1,9
+Zenith,TV 5-1,vol_up,Zenith,5,1,10
+Zenith,TV 5-1,mute,Zenith,5,1,11
+Zenith,TV 5-1,aspect,Zenith,5,1,12
+Zenith,TV 5-1,power,Zenith,5,1,14
+Zenith,TV 5-1,num_0,Zenith,5,1,16
+Zenith,TV 5-1,num_1,Zenith,5,1,17
+Zenith,TV 5-1,num_2,Zenith,5,1,18
+Zenith,TV 5-1,num_3,Zenith,5,1,19
+Zenith,TV 5-1,num_4,Zenith,5,1,20
+Zenith,TV 5-1,num_5,Zenith,5,1,21
+Zenith,TV 5-1,num_6,Zenith,5,1,22
+Zenith,TV 5-1,num_7,Zenith,5,1,23
+Zenith,TV 5-1,num_8,Zenith,5,1,24
+Zenith,TV 5-1,num_9,Zenith,5,1,25
+Zenith,TV 5-1,last_ch,Zenith,5,1,27
+Zenith,TV 5-1,ok,Zenith,5,1,28
+Zenith,TV 5-1,down,Zenith,5,1,29
+Zenith,TV 5-1,up,Zenith,5,1,30
+Zenith,TV 5-1,menu,Zenith,5,1,31
+Zenith,TV 7-0,info,Zenith,7,0,25
+Zenith,TV 7-0,guide,Zenith,7,0,125
+Zenith,Unknown_TV 4--1,ch_up,NEC,4,-1,0
+Zenith,Unknown_TV 4--1,ch_down,NEC,4,-1,1
+Zenith,Unknown_TV 4--1,vol_up,NEC,4,-1,2
+Zenith,Unknown_TV 4--1,vol_down,NEC,4,-1,3
+Zenith,Unknown_TV 4--1,power,NEC,4,-1,8
+Zenith,Unknown_TV 4--1,mute,NEC,4,-1,9
+Zenith,Unknown_TV 4--1,sleep,NEC,4,-1,14
+Zenith,Unknown_TV 4--1,num_0,NEC,4,-1,16
+Zenith,Unknown_TV 4--1,num_1,NEC,4,-1,17
+Zenith,Unknown_TV 4--1,num_2,NEC,4,-1,18
+Zenith,Unknown_TV 4--1,num_3,NEC,4,-1,19
+Zenith,Unknown_TV 4--1,num_4,NEC,4,-1,20
+Zenith,Unknown_TV 4--1,num_5,NEC,4,-1,21
+Zenith,Unknown_TV 4--1,num_6,NEC,4,-1,22
+Zenith,Unknown_TV 4--1,num_7,NEC,4,-1,23
+Zenith,Unknown_TV 4--1,num_8,NEC,4,-1,24
+Zenith,Unknown_TV 4--1,num_9,NEC,4,-1,25
+Zenith,Unknown_TV 4--1,ok,NEC,4,-1,77
+orion,Unknown_TV-713 0--1,power,NEC,0,-1,0
+orion,Unknown_TV-713 0--1,vol_down,NEC,0,-1,1
+orion,Unknown_TV-713 0--1,ok,NEC,0,-1,2
+orion,Unknown_TV-713 0--1,num_9,NEC,0,-1,3
+orion,Unknown_TV-713 0--1,ch_up,NEC,0,-1,5
+orion,Unknown_TV-713 0--1,vol_up,NEC,0,-1,6
+orion,Unknown_TV-713 0--1,num_8,NEC,0,-1,7
+orion,Unknown_TV-713 0--1,exit,NEC,0,-1,9
+orion,Unknown_TV-713 0--1,ch_down,NEC,0,-1,10
+orion,Unknown_TV-713 0--1,num_7,NEC,0,-1,11
+orion,Unknown_TV-713 0--1,mute,NEC,0,-1,14
+orion,Unknown_TV-713 0--1,menu,NEC,0,-1,17
+orion,Unknown_TV-713 0--1,num_6,NEC,0,-1,19
+orion,Unknown_TV-713 0--1,info,NEC,0,-1,21
+orion,Unknown_TV-713 0--1,num_1,NEC,0,-1,22
+orion,Unknown_TV-713 0--1,num_5,NEC,0,-1,23
+orion,Unknown_TV-713 0--1,text,NEC,0,-1,25
+orion,Unknown_TV-713 0--1,num_2,NEC,0,-1,26
+orion,Unknown_TV-713 0--1,num_4,NEC,0,-1,27
+orion,Unknown_TV-713 0--1,num_3,NEC,0,-1,30
+orion,Unknown_TV-713 0--1,pause,NEC,0,-1,31
+orion,Unknown_TV-713 0--1,sleep,NEC,0,-1,64
+orion,Unknown_TV-713 0--1,num_0,NEC,0,-1,68
+orion,Unknown_TV-713 0--1,input,NEC,0,-1,80
+orion,Unknown_TV-713 0--1,mode,NEC,0,-1,92

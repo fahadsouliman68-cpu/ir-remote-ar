@@ -1,0 +1,3006 @@
+brand,model,button,protocol,device,subdevice,function
+ABS,SAT_8776 8-0,num_0,Aiwa,8,0,0
+ABS,SAT_8776 8-0,num_1,Aiwa,8,0,1
+ABS,SAT_8776 8-0,num_2,Aiwa,8,0,2
+ABS,SAT_8776 8-0,num_3,Aiwa,8,0,3
+ABS,SAT_8776 8-0,num_4,Aiwa,8,0,4
+ABS,SAT_8776 8-0,num_5,Aiwa,8,0,5
+ABS,SAT_8776 8-0,num_6,Aiwa,8,0,6
+ABS,SAT_8776 8-0,num_7,Aiwa,8,0,7
+ABS,SAT_8776 8-0,num_8,Aiwa,8,0,8
+ABS,SAT_8776 8-0,num_9,Aiwa,8,0,9
+ABS,SAT_8776 8-0,menu,Aiwa,8,0,10
+ABS,SAT_8776 8-0,guide,Aiwa,8,0,11
+ABS,SAT_8776 8-0,power,Aiwa,8,0,12
+ABS,SAT_8776 8-0,info,Aiwa,8,0,13
+ABS,SAT_8776 8-0,ch_up,Aiwa,8,0,14
+ABS,SAT_8776 8-0,ch_down,Aiwa,8,0,15
+ABS,SAT_8776 8-0,vol_up,Aiwa,8,0,16
+ABS,SAT_8776 8-0,vol_down,Aiwa,8,0,17
+ABS,SAT_8776 8-0,right,Aiwa,8,0,18
+ABS,SAT_8776 8-0,exit,Aiwa,8,0,20
+ABS,SAT_8776 8-0,left,Aiwa,8,0,21
+ABS,SAT_8776 8-0,ok,Aiwa,8,0,22
+ABS,SAT_8776 8-0,text,Aiwa,8,0,24
+ABS,SAT_8776 8-0,mute,Aiwa,8,0,26
+ABS,SAT_8776 8-0,down,Aiwa,8,0,28
+ABS,SAT_8776 8-0,up,Aiwa,8,0,29
+ADB,SAT_ICAN3000 8-0,num_0,Aiwa,8,0,0
+ADB,SAT_ICAN3000 8-0,num_1,Aiwa,8,0,1
+ADB,SAT_ICAN3000 8-0,num_2,Aiwa,8,0,2
+ADB,SAT_ICAN3000 8-0,num_3,Aiwa,8,0,3
+ADB,SAT_ICAN3000 8-0,num_4,Aiwa,8,0,4
+ADB,SAT_ICAN3000 8-0,num_5,Aiwa,8,0,5
+ADB,SAT_ICAN3000 8-0,num_6,Aiwa,8,0,6
+ADB,SAT_ICAN3000 8-0,num_7,Aiwa,8,0,7
+ADB,SAT_ICAN3000 8-0,num_8,Aiwa,8,0,8
+ADB,SAT_ICAN3000 8-0,num_9,Aiwa,8,0,9
+ADB,SAT_ICAN3000 8-0,menu,Aiwa,8,0,10
+ADB,SAT_ICAN3000 8-0,power,Aiwa,8,0,12
+ADB,SAT_ICAN3000 8-0,info,Aiwa,8,0,13
+ADB,SAT_ICAN3000 8-0,ch_up,Aiwa,8,0,14
+ADB,SAT_ICAN3000 8-0,ch_down,Aiwa,8,0,15
+ADB,SAT_ICAN3000 8-0,vol_up,Aiwa,8,0,16
+ADB,SAT_ICAN3000 8-0,vol_down,Aiwa,8,0,17
+ADB,SAT_ICAN3000 8-0,right,Aiwa,8,0,18
+ADB,SAT_ICAN3000 8-0,guide,Aiwa,8,0,19
+ADB,SAT_ICAN3000 8-0,exit,Aiwa,8,0,20
+ADB,SAT_ICAN3000 8-0,left,Aiwa,8,0,21
+ADB,SAT_ICAN3000 8-0,ok,Aiwa,8,0,22
+ADB,SAT_ICAN3000 8-0,mute,Aiwa,8,0,26
+ADB,SAT_ICAN3000 8-0,input,Aiwa,8,0,27
+ADB,SAT_ICAN3000 8-0,down,Aiwa,8,0,28
+ADB,SAT_ICAN3000 8-0,up,Aiwa,8,0,29
+ADB,SAT_ICAN3000 8-0,text,Aiwa,8,0,30
+ADB,SAT_ICAN3000 8-0,back,Aiwa,8,0,31
+ADB,Set Top Box 42-17,num_2,XMP-1,42,17,1
+ADB,Set Top Box 42-17,num_3,XMP-1,42,17,2
+ADB,Set Top Box 42-17,num_4,XMP-1,42,17,3
+ADB,Set Top Box 42-17,num_5,XMP-1,42,17,4
+ADB,Set Top Box 42-17,num_6,XMP-1,42,17,5
+ADB,Set Top Box 42-17,num_7,XMP-1,42,17,6
+ADB,Set Top Box 42-17,num_8,XMP-1,42,17,7
+ADB,Set Top Box 42-17,num_9,XMP-1,42,17,8
+ADB,Set Top Box 42-17,mute,XMP-1,42,17,9
+ADB,Set Top Box 42-17,right,XMP-1,42,17,12
+ADB,Set Top Box 42-17,num_1,XMP-1,42,17,15
+ADB,Set Top Box 42-17,menu,XMP-1,42,17,33
+ADB,Set Top Box 42-17,guide,XMP-1,42,17,36
+ADB,Set Top Box 42-17,info,XMP-1,42,17,38
+ADB,Set Top Box 42-17,sleep,XMP-1,42,17,51
+ADB,Set Top Box 42-17,text,XMP-1,42,17,54
+ADB,Set Top Box 42-17,back,XMP-1,42,17,64
+ADB,Set Top Box 42-17,exit,XMP-1,42,17,65
+ADB,Set Top Box 42-17,power,XMP-1,42,17,68
+ADB,Set Top Box 42-17,left,XMP-1,42,17,69
+ADB,Set Top Box 42-17,num_0,XMP-1,42,17,81
+ADB,Set Top Box 42-17,up,XMP-1,42,17,82
+ADB,Set Top Box 42-17,down,XMP-1,42,17,83
+ADB,Set Top Box 42-17,ok,XMP-1,42,17,84
+Adelphia,Cable Box 0--1,num_0,G.I.Cable,0,-1,0
+Adelphia,Cable Box 0--1,num_1,G.I.Cable,0,-1,1
+Adelphia,Cable Box 0--1,num_2,G.I.Cable,0,-1,2
+Adelphia,Cable Box 0--1,num_3,G.I.Cable,0,-1,3
+Adelphia,Cable Box 0--1,num_4,G.I.Cable,0,-1,4
+Adelphia,Cable Box 0--1,num_5,G.I.Cable,0,-1,5
+Adelphia,Cable Box 0--1,num_6,G.I.Cable,0,-1,6
+Adelphia,Cable Box 0--1,num_7,G.I.Cable,0,-1,7
+Adelphia,Cable Box 0--1,num_8,G.I.Cable,0,-1,8
+Adelphia,Cable Box 0--1,num_9,G.I.Cable,0,-1,9
+Adelphia,Cable Box 0--1,power,G.I.Cable,0,-1,10
+Adelphia,Cable Box 0--1,ok,G.I.Cable,0,-1,17
+Adelphia,Cable Box 0--1,exit,G.I.Cable,0,-1,18
+Adelphia,Cable Box 0--1,menu,G.I.Cable,0,-1,25
+Adelphia,Cable Box 0--1,guide,G.I.Cable,0,-1,48
+Adelphia,Cable Box 0--1,info,G.I.Cable,0,-1,51
+Adelphia,Cable Box 0--1,up,G.I.Cable,0,-1,52
+Adelphia,Cable Box 0--1,down,G.I.Cable,0,-1,53
+Adelphia,Cable Box 0--1,left,G.I.Cable,0,-1,54
+Adelphia,Cable Box 0--1,right,G.I.Cable,0,-1,55
+Adelphia,Cable Box 1--1,mute,Sony12,1,-1,20
+Adelphia,Cable Box 27--1,pause,Panasonic_Old,27,-1,5
+Adelphia,Cable Box 27--1,guide,Panasonic_Old,27,-1,6
+Adelphia,Cable Box 27--1,power,Panasonic_Old,27,-1,7
+Adelphia,Cable Box 27--1,info,Panasonic_Old,27,-1,8
+Adelphia,Cable Box 27--1,num_1,Panasonic_Old,27,-1,16
+Adelphia,Cable Box 27--1,num_2,Panasonic_Old,27,-1,17
+Adelphia,Cable Box 27--1,num_3,Panasonic_Old,27,-1,18
+Adelphia,Cable Box 27--1,num_4,Panasonic_Old,27,-1,19
+Adelphia,Cable Box 27--1,num_5,Panasonic_Old,27,-1,20
+Adelphia,Cable Box 27--1,num_6,Panasonic_Old,27,-1,21
+Adelphia,Cable Box 27--1,num_7,Panasonic_Old,27,-1,22
+Adelphia,Cable Box 27--1,num_8,Panasonic_Old,27,-1,23
+Adelphia,Cable Box 27--1,num_9,Panasonic_Old,27,-1,24
+Adelphia,Cable Box 27--1,exit,Panasonic_Old,27,-1,44
+Adelphia,Cable Box 27--1,play,Panasonic_Old,27,-1,51
+Adelphia,Cable Box 27--1,stop,Panasonic_Old,27,-1,52
+Adelphia,Cable Box 27--1,settings,Panasonic_Old,27,-1,57
+Adelphia,Cable Box 27--1,aspect,Panasonic_Old,27,-1,58
+Adelphia,Cable Box 27--1,num_0,Panasonic_Old,27,-1,62
+Adelphia,Cable Box 27--1,menu,Panasonic_Old,27,-1,62
+Allsat,Unknown_sat 8--1,num_0,RC5,8,-1,0
+Allsat,Unknown_sat 8--1,num_1,RC5,8,-1,1
+Allsat,Unknown_sat 8--1,num_2,RC5,8,-1,2
+Allsat,Unknown_sat 8--1,num_3,RC5,8,-1,3
+Allsat,Unknown_sat 8--1,num_4,RC5,8,-1,4
+Allsat,Unknown_sat 8--1,num_5,RC5,8,-1,5
+Allsat,Unknown_sat 8--1,num_6,RC5,8,-1,6
+Allsat,Unknown_sat 8--1,num_7,RC5,8,-1,7
+Allsat,Unknown_sat 8--1,num_8,RC5,8,-1,8
+Allsat,Unknown_sat 8--1,num_9,RC5,8,-1,9
+Allsat,Unknown_sat 8--1,mode,RC5,8,-1,11
+Allsat,Unknown_sat 8--1,power,RC5,8,-1,12
+Allsat,Unknown_sat 8--1,mute,RC5,8,-1,13
+Allsat,Unknown_sat 8--1,ch_up,RC5,8,-1,32
+Allsat,Unknown_sat 8--1,ch_down,RC5,8,-1,33
+Antex Electronics,Satellite Radio 26--1,num_1,ScAtl-6,26,-1,16
+Antex Electronics,Satellite Radio 26--1,num_2,ScAtl-6,26,-1,17
+Antex Electronics,Satellite Radio 26--1,num_3,ScAtl-6,26,-1,18
+Antex Electronics,Satellite Radio 26--1,num_4,ScAtl-6,26,-1,19
+Antex Electronics,Satellite Radio 26--1,num_5,ScAtl-6,26,-1,20
+Antex Electronics,Satellite Radio 26--1,num_6,ScAtl-6,26,-1,21
+Antex Electronics,Satellite Radio 26--1,num_7,ScAtl-6,26,-1,22
+Antex Electronics,Satellite Radio 26--1,num_8,ScAtl-6,26,-1,23
+Antex Electronics,Satellite Radio 26--1,num_9,ScAtl-6,26,-1,24
+Antex Electronics,Satellite Radio 26--1,num_0,ScAtl-6,26,-1,25
+Antex Electronics,Satellite Radio 26--1,power,ScAtl-6,26,-1,28
+Antex Electronics,Satellite Radio 26--1,up,ScAtl-6,26,-1,29
+Antex Electronics,Satellite Radio 26--1,down,ScAtl-6,26,-1,30
+Antex Electronics,Satellite Radio 26--1,left,ScAtl-6,26,-1,33
+Antex Electronics,Satellite Radio 26--1,right,ScAtl-6,26,-1,34
+Astro,Satellite 8--1,num_0,NEC1,8,-1,0
+Astro,Satellite 8--1,num_1,NEC1,8,-1,1
+Astro,Satellite 8--1,num_2,NEC1,8,-1,2
+Astro,Satellite 8--1,num_3,NEC1,8,-1,3
+Astro,Satellite 8--1,num_4,NEC1,8,-1,4
+Astro,Satellite 8--1,num_5,NEC1,8,-1,5
+Astro,Satellite 8--1,num_6,NEC1,8,-1,6
+Astro,Satellite 8--1,num_7,NEC1,8,-1,7
+Astro,Satellite 8--1,num_8,NEC1,8,-1,8
+Astro,Satellite 8--1,num_9,NEC1,8,-1,9
+Astro,Satellite 8--1,power,NEC1,8,-1,10
+Astro,Satellite 8--1,mute,NEC1,8,-1,11
+Astro,Satellite 8--1,menu,NEC1,8,-1,14
+Astro,Satellite 8--1,info,NEC1,8,-1,16
+Astro,Satellite 8--1,exit,NEC1,8,-1,22
+Astro,Satellite 8--1,guide,NEC1,8,-1,24
+Astro,Satellite 8--1,pause,NEC1,8,-1,25
+Astro,Satellite 8--1,input,NEC1,8,-1,27
+Astro,Satellite 8--1,stop,NEC1,8,-1,38
+Atlanta DTH,Unknown_DTH 5--1,mute,RECS80,5,-1,24
+Atlanta DTH,Unknown_DTH 5--1,right,RECS80,5,-1,26
+Atlanta DTH,Unknown_DTH 5--1,num_8,RECS80,5,-1,28
+Atlanta DTH,Unknown_DTH 5--1,num_4,RECS80,5,-1,29
+Atlanta DTH,Unknown_DTH 5--1,power,RECS80,5,-1,30
+Atlanta DTH,Unknown_DTH 5--1,left,RECS80,5,-1,31
+Atlanta DTH,Unknown_DTH 5--1,vol_up,RECS80,5,-1,33
+Atlanta DTH,Unknown_DTH 5--1,num_7,RECS80,5,-1,36
+Atlanta DTH,Unknown_DTH 5--1,num_3,RECS80,5,-1,37
+Atlanta DTH,Unknown_DTH 5--1,text,RECS80,5,-1,38
+Atlanta DTH,Unknown_DTH 5--1,menu,RECS80,5,-1,39
+Atlanta DTH,Unknown_DTH 5--1,ch_up,RECS80,5,-1,40
+Atlanta DTH,Unknown_DTH 5--1,ok,RECS80,5,-1,41
+Atlanta DTH,Unknown_DTH 5--1,ch_down,RECS80,5,-1,42
+Atlanta DTH,Unknown_DTH 5--1,num_0,RECS80,5,-1,43
+Atlanta DTH,Unknown_DTH 5--1,num_6,RECS80,5,-1,44
+Atlanta DTH,Unknown_DTH 5--1,num_2,RECS80,5,-1,45
+Atlanta DTH,Unknown_DTH 5--1,guide,RECS80,5,-1,47
+Atlanta DTH,Unknown_DTH 5--1,info,RECS80,5,-1,48
+Atlanta DTH,Unknown_DTH 5--1,vol_down,RECS80,5,-1,49
+Atlanta DTH,Unknown_DTH 5--1,num_9,RECS80,5,-1,51
+Atlanta DTH,Unknown_DTH 5--1,num_5,RECS80,5,-1,52
+Atlanta DTH,Unknown_DTH 5--1,num_1,RECS80,5,-1,53
+Audiola,DEC654_DVB-T 8-247,left,NEC,8,247,2
+Audiola,DEC654_DVB-T 8-247,menu,NEC,8,247,3
+Audiola,DEC654_DVB-T 8-247,rewind,NEC,8,247,8
+Audiola,DEC654_DVB-T 8-247,play,NEC,8,247,9
+Audiola,DEC654_DVB-T 8-247,power,NEC,8,247,11
+Audiola,DEC654_DVB-T 8-247,ff,NEC,8,247,12
+Audiola,DEC654_DVB-T 8-247,pause,NEC,8,247,13
+Audiola,DEC654_DVB-T 8-247,stop,NEC,8,247,17
+Audiola,DEC654_DVB-T 8-247,guide,NEC,8,247,22
+Audiola,DEC654_DVB-T 8-247,info,NEC,8,247,24
+Audiola,DEC654_DVB-T 8-247,down,NEC,8,247,25
+Audiola,DEC654_DVB-T 8-247,ok,NEC,8,247,26
+Audiola,DEC654_DVB-T 8-247,up,NEC,8,247,27
+Audiola,DEC654_DVB-T 8-247,right,NEC,8,247,30
+Audiola,DEC654_DVB-T 8-247,exit,NEC,8,247,31
+Audiola,DEC654_DVB-T 8-247,num_7,NEC,8,247,64
+Audiola,DEC654_DVB-T 8-247,num_1,NEC,8,247,65
+Audiola,DEC654_DVB-T 8-247,num_4,NEC,8,247,66
+Audiola,DEC654_DVB-T 8-247,num_8,NEC,8,247,72
+Audiola,DEC654_DVB-T 8-247,num_2,NEC,8,247,73
+Audiola,DEC654_DVB-T 8-247,num_5,NEC,8,247,74
+Audiola,DEC654_DVB-T 8-247,num_9,NEC,8,247,88
+Audiola,DEC654_DVB-T 8-247,num_3,NEC,8,247,89
+Audiola,DEC654_DVB-T 8-247,num_6,NEC,8,247,90
+Audiola,DEC654_DVB-T 8-247,num_0,NEC,8,247,92
+Audiola,DEC654_DVB-T 8-247,mute,NEC,8,247,93
+Audiola,DEC654_DVB-T 8-247,last_ch,NEC,8,247,94
+Austar,Cable Box 32-224,num_0,Nokia32,32,224,0
+Austar,Cable Box 32-224,num_1,Nokia32,32,224,1
+Austar,Cable Box 32-224,num_2,Nokia32,32,224,2
+Austar,Cable Box 32-224,num_3,Nokia32,32,224,3
+Austar,Cable Box 32-224,num_4,Nokia32,32,224,4
+Austar,Cable Box 32-224,num_5,Nokia32,32,224,5
+Austar,Cable Box 32-224,num_6,Nokia32,32,224,6
+Austar,Cable Box 32-224,num_7,Nokia32,32,224,7
+Austar,Cable Box 32-224,num_8,Nokia32,32,224,8
+Austar,Cable Box 32-224,num_9,Nokia32,32,224,9
+Austar,Cable Box 32-224,up,Nokia32,32,224,88
+Austar,Cable Box 32-224,down,Nokia32,32,224,89
+Austar,Cable Box 32-224,left,Nokia32,32,224,90
+Austar,Cable Box 32-224,right,Nokia32,32,224,91
+Austar,Cable Box 32-224,ok,Nokia32,32,224,92
+Austar,Cable Box 32-224,back,Nokia32,32,224,131
+Bell,Satellite 0-0,power,Dish_Network,0,0,2
+Bell,Satellite 0-0,num_1,Dish_Network,0,0,4
+Bell,Satellite 0-0,num_2,Dish_Network,0,0,5
+Bell,Satellite 0-0,num_3,Dish_Network,0,0,6
+Bell,Satellite 0-0,num_4,Dish_Network,0,0,8
+Bell,Satellite 0-0,num_5,Dish_Network,0,0,9
+Bell,Satellite 0-0,num_6,Dish_Network,0,0,10
+Bell,Satellite 0-0,menu,Dish_Network,0,0,11
+Bell,Satellite 0-0,num_7,Dish_Network,0,0,12
+Bell,Satellite 0-0,num_8,Dish_Network,0,0,13
+Bell,Satellite 0-0,num_9,Dish_Network,0,0,14
+Bell,Satellite 0-0,ok,Dish_Network,0,0,16
+Bell,Satellite 0-0,num_0,Dish_Network,0,0,17
+Bell,Satellite 0-0,exit,Dish_Network,0,0,18
+Bell,Satellite 0-0,guide,Dish_Network,0,0,20
+Bell,Satellite 0-0,right,Dish_Network,0,0,24
+Bell,Satellite 0-0,up,Dish_Network,0,0,26
+Bell,Satellite 0-0,left,Dish_Network,0,0,28
+Bell,Satellite 0-0,down,Dish_Network,0,0,30
+Bell,Satellite 0-0,pause,Dish_Network,0,0,32
+Bell,Satellite 0-0,stop,Dish_Network,0,0,33
+Bell,Satellite 0-1,info,Dish_Network,0,1,0
+Bell,Satellite 0-1,power,Dish_Network,0,1,2
+Bell,Satellite 0-1,num_1,Dish_Network,0,1,4
+Bell,Satellite 0-1,num_2,Dish_Network,0,1,5
+Bell,Satellite 0-1,num_3,Dish_Network,0,1,6
+Bell,Satellite 0-1,num_4,Dish_Network,0,1,8
+Bell,Satellite 0-1,num_5,Dish_Network,0,1,9
+Bell,Satellite 0-1,num_6,Dish_Network,0,1,10
+Bell,Satellite 0-1,menu,Dish_Network,0,1,11
+Bell,Satellite 0-1,num_7,Dish_Network,0,1,12
+Bell,Satellite 0-1,num_8,Dish_Network,0,1,13
+Bell,Satellite 0-1,num_9,Dish_Network,0,1,14
+Bell,Satellite 0-1,num_0,Dish_Network,0,1,17
+Bell,Satellite 0-1,exit,Dish_Network,0,1,18
+Bell,Satellite 0-1,guide,Dish_Network,0,1,20
+Bell,Satellite 0-1,last_ch,Dish_Network,0,1,27
+Bell,Satellite 0-1,pause,Dish_Network,0,1,32
+Bell,Satellite 0-1,stop,Dish_Network,0,1,33
+Bell,Satellite 0-2,info,Dish_Network,0,2,0
+Bell,Satellite 0-2,num_1,Dish_Network,0,2,4
+Bell,Satellite 0-2,num_2,Dish_Network,0,2,5
+Bell,Satellite 0-2,num_3,Dish_Network,0,2,6
+Bell,Satellite 0-2,num_4,Dish_Network,0,2,8
+Bell,Satellite 0-2,num_5,Dish_Network,0,2,9
+Bell,Satellite 0-2,num_6,Dish_Network,0,2,10
+Bell,Satellite 0-2,menu,Dish_Network,0,2,11
+Bell,Satellite 0-2,num_7,Dish_Network,0,2,12
+Bell,Satellite 0-2,num_8,Dish_Network,0,2,13
+Bell,Satellite 0-2,num_9,Dish_Network,0,2,14
+Bell,Satellite 0-2,ok,Dish_Network,0,2,16
+Bell,Satellite 0-2,num_0,Dish_Network,0,2,17
+Bell,Satellite 0-2,exit,Dish_Network,0,2,18
+Bell,Satellite 0-2,guide,Dish_Network,0,2,20
+Bell,Satellite 0-2,up,Dish_Network,0,2,26
+Bell,Satellite 0-2,left,Dish_Network,0,2,28
+Bell,Satellite 0-2,pause,Dish_Network,0,2,33
+Bell,Satellite 0-2,stop,Dish_Network,0,2,33
+Bell,Satellite 1-0,play,Dish_Network,1,0,3
+Bell,Satellite 1-0,back,Dish_Network,1,0,49
+Bell,Satellite 1-1,play,Dish_Network,1,1,3
+Bell,Satellite 1-2,play,Dish_Network,1,2,3
+Bell,Satellite 1-2,back,Dish_Network,1,2,49
+Bell,Satellite 24-0,last_ch,Dish_Network,24,0,27
+Bell,Satellite 24-0,mute,Dish_Network,24,0,44
+Bell,Satellite 7--1,power,RCA,7,-1,59
+Bell ExpressVu,Satellite 0-0,power,Dish_Network,0,0,2
+Bell ExpressVu,Satellite 0-0,num_1,Dish_Network,0,0,4
+Bell ExpressVu,Satellite 0-0,num_2,Dish_Network,0,0,5
+Bell ExpressVu,Satellite 0-0,num_3,Dish_Network,0,0,6
+Bell ExpressVu,Satellite 0-0,num_4,Dish_Network,0,0,8
+Bell ExpressVu,Satellite 0-0,num_5,Dish_Network,0,0,9
+Bell ExpressVu,Satellite 0-0,num_6,Dish_Network,0,0,10
+Bell ExpressVu,Satellite 0-0,menu,Dish_Network,0,0,11
+Bell ExpressVu,Satellite 0-0,mute,Dish_Network,0,0,11
+Bell ExpressVu,Satellite 0-0,num_7,Dish_Network,0,0,12
+Bell ExpressVu,Satellite 0-0,num_8,Dish_Network,0,0,13
+Bell ExpressVu,Satellite 0-0,num_9,Dish_Network,0,0,14
+Bell ExpressVu,Satellite 0-0,ok,Dish_Network,0,0,16
+Bell ExpressVu,Satellite 0-0,num_0,Dish_Network,0,0,17
+Bell ExpressVu,Satellite 0-0,exit,Dish_Network,0,0,18
+Bell ExpressVu,Satellite 0-0,guide,Dish_Network,0,0,20
+Bell ExpressVu,Satellite 0-0,right,Dish_Network,0,0,24
+Bell ExpressVu,Satellite 0-0,up,Dish_Network,0,0,26
+Bell ExpressVu,Satellite 0-0,left,Dish_Network,0,0,28
+Bell ExpressVu,Satellite 0-0,down,Dish_Network,0,0,30
+Bell ExpressVu,Satellite 0-0,pause,Dish_Network,0,0,32
+Bell ExpressVu,Satellite 0-0,stop,Dish_Network,0,0,33
+Bell ExpressVu,Satellite 1-0,play,Dish_Network,1,0,3
+Bell ExpressVu,Satellite 1-0,rewind,Dish_Network,1,0,49
+Bell ExpressVu,Satellite 1-0,ff,Dish_Network,1,0,50
+CIS BOX,DSS 183--1,num_1,Sony15,183,-1,0
+CIS BOX,DSS 183--1,num_2,Sony15,183,-1,1
+CIS BOX,DSS 183--1,num_3,Sony15,183,-1,2
+CIS BOX,DSS 183--1,num_4,Sony15,183,-1,3
+CIS BOX,DSS 183--1,num_5,Sony15,183,-1,4
+CIS BOX,DSS 183--1,num_6,Sony15,183,-1,5
+CIS BOX,DSS 183--1,num_7,Sony15,183,-1,6
+CIS BOX,DSS 183--1,num_8,Sony15,183,-1,7
+CIS BOX,DSS 183--1,num_9,Sony15,183,-1,8
+CIS BOX,DSS 183--1,num_0,Sony15,183,-1,9
+CIS BOX,DSS 183--1,ok,Sony15,183,-1,11
+CIS BOX,DSS 183--1,ch_up,Sony15,183,-1,16
+CIS BOX,DSS 183--1,ch_down,Sony15,183,-1,17
+CIS BOX,DSS 183--1,menu,Sony15,183,-1,56
+CIS BOX,DSS 183--1,info,Sony15,183,-1,58
+CIS BOX,DSS 183--1,exit,Sony15,183,-1,99
+CIS BOX,DSS 183--1,guide,Sony15,183,-1,110
+Canalsat,Satellite 10--1,num_0,RC5,10,-1,0
+Canalsat,Satellite 10--1,num_1,RC5,10,-1,1
+Canalsat,Satellite 10--1,num_2,RC5,10,-1,2
+Canalsat,Satellite 10--1,num_3,RC5,10,-1,3
+Canalsat,Satellite 10--1,num_4,RC5,10,-1,4
+Canalsat,Satellite 10--1,num_5,RC5,10,-1,5
+Canalsat,Satellite 10--1,num_6,RC5,10,-1,6
+Canalsat,Satellite 10--1,num_7,RC5,10,-1,7
+Canalsat,Satellite 10--1,num_8,RC5,10,-1,8
+Canalsat,Satellite 10--1,num_9,RC5,10,-1,9
+Canalsat,Satellite 10--1,power,RC5,10,-1,12
+Canalsat,Satellite 10--1,mute,RC5,10,-1,70
+Canalsat,Satellite 10--1,up,RC5,10,-1,80
+Canalsat,Satellite 10--1,down,RC5,10,-1,81
+Canalsat,Satellite 10--1,left,RC5,10,-1,85
+Canalsat,Satellite 10--1,right,RC5,10,-1,86
+Canalsat,Unknown_CanalSat 10--1,num_0,RC5,10,-1,0
+Canalsat,Unknown_CanalSat 10--1,num_1,RC5,10,-1,1
+Canalsat,Unknown_CanalSat 10--1,num_2,RC5,10,-1,2
+Canalsat,Unknown_CanalSat 10--1,num_3,RC5,10,-1,3
+Canalsat,Unknown_CanalSat 10--1,num_4,RC5,10,-1,4
+Canalsat,Unknown_CanalSat 10--1,num_5,RC5,10,-1,5
+Canalsat,Unknown_CanalSat 10--1,num_6,RC5,10,-1,6
+Canalsat,Unknown_CanalSat 10--1,num_7,RC5,10,-1,7
+Canalsat,Unknown_CanalSat 10--1,num_8,RC5,10,-1,8
+Canalsat,Unknown_CanalSat 10--1,num_9,RC5,10,-1,9
+Canalsat,Unknown_CanalSat 10--1,power,RC5,10,-1,12
+Canalsat,Unknown_CanalSat 10--1,mute,RC5,10,-1,70
+Canalsat,Unknown_CanalSat 10--1,up,RC5,10,-1,80
+Canalsat,Unknown_CanalSat 10--1,down,RC5,10,-1,81
+Canalsat,Unknown_CanalSat 10--1,exit,RC5,10,-1,83
+Canalsat,Unknown_CanalSat 10--1,left,RC5,10,-1,85
+Canalsat,Unknown_CanalSat 10--1,right,RC5,10,-1,86
+Canalsat,Unknown_CanalSat 10--1,ok,RC5,10,-1,87
+Canalsat,Unknown_CanalSatHD 10--1,num_0,RC5,10,-1,0
+Canalsat,Unknown_CanalSatHD 10--1,num_1,RC5,10,-1,1
+Canalsat,Unknown_CanalSatHD 10--1,num_2,RC5,10,-1,2
+Canalsat,Unknown_CanalSatHD 10--1,num_3,RC5,10,-1,3
+Canalsat,Unknown_CanalSatHD 10--1,num_4,RC5,10,-1,4
+Canalsat,Unknown_CanalSatHD 10--1,num_5,RC5,10,-1,5
+Canalsat,Unknown_CanalSatHD 10--1,num_6,RC5,10,-1,6
+Canalsat,Unknown_CanalSatHD 10--1,num_7,RC5,10,-1,7
+Canalsat,Unknown_CanalSatHD 10--1,num_8,RC5,10,-1,8
+Canalsat,Unknown_CanalSatHD 10--1,num_9,RC5,10,-1,9
+Canalsat,Unknown_CanalSatHD 10--1,power,RC5,10,-1,12
+Canalsat,Unknown_CanalSatHD 10--1,vol_up,RC5,10,-1,16
+Canalsat,Unknown_CanalSatHD 10--1,vol_down,RC5,10,-1,17
+Canalsat,Unknown_CanalSatHD 10--1,ch_up,RC5,10,-1,32
+Canalsat,Unknown_CanalSatHD 10--1,ch_down,RC5,10,-1,33
+Canalsat,Unknown_CanalSatHD 10--1,pause,RC5,10,-1,48
+Canalsat,Unknown_CanalSatHD 10--1,rewind,RC5,10,-1,50
+Canalsat,Unknown_CanalSatHD 10--1,ff,RC5,10,-1,52
+Canalsat,Unknown_CanalSatHD 10--1,play,RC5,10,-1,53
+Canalsat,Unknown_CanalSatHD 10--1,stop,RC5,10,-1,54
+Canalsat,Unknown_CanalSatHD 10--1,mute,RC5,10,-1,70
+Canalsat,Unknown_CanalSatHD 10--1,up,RC5,10,-1,80
+Canalsat,Unknown_CanalSatHD 10--1,down,RC5,10,-1,81
+Canalsat,Unknown_CanalSatHD 10--1,left,RC5,10,-1,85
+Canalsat,Unknown_CanalSatHD 10--1,right,RC5,10,-1,86
+Canalsat,Unknown_CanalSatHD 10--1,ok,RC5,10,-1,87
+Channel Master,Satellite 132-99,text,NEC1,132,99,8
+Channel Master,Satellite 132-99,settings,NEC1,132,99,10
+Channel Master,Satellite 132-99,ok,NEC1,132,99,17
+Channel Master,Satellite 132-99,exit,NEC1,132,99,19
+Channel Master,Satellite 132-99,power,NEC1,132,99,20
+Channel Master,Satellite 132-99,menu,NEC1,132,99,21
+Channel Master,Satellite 132-99,next,NEC1,132,99,22
+Channel Master,Satellite 132-99,mute,NEC1,132,99,25
+Comcast,Cable Box 0--1,num_0,G.I.Cable,0,-1,0
+Comcast,Cable Box 0--1,num_1,G.I.Cable,0,-1,1
+Comcast,Cable Box 0--1,num_2,G.I.Cable,0,-1,2
+Comcast,Cable Box 0--1,num_3,G.I.Cable,0,-1,3
+Comcast,Cable Box 0--1,num_4,G.I.Cable,0,-1,4
+Comcast,Cable Box 0--1,num_5,G.I.Cable,0,-1,5
+Comcast,Cable Box 0--1,num_6,G.I.Cable,0,-1,6
+Comcast,Cable Box 0--1,num_7,G.I.Cable,0,-1,7
+Comcast,Cable Box 0--1,num_8,G.I.Cable,0,-1,8
+Comcast,Cable Box 0--1,num_9,G.I.Cable,0,-1,9
+Comcast,Cable Box 0--1,power,G.I.Cable,0,-1,10
+Comcast,Cable Box 0--1,ch_up,G.I.Cable,0,-1,11
+Comcast,Cable Box 0--1,ok,G.I.Cable,0,-1,16
+Comcast,Cable Box 0--1,exit,G.I.Cable,0,-1,18
+Comcast,Cable Box 0--1,menu,G.I.Cable,0,-1,25
+Comcast,Cable Box 0--1,play,G.I.Cable,0,-1,27
+Comcast,Cable Box 0--1,stop,G.I.Cable,0,-1,28
+Comcast,Cable Box 0--1,ff,G.I.Cable,0,-1,29
+Comcast,Cable Box 0--1,rewind,G.I.Cable,0,-1,30
+Comcast,Cable Box 0--1,pause,G.I.Cable,0,-1,31
+Comcast,Cable Box 0--1,guide,G.I.Cable,0,-1,48
+Comcast,Cable Box 0--1,info,G.I.Cable,0,-1,51
+Comcast,Cable Box 0--1,up,G.I.Cable,0,-1,52
+Comcast,Cable Box 0--1,down,G.I.Cable,0,-1,53
+Comcast,Cable Box 0--1,left,G.I.Cable,0,-1,54
+Comcast,Cable Box 0--1,right,G.I.Cable,0,-1,55
+Comcast,Cable Box 1--1,mute,Sharp,1,-1,23
+Comcast,Cable Box 14--1,ff,RCA-38,14,-1,28
+Comcast,Cable Box 15--1,mute,RCA-38(Old),15,-1,63
+Comcast,Cable Box 27--1,up,Panasonic_Old,27,-1,2
+Comcast,Cable Box 27--1,left,Panasonic_Old,27,-1,3
+Comcast,Cable Box 27--1,right,Panasonic_Old,27,-1,4
+Comcast,Cable Box 27--1,guide,Panasonic_Old,27,-1,6
+Comcast,Cable Box 27--1,power,Panasonic_Old,27,-1,7
+Comcast,Cable Box 27--1,down,Panasonic_Old,27,-1,11
+Comcast,Cable Box 27--1,ok,Panasonic_Old,27,-1,12
+Comcast,Cable Box 27--1,num_1,Panasonic_Old,27,-1,16
+Comcast,Cable Box 27--1,num_2,Panasonic_Old,27,-1,17
+Comcast,Cable Box 27--1,num_3,Panasonic_Old,27,-1,18
+Comcast,Cable Box 27--1,num_4,Panasonic_Old,27,-1,19
+Comcast,Cable Box 27--1,num_5,Panasonic_Old,27,-1,20
+Comcast,Cable Box 27--1,num_6,Panasonic_Old,27,-1,21
+Comcast,Cable Box 27--1,num_7,Panasonic_Old,27,-1,22
+Comcast,Cable Box 27--1,num_8,Panasonic_Old,27,-1,23
+Comcast,Cable Box 27--1,num_9,Panasonic_Old,27,-1,24
+Comcast,Cable Box 27--1,num_0,Panasonic_Old,27,-1,25
+Comcast,Cable Box 27--1,menu,Panasonic_Old,27,-1,57
+Comcast,Cable Box 62-16,num_0,XMP-1,62,16,0
+Comcast,Cable Box 62-16,num_1,XMP-1,62,16,1
+Comcast,Cable Box 62-16,num_2,XMP-1,62,16,2
+Comcast,Cable Box 62-16,num_3,XMP-1,62,16,3
+Comcast,Cable Box 62-16,num_4,XMP-1,62,16,4
+Comcast,Cable Box 62-16,num_5,XMP-1,62,16,5
+Comcast,Cable Box 62-16,num_6,XMP-1,62,16,6
+Comcast,Cable Box 62-16,num_7,XMP-1,62,16,7
+Comcast,Cable Box 62-16,num_8,XMP-1,62,16,8
+Comcast,Cable Box 62-16,num_9,XMP-1,62,16,9
+Comcast,Cable Box 62-16,vol_up,XMP-1,62,16,10
+Comcast,Cable Box 62-16,vol_down,XMP-1,62,16,11
+Comcast,Cable Box 62-16,mute,XMP-1,62,16,12
+Comcast,Cable Box 62-16,ch_up,XMP-1,62,16,13
+Comcast,Cable Box 62-16,ch_down,XMP-1,62,16,14
+Comcast,Cable Box 62-16,power,XMP-1,62,16,15
+Comcast,Cable Box 62-16,menu,XMP-1,62,16,32
+Comcast,Cable Box 62-16,up,XMP-1,62,16,33
+Comcast,Cable Box 62-16,down,XMP-1,62,16,34
+Comcast,Cable Box 62-16,left,XMP-1,62,16,35
+Comcast,Cable Box 62-16,right,XMP-1,62,16,36
+Comcast,Cable Box 62-16,ok,XMP-1,62,16,37
+Comcast,Cable Box 62-16,info,XMP-1,62,16,38
+Comcast,Cable Box 62-16,guide,XMP-1,62,16,39
+Comcast,Cable Box 62-16,exit,XMP-1,62,16,42
+Comcast,Cable Box 62-16,play,XMP-1,62,16,48
+Comcast,Cable Box 62-16,stop,XMP-1,62,16,49
+Comcast,Cable Box 62-16,pause,XMP-1,62,16,50
+Comcast,Cable Box 62-16,rewind,XMP-1,62,16,51
+Comcast,Cable Box 62-16,ff,XMP-1,62,16,52
+Comcast,Digital Cable 15--1,mute,RCA(Old),15,-1,63
+Comcast,Digital Cable 27--1,up,Panasonic_Old,27,-1,2
+Comcast,Digital Cable 27--1,left,Panasonic_Old,27,-1,3
+Comcast,Digital Cable 27--1,right,Panasonic_Old,27,-1,4
+Comcast,Digital Cable 27--1,guide,Panasonic_Old,27,-1,6
+Comcast,Digital Cable 27--1,power,Panasonic_Old,27,-1,7
+Comcast,Digital Cable 27--1,down,Panasonic_Old,27,-1,11
+Comcast,Digital Cable 27--1,ok,Panasonic_Old,27,-1,12
+Comcast,Digital Cable 27--1,num_1,Panasonic_Old,27,-1,16
+Comcast,Digital Cable 27--1,num_2,Panasonic_Old,27,-1,17
+Comcast,Digital Cable 27--1,num_3,Panasonic_Old,27,-1,18
+Comcast,Digital Cable 27--1,num_4,Panasonic_Old,27,-1,19
+Comcast,Digital Cable 27--1,num_5,Panasonic_Old,27,-1,20
+Comcast,Digital Cable 27--1,num_6,Panasonic_Old,27,-1,21
+Comcast,Digital Cable 27--1,num_7,Panasonic_Old,27,-1,22
+Comcast,Digital Cable 27--1,num_8,Panasonic_Old,27,-1,23
+Comcast,Digital Cable 27--1,num_9,Panasonic_Old,27,-1,24
+Comcast,Digital Cable 27--1,num_0,Panasonic_Old,27,-1,25
+Comcast,Digital Cable 27--1,menu,Panasonic_Old,27,-1,57
+Comcast,HD Cable with DVR 0--1,num_0,G.I.Cable,0,-1,0
+Comcast,HD Cable with DVR 0--1,num_1,G.I.Cable,0,-1,1
+Comcast,HD Cable with DVR 0--1,num_2,G.I.Cable,0,-1,2
+Comcast,HD Cable with DVR 0--1,num_3,G.I.Cable,0,-1,3
+Comcast,HD Cable with DVR 0--1,num_4,G.I.Cable,0,-1,4
+Comcast,HD Cable with DVR 0--1,num_5,G.I.Cable,0,-1,5
+Comcast,HD Cable with DVR 0--1,num_6,G.I.Cable,0,-1,6
+Comcast,HD Cable with DVR 0--1,num_7,G.I.Cable,0,-1,7
+Comcast,HD Cable with DVR 0--1,num_8,G.I.Cable,0,-1,8
+Comcast,HD Cable with DVR 0--1,num_9,G.I.Cable,0,-1,9
+Comcast,HD Cable with DVR 0--1,ch_up,G.I.Cable,0,-1,11
+Comcast,HD Cable with DVR 0--1,ok,G.I.Cable,0,-1,16
+Comcast,HD Cable with DVR 0--1,exit,G.I.Cable,0,-1,18
+Comcast,HD Cable with DVR 0--1,menu,G.I.Cable,0,-1,25
+Comcast,HD Cable with DVR 0--1,play,G.I.Cable,0,-1,27
+Comcast,HD Cable with DVR 0--1,stop,G.I.Cable,0,-1,28
+Comcast,HD Cable with DVR 0--1,ff,G.I.Cable,0,-1,29
+Comcast,HD Cable with DVR 0--1,pause,G.I.Cable,0,-1,31
+Comcast,HD Cable with DVR 0--1,guide,G.I.Cable,0,-1,48
+Comcast,HD Cable with DVR 0--1,up,G.I.Cable,0,-1,52
+Comcast,HD Cable with DVR 0--1,down,G.I.Cable,0,-1,53
+Comcast,HD Cable with DVR 0--1,left,G.I.Cable,0,-1,54
+Comcast,HD Cable with DVR 0--1,right,G.I.Cable,0,-1,55
+Comcast,HD Cable with DVR 14--1,ff,RCA-38,14,-1,28
+Compro,Unknown_DVB-T200 128-126,prev,NEC,128,126,2
+Compro,Unknown_DVB-T200 128-126,info,NEC,128,126,3
+Compro,Unknown_DVB-T200 128-126,next,NEC,128,126,6
+Compro,Unknown_DVB-T200 128-126,stop,NEC,128,126,7
+Compro,Unknown_DVB-T200 128-126,play,NEC,128,126,8
+Compro,Unknown_DVB-T200 128-126,settings,NEC,128,126,9
+Compro,Unknown_DVB-T200 128-126,rewind,NEC,128,126,10
+Compro,Unknown_DVB-T200 128-126,left,NEC,128,126,11
+Compro,Unknown_DVB-T200 128-126,up,NEC,128,126,12
+Compro,Unknown_DVB-T200 128-126,right,NEC,128,126,13
+Compro,Unknown_DVB-T200 128-126,down,NEC,128,126,14
+Compro,Unknown_DVB-T200 128-126,ff,NEC,128,126,15
+Compro,Unknown_DVB-T200 128-126,ok,NEC,128,126,17
+Compro,Unknown_DVB-T200 128-126,vol_up,NEC,128,126,18
+Compro,Unknown_DVB-T200 128-126,subtitle,NEC,128,126,19
+Compro,Unknown_DVB-T200 128-126,mute,NEC,128,126,20
+Compro,Unknown_DVB-T200 128-126,vol_down,NEC,128,126,21
+Compro,Unknown_DVB-T200 128-126,num_1,NEC,128,126,22
+Compro,Unknown_DVB-T200 128-126,num_2,NEC,128,126,23
+Compro,Unknown_DVB-T200 128-126,num_3,NEC,128,126,24
+Compro,Unknown_DVB-T200 128-126,num_4,NEC,128,126,25
+Compro,Unknown_DVB-T200 128-126,num_5,NEC,128,126,26
+Compro,Unknown_DVB-T200 128-126,num_6,NEC,128,126,27
+Compro,Unknown_DVB-T200 128-126,num_7,NEC,128,126,28
+Compro,Unknown_DVB-T200 128-126,num_8,NEC,128,126,29
+Compro,Unknown_DVB-T200 128-126,num_9,NEC,128,126,30
+Compro,Unknown_DVB-T200 128-126,num_0,NEC,128,126,31
+Compro,Unknown_DVB-T200 128-126,sleep,NEC,128,126,65
+Compro,Unknown_DVB-T200 128-126,aspect,NEC,128,126,68
+Cool Sat,Satellite 64-64,num_0,NEC1,64,64,0
+Cool Sat,Satellite 64-64,num_1,NEC1,64,64,1
+Cool Sat,Satellite 64-64,num_2,NEC1,64,64,2
+Cool Sat,Satellite 64-64,num_3,NEC1,64,64,3
+Cool Sat,Satellite 64-64,num_4,NEC1,64,64,4
+Cool Sat,Satellite 64-64,num_5,NEC1,64,64,5
+Cool Sat,Satellite 64-64,num_6,NEC1,64,64,6
+Cool Sat,Satellite 64-64,num_7,NEC1,64,64,7
+Cool Sat,Satellite 64-64,num_8,NEC1,64,64,8
+Cool Sat,Satellite 64-64,num_9,NEC1,64,64,9
+Cool Sat,Satellite 64-64,power,NEC1,64,64,10
+Cool Sat,Satellite 64-64,up,NEC1,64,64,11
+Cool Sat,Satellite 64-64,mute,NEC1,64,64,12
+Cool Sat,Satellite 64-64,ok,NEC1,64,64,13
+Cool Sat,Satellite 64-64,down,NEC1,64,64,14
+Cool Sat,Satellite 64-64,left,NEC1,64,64,16
+Cool Sat,Satellite 64-64,right,NEC1,64,64,17
+Cool Sat,Satellite 64-64,guide,NEC1,64,64,26
+Cool Sat,Satellite 64-64,input,NEC1,64,64,27
+Cool Sat,Satellite 64-64,stop,NEC1,64,64,48
+Cool Sat,Satellite 64-64,pause,NEC1,64,64,49
+Cool Sat,Satellite 64-64,play,NEC1,64,64,50
+Cool Sat,Satellite 64-64,rewind,NEC1,64,64,53
+Cool Sat,Satellite 64-64,ff,NEC1,64,64,54
+Cool Sat,Satellite 64-64,menu,NEC1,64,64,64
+Cool Sat,Satellite 64-64,exit,NEC1,64,64,65
+Cool Sat,Satellite 64-64,info,NEC1,64,64,66
+Cox,Digital Cable 0--1,num_0,G.I.Cable,0,-1,0
+Cox,Digital Cable 0--1,num_1,G.I.Cable,0,-1,1
+Cox,Digital Cable 0--1,num_2,G.I.Cable,0,-1,2
+Cox,Digital Cable 0--1,num_3,G.I.Cable,0,-1,3
+Cox,Digital Cable 0--1,num_4,G.I.Cable,0,-1,4
+Cox,Digital Cable 0--1,num_5,G.I.Cable,0,-1,5
+Cox,Digital Cable 0--1,num_6,G.I.Cable,0,-1,6
+Cox,Digital Cable 0--1,num_7,G.I.Cable,0,-1,7
+Cox,Digital Cable 0--1,num_8,G.I.Cable,0,-1,8
+Cox,Digital Cable 0--1,num_9,G.I.Cable,0,-1,9
+Cox,Digital Cable 0--1,power,G.I.Cable,0,-1,10
+Cox,Digital Cable 0--1,ok,G.I.Cable,0,-1,17
+Cox,Digital Cable 0--1,exit,G.I.Cable,0,-1,18
+Cox,Digital Cable 0--1,menu,G.I.Cable,0,-1,25
+Cox,Digital Cable 0--1,guide,G.I.Cable,0,-1,48
+Cox,Digital Cable 0--1,info,G.I.Cable,0,-1,51
+Cox,Digital Cable 0--1,up,G.I.Cable,0,-1,52
+Cox,Digital Cable 0--1,down,G.I.Cable,0,-1,53
+Cox,Digital Cable 0--1,left,G.I.Cable,0,-1,54
+Cox,Digital Cable 0--1,right,G.I.Cable,0,-1,55
+Cox,Digital Cable 1--1,mute,Sony12,1,-1,20
+Digiquest,DGQ-3300_DVB-T 0-191,exit,NEC,0,191,5
+Digiquest,DGQ-3300_DVB-T 0-191,up,NEC,0,191,6
+Digiquest,DGQ-3300_DVB-T 0-191,info,NEC,0,191,7
+Digiquest,DGQ-3300_DVB-T 0-191,num_9,NEC,0,191,12
+Digiquest,DGQ-3300_DVB-T 0-191,prev,NEC,0,191,13
+Digiquest,DGQ-3300_DVB-T 0-191,play,NEC,0,191,14
+Digiquest,DGQ-3300_DVB-T 0-191,num_0,NEC,0,191,15
+Digiquest,DGQ-3300_DVB-T 0-191,num_3,NEC,0,191,16
+Digiquest,DGQ-3300_DVB-T 0-191,next,NEC,0,191,17
+Digiquest,DGQ-3300_DVB-T 0-191,stop,NEC,0,191,18
+Digiquest,DGQ-3300_DVB-T 0-191,last_ch,NEC,0,191,19
+Digiquest,DGQ-3300_DVB-T 0-191,num_6,NEC,0,191,20
+Digiquest,DGQ-3300_DVB-T 0-191,down,NEC,0,191,22
+Digiquest,DGQ-3300_DVB-T 0-191,mute,NEC,0,191,25
+Digiquest,DGQ-3300_DVB-T 0-191,ok,NEC,0,191,26
+Digiquest,DGQ-3300_DVB-T 0-191,right,NEC,0,191,27
+Digiquest,DGQ-3300_DVB-T 0-191,menu,NEC,0,191,69
+Digiquest,DGQ-3300_DVB-T 0-191,num_8,NEC,0,191,76
+Digiquest,DGQ-3300_DVB-T 0-191,rewind,NEC,0,191,77
+Digiquest,DGQ-3300_DVB-T 0-191,num_7,NEC,0,191,78
+Digiquest,DGQ-3300_DVB-T 0-191,num_2,NEC,0,191,80
+Digiquest,DGQ-3300_DVB-T 0-191,ff,NEC,0,191,81
+Digiquest,DGQ-3300_DVB-T 0-191,num_1,NEC,0,191,82
+Digiquest,DGQ-3300_DVB-T 0-191,num_5,NEC,0,191,84
+Digiquest,DGQ-3300_DVB-T 0-191,num_4,NEC,0,191,86
+Digiquest,DGQ-3300_DVB-T 0-191,power,NEC,0,191,89
+Digiquest,DGQ-3300_DVB-T 0-191,left,NEC,0,191,90
+Digiquest,DGQ-7600HD_DVB-T 0-191,stop,NEC,0,191,4
+Digiquest,DGQ-7600HD_DVB-T 0-191,exit,NEC,0,191,5
+Digiquest,DGQ-7600HD_DVB-T 0-191,up,NEC,0,191,6
+Digiquest,DGQ-7600HD_DVB-T 0-191,prev,NEC,0,191,8
+Digiquest,DGQ-7600HD_DVB-T 0-191,next,NEC,0,191,11
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_9,NEC,0,191,12
+Digiquest,DGQ-7600HD_DVB-T 0-191,info,NEC,0,191,14
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_0,NEC,0,191,15
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_3,NEC,0,191,16
+Digiquest,DGQ-7600HD_DVB-T 0-191,subtitle,NEC,0,191,17
+Digiquest,DGQ-7600HD_DVB-T 0-191,last_ch,NEC,0,191,19
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_6,NEC,0,191,20
+Digiquest,DGQ-7600HD_DVB-T 0-191,down,NEC,0,191,22
+Digiquest,DGQ-7600HD_DVB-T 0-191,mute,NEC,0,191,25
+Digiquest,DGQ-7600HD_DVB-T 0-191,ok,NEC,0,191,26
+Digiquest,DGQ-7600HD_DVB-T 0-191,right,NEC,0,191,27
+Digiquest,DGQ-7600HD_DVB-T 0-191,pause,NEC,0,191,68
+Digiquest,DGQ-7600HD_DVB-T 0-191,menu,NEC,0,191,69
+Digiquest,DGQ-7600HD_DVB-T 0-191,play,NEC,0,191,70
+Digiquest,DGQ-7600HD_DVB-T 0-191,ff,NEC,0,191,72
+Digiquest,DGQ-7600HD_DVB-T 0-191,rewind,NEC,0,191,74
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_8,NEC,0,191,76
+Digiquest,DGQ-7600HD_DVB-T 0-191,guide,NEC,0,191,77
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_7,NEC,0,191,78
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_2,NEC,0,191,80
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_1,NEC,0,191,82
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_5,NEC,0,191,84
+Digiquest,DGQ-7600HD_DVB-T 0-191,num_4,NEC,0,191,86
+Digiquest,DGQ-7600HD_DVB-T 0-191,power,NEC,0,191,89
+Digiquest,DGQ-7600HD_DVB-T 0-191,left,NEC,0,191,90
+Digiquest,DVB-T 1-254,right,NEC,1,254,0
+Digiquest,DVB-T 1-254,mute,NEC,1,254,2
+Digiquest,DVB-T 1-254,power,NEC,1,254,3
+Digiquest,DVB-T 1-254,exit,NEC,1,254,4
+Digiquest,DVB-T 1-254,num_2,NEC,1,254,5
+Digiquest,DVB-T 1-254,num_3,NEC,1,254,6
+Digiquest,DVB-T 1-254,num_1,NEC,1,254,7
+Digiquest,DVB-T 1-254,up,NEC,1,254,8
+Digiquest,DVB-T 1-254,num_5,NEC,1,254,9
+Digiquest,DVB-T 1-254,num_6,NEC,1,254,10
+Digiquest,DVB-T 1-254,num_4,NEC,1,254,11
+Digiquest,DVB-T 1-254,ok,NEC,1,254,12
+Digiquest,DVB-T 1-254,num_8,NEC,1,254,13
+Digiquest,DVB-T 1-254,num_9,NEC,1,254,14
+Digiquest,DVB-T 1-254,num_7,NEC,1,254,15
+Digiquest,DVB-T 1-254,down,NEC,1,254,16
+Digiquest,DVB-T 1-254,num_0,NEC,1,254,17
+Digiquest,DVB-T 1-254,subtitle,NEC,1,254,21
+Digiquest,DVB-T 1-254,info,NEC,1,254,22
+Digiquest,DVB-T 1-254,menu,NEC,1,254,24
+Digiquest,DVB-T 1-254,text,NEC,1,254,27
+Digiquest,DVB-T 1-254,left,NEC,1,254,28
+Digiquest,DVB-T 1-254,play,NEC,1,254,31
+Digiquest,DVB-T 1-254,ff,NEC,1,254,80
+Digiquest,DVB-T 1-254,rewind,NEC,1,254,92
+DirecTV,Basic Satellite 12--1,num_1,DirecTV,12,-1,1
+DirecTV,Basic Satellite 12--1,num_2,DirecTV,12,-1,2
+DirecTV,Basic Satellite 12--1,num_3,DirecTV,12,-1,3
+DirecTV,Basic Satellite 12--1,num_4,DirecTV,12,-1,4
+DirecTV,Basic Satellite 12--1,num_5,DirecTV,12,-1,5
+DirecTV,Basic Satellite 12--1,num_6,DirecTV,12,-1,6
+DirecTV,Basic Satellite 12--1,num_7,DirecTV,12,-1,7
+DirecTV,Basic Satellite 12--1,num_8,DirecTV,12,-1,8
+DirecTV,Basic Satellite 12--1,num_9,DirecTV,12,-1,9
+DirecTV,Basic Satellite 12--1,power,DirecTV,12,-1,16
+DirecTV,Basic Satellite 12--1,num_0,DirecTV,12,-1,17
+DirecTV,Basic Satellite 12--1,ok,DirecTV,12,-1,19
+DirecTV,Basic Satellite 12--1,menu,DirecTV,12,-1,32
+DirecTV,Basic Satellite 12--1,up,DirecTV,12,-1,33
+DirecTV,Basic Satellite 12--1,down,DirecTV,12,-1,34
+DirecTV,Basic Satellite 12--1,left,DirecTV,12,-1,35
+DirecTV,Basic Satellite 12--1,right,DirecTV,12,-1,36
+DirecTV,Basic Satellite 12--1,exit,DirecTV,12,-1,38
+DirecTV,Basic Satellite 12--1,back,DirecTV,12,-1,39
+DirecTV,Basic Satellite 12--1,guide,DirecTV,12,-1,40
+DirecTV,Basic Satellite 12--1,info,DirecTV,12,-1,46
+DirecTV,Basic Satellite 12--1,play,DirecTV,12,-1,48
+DirecTV,Basic Satellite 12--1,stop,DirecTV,12,-1,49
+DirecTV,Basic Satellite 12--1,pause,DirecTV,12,-1,50
+DirecTV,Basic Satellite 12--1,rewind,DirecTV,12,-1,51
+DirecTV,Basic Satellite 7--1,menu,RCA,7,-1,8
+DirecTV,Basic Satellite 7--1,guide,RCA,7,-1,26
+DirecTV,Basic Satellite 7--1,power,RCA,7,-1,42
+DirecTV,Basic Satellite 7--1,num_0,RCA,7,-1,48
+DirecTV,Basic Satellite 7--1,num_1,RCA,7,-1,49
+DirecTV,Basic Satellite 7--1,num_2,RCA,7,-1,50
+DirecTV,Basic Satellite 7--1,num_3,RCA,7,-1,51
+DirecTV,Basic Satellite 7--1,num_4,RCA,7,-1,52
+DirecTV,Basic Satellite 7--1,num_5,RCA,7,-1,53
+DirecTV,Basic Satellite 7--1,num_6,RCA,7,-1,54
+DirecTV,Basic Satellite 7--1,num_7,RCA,7,-1,55
+DirecTV,Basic Satellite 7--1,num_8,RCA,7,-1,56
+DirecTV,Basic Satellite 7--1,num_9,RCA,7,-1,57
+DirecTV,Basic Satellite 7--1,info,RCA,7,-1,60
+DirecTV,Basic Satellite 7--1,left,RCA,7,-1,86
+DirecTV,Basic Satellite 7--1,right,RCA,7,-1,87
+DirecTV,Basic Satellite 7--1,down,RCA,7,-1,88
+DirecTV,Basic Satellite 7--1,up,RCA,7,-1,89
+DirecTV,DSS 12--1,num_1,DirecTV,12,-1,1
+DirecTV,DSS 12--1,num_2,DirecTV,12,-1,2
+DirecTV,DSS 12--1,num_3,DirecTV,12,-1,3
+DirecTV,DSS 12--1,num_4,DirecTV,12,-1,4
+DirecTV,DSS 12--1,num_5,DirecTV,12,-1,5
+DirecTV,DSS 12--1,num_6,DirecTV,12,-1,6
+DirecTV,DSS 12--1,num_7,DirecTV,12,-1,7
+DirecTV,DSS 12--1,num_8,DirecTV,12,-1,8
+DirecTV,DSS 12--1,num_9,DirecTV,12,-1,9
+DirecTV,DSS 12--1,prev,DirecTV,12,-1,15
+DirecTV,DSS 12--1,power,DirecTV,12,-1,16
+DirecTV,DSS 12--1,num_0,DirecTV,12,-1,17
+DirecTV,DSS 12--1,ok,DirecTV,12,-1,19
+DirecTV,DSS 12--1,menu,DirecTV,12,-1,32
+DirecTV,DSS 12--1,up,DirecTV,12,-1,33
+DirecTV,DSS 12--1,down,DirecTV,12,-1,34
+DirecTV,DSS 12--1,left,DirecTV,12,-1,35
+DirecTV,DSS 12--1,right,DirecTV,12,-1,36
+DirecTV,DSS 12--1,exit,DirecTV,12,-1,38
+DirecTV,DSS 12--1,back,DirecTV,12,-1,39
+DirecTV,DSS 12--1,guide,DirecTV,12,-1,40
+DirecTV,DSS 12--1,info,DirecTV,12,-1,46
+DirecTV,DSS 12--1,play,DirecTV,12,-1,48
+DirecTV,DSS 12--1,pause,DirecTV,12,-1,50
+DirecTV,Satellite 12--1,num_1,DirecTV,12,-1,1
+DirecTV,Satellite 12--1,num_2,DirecTV,12,-1,2
+DirecTV,Satellite 12--1,num_3,DirecTV,12,-1,3
+DirecTV,Satellite 12--1,num_4,DirecTV,12,-1,4
+DirecTV,Satellite 12--1,num_5,DirecTV,12,-1,5
+DirecTV,Satellite 12--1,num_6,DirecTV,12,-1,6
+DirecTV,Satellite 12--1,num_7,DirecTV,12,-1,7
+DirecTV,Satellite 12--1,num_8,DirecTV,12,-1,8
+DirecTV,Satellite 12--1,num_9,DirecTV,12,-1,9
+DirecTV,Satellite 12--1,prev,DirecTV,12,-1,15
+DirecTV,Satellite 12--1,last_ch,DirecTV,12,-1,15
+DirecTV,Satellite 12--1,power,DirecTV,12,-1,16
+DirecTV,Satellite 12--1,num_0,DirecTV,12,-1,17
+DirecTV,Satellite 12--1,ok,DirecTV,12,-1,19
+DirecTV,Satellite 12--1,menu,DirecTV,12,-1,32
+DirecTV,Satellite 12--1,up,DirecTV,12,-1,33
+DirecTV,Satellite 12--1,down,DirecTV,12,-1,34
+DirecTV,Satellite 12--1,left,DirecTV,12,-1,35
+DirecTV,Satellite 12--1,right,DirecTV,12,-1,36
+DirecTV,Satellite 12--1,exit,DirecTV,12,-1,38
+DirecTV,Satellite 12--1,back,DirecTV,12,-1,39
+DirecTV,Satellite 12--1,guide,DirecTV,12,-1,40
+DirecTV,Satellite 12--1,info,DirecTV,12,-1,46
+DirecTV,Satellite 12--1,play,DirecTV,12,-1,48
+DirecTV,Satellite 12--1,stop,DirecTV,12,-1,49
+DirecTV,Satellite 12--1,pause,DirecTV,12,-1,49
+DirecTV,Satellite 12--1,rewind,DirecTV,12,-1,51
+DirecTV,Satellite 12--1,ff,DirecTV,12,-1,52
+DirecTV,Satellite 12--1,next,DirecTV,12,-1,55
+DirecTV,Satellite 12--1,mute,DirecTV,12,-1,89
+DirecTV,Satellite 133-48,info,Tivo unit=0,133,48,19
+DirecTV,Satellite 133-48,up,Tivo unit=0,133,48,20
+DirecTV,Satellite 133-48,right,Tivo unit=0,133,48,21
+DirecTV,Satellite 133-48,down,Tivo unit=0,133,48,22
+DirecTV,Satellite 133-48,left,Tivo unit=0,133,48,23
+DirecTV,Satellite 133-48,ok,Tivo unit=0,133,48,25
+DirecTV,Satellite 133-48,mute,Tivo unit=0,133,48,27
+DirecTV,Satellite 133-48,play,Tivo unit=0,133,48,33
+DirecTV,Satellite 133-48,rewind,Tivo unit=0,133,48,34
+DirecTV,Satellite 133-48,pause,Tivo unit=0,133,48,35
+DirecTV,Satellite 133-48,ff,Tivo unit=0,133,48,36
+DirecTV,Satellite 133-48,num_1,Tivo unit=0,133,48,40
+DirecTV,Satellite 133-48,num_2,Tivo unit=0,133,48,41
+DirecTV,Satellite 133-48,num_3,Tivo unit=0,133,48,42
+DirecTV,Satellite 133-48,num_4,Tivo unit=0,133,48,43
+DirecTV,Satellite 133-48,num_5,Tivo unit=0,133,48,44
+DirecTV,Satellite 133-48,num_6,Tivo unit=0,133,48,45
+DirecTV,Satellite 133-48,num_7,Tivo unit=0,133,48,46
+DirecTV,Satellite 133-48,num_8,Tivo unit=0,133,48,47
+DirecTV,Satellite 133-48,num_9,Tivo unit=0,133,48,48
+DirecTV,Satellite 133-48,num_0,Tivo unit=0,133,48,49
+DirecTV,Satellite 133-48,guide,Tivo unit=0,133,48,54
+DirecTV,Satellite 133-48,aspect,Tivo unit=0,133,48,68
+DirecTV,Satellite 133-48,exit,Tivo unit=0,133,48,69
+Dish Network,Satelite DVR 0-0,power,Dish_Network,0,0,2
+Dish Network,Satelite DVR 0-0,num_1,Dish_Network,0,0,4
+Dish Network,Satelite DVR 0-0,num_2,Dish_Network,0,0,5
+Dish Network,Satelite DVR 0-0,num_3,Dish_Network,0,0,6
+Dish Network,Satelite DVR 0-0,num_4,Dish_Network,0,0,8
+Dish Network,Satelite DVR 0-0,num_5,Dish_Network,0,0,9
+Dish Network,Satelite DVR 0-0,num_6,Dish_Network,0,0,10
+Dish Network,Satelite DVR 0-0,menu,Dish_Network,0,0,11
+Dish Network,Satelite DVR 0-0,num_7,Dish_Network,0,0,12
+Dish Network,Satelite DVR 0-0,num_8,Dish_Network,0,0,13
+Dish Network,Satelite DVR 0-0,num_9,Dish_Network,0,0,14
+Dish Network,Satelite DVR 0-0,ok,Dish_Network,0,0,16
+Dish Network,Satelite DVR 0-0,num_0,Dish_Network,0,0,17
+Dish Network,Satelite DVR 0-0,exit,Dish_Network,0,0,18
+Dish Network,Satelite DVR 0-0,guide,Dish_Network,0,0,20
+Dish Network,Satelite DVR 0-0,right,Dish_Network,0,0,24
+Dish Network,Satelite DVR 0-0,up,Dish_Network,0,0,26
+Dish Network,Satelite DVR 0-0,last_ch,Dish_Network,0,0,27
+Dish Network,Satelite DVR 0-0,left,Dish_Network,0,0,28
+Dish Network,Satelite DVR 0-0,down,Dish_Network,0,0,30
+Dish Network,Satelite DVR 0-0,pause,Dish_Network,0,0,32
+Dish Network,Satelite DVR 0-0,stop,Dish_Network,0,0,33
+Dish Network,Satelite DVR 1-0,play,Dish_Network,1,0,3
+Dish Network,Satelite DVR 1-0,back,Dish_Network,1,0,49
+Dish Network,Satelite DVR 1-0,rewind,Dish_Network,1,0,49
+Dish Network,Satelite DVR 1-0,ff,Dish_Network,1,0,50
+Dish Network,Satelite DVR 1-0,prev,Dish_Network,1,0,54
+Dish Network,Satelite DVR 15--1,mute,RCA,15,-1,63
+Dish Network,Satellite 0-0,power,Dish_Network,0,0,1
+Dish Network,Satellite 0-0,num_1,Dish_Network,0,0,4
+Dish Network,Satellite 0-0,num_2,Dish_Network,0,0,5
+Dish Network,Satellite 0-0,num_3,Dish_Network,0,0,6
+Dish Network,Satellite 0-0,num_4,Dish_Network,0,0,8
+Dish Network,Satellite 0-0,num_5,Dish_Network,0,0,9
+Dish Network,Satellite 0-0,num_6,Dish_Network,0,0,10
+Dish Network,Satellite 0-0,menu,Dish_Network,0,0,11
+Dish Network,Satellite 0-0,num_7,Dish_Network,0,0,12
+Dish Network,Satellite 0-0,num_8,Dish_Network,0,0,13
+Dish Network,Satellite 0-0,num_9,Dish_Network,0,0,14
+Dish Network,Satellite 0-0,ok,Dish_Network,0,0,16
+Dish Network,Satellite 0-0,num_0,Dish_Network,0,0,17
+Dish Network,Satellite 0-0,exit,Dish_Network,0,0,18
+Dish Network,Satellite 0-0,guide,Dish_Network,0,0,20
+Dish Network,Satellite 0-0,input,Dish_Network,0,0,23
+Dish Network,Satellite 0-0,right,Dish_Network,0,0,24
+Dish Network,Satellite 0-0,up,Dish_Network,0,0,26
+Dish Network,Satellite 0-0,ch_up,Dish_Network,0,0,26
+Dish Network,Satellite 0-0,last_ch,Dish_Network,0,0,27
+Dish Network,Satellite 0-0,left,Dish_Network,0,0,28
+Dish Network,Satellite 0-0,down,Dish_Network,0,0,30
+Dish Network,Satellite 0-0,pause,Dish_Network,0,0,32
+Dish Network,Satellite 0-0,stop,Dish_Network,0,0,33
+Dish Network,Satellite 0-0,aspect,Dish_Network,0,0,37
+Dish Network,Satellite 0-1,info,Dish_Network,0,1,0
+Dish Network,Satellite 0-1,power,Dish_Network,0,1,1
+Dish Network,Satellite 0-1,num_1,Dish_Network,0,1,4
+Dish Network,Satellite 0-1,num_2,Dish_Network,0,1,5
+Dish Network,Satellite 0-1,num_3,Dish_Network,0,1,6
+Dish Network,Satellite 0-1,num_4,Dish_Network,0,1,8
+Dish Network,Satellite 0-1,num_5,Dish_Network,0,1,9
+Dish Network,Satellite 0-1,num_6,Dish_Network,0,1,10
+Dish Network,Satellite 0-1,menu,Dish_Network,0,1,11
+Dish Network,Satellite 0-1,num_7,Dish_Network,0,1,12
+Dish Network,Satellite 0-1,num_8,Dish_Network,0,1,13
+Dish Network,Satellite 0-1,num_9,Dish_Network,0,1,14
+Dish Network,Satellite 0-1,ok,Dish_Network,0,1,16
+Dish Network,Satellite 0-1,num_0,Dish_Network,0,1,17
+Dish Network,Satellite 0-1,exit,Dish_Network,0,1,18
+Dish Network,Satellite 0-1,guide,Dish_Network,0,1,20
+Dish Network,Satellite 0-1,right,Dish_Network,0,1,24
+Dish Network,Satellite 0-1,up,Dish_Network,0,1,26
+Dish Network,Satellite 0-1,last_ch,Dish_Network,0,1,27
+Dish Network,Satellite 0-1,left,Dish_Network,0,1,28
+Dish Network,Satellite 0-1,down,Dish_Network,0,1,30
+Dish Network,Satellite 0-12,info,Dish_Network,0,12,0
+Dish Network,Satellite 0-12,num_1,Dish_Network,0,12,4
+Dish Network,Satellite 0-12,num_2,Dish_Network,0,12,5
+Dish Network,Satellite 0-12,num_3,Dish_Network,0,12,6
+Dish Network,Satellite 0-12,num_4,Dish_Network,0,12,8
+Dish Network,Satellite 0-12,num_5,Dish_Network,0,12,9
+Dish Network,Satellite 0-12,num_6,Dish_Network,0,12,10
+Dish Network,Satellite 0-12,menu,Dish_Network,0,12,11
+Dish Network,Satellite 0-12,num_7,Dish_Network,0,12,12
+Dish Network,Satellite 0-12,num_8,Dish_Network,0,12,13
+Dish Network,Satellite 0-12,num_9,Dish_Network,0,12,14
+Dish Network,Satellite 0-12,ok,Dish_Network,0,12,16
+Dish Network,Satellite 0-12,exit,Dish_Network,0,12,18
+Dish Network,Satellite 0-12,guide,Dish_Network,0,12,20
+Dish Network,Satellite 0-12,right,Dish_Network,0,12,24
+Dish Network,Satellite 0-12,ch_up,Dish_Network,0,12,26
+Dish Network,Satellite 0-12,up,Dish_Network,0,12,26
+Dish Network,Satellite 0-12,last_ch,Dish_Network,0,12,27
+Dish Network,Satellite 0-12,left,Dish_Network,0,12,28
+Dish Network,Satellite 0-12,ch_down,Dish_Network,0,12,30
+Dish Network,Satellite 0-12,down,Dish_Network,0,12,30
+Dish Network,Satellite 0-12,pause,Dish_Network,0,12,32
+Dish Network,Satellite 0-12,stop,Dish_Network,0,12,33
+Dish Network,Satellite 0-2,info,Dish_Network,0,2,0
+Dish Network,Satellite 0-2,power,Dish_Network,0,2,1
+Dish Network,Satellite 0-2,num_1,Dish_Network,0,2,4
+Dish Network,Satellite 0-2,num_2,Dish_Network,0,2,5
+Dish Network,Satellite 0-2,num_3,Dish_Network,0,2,6
+Dish Network,Satellite 0-2,num_4,Dish_Network,0,2,8
+Dish Network,Satellite 0-2,num_5,Dish_Network,0,2,9
+Dish Network,Satellite 0-2,num_6,Dish_Network,0,2,10
+Dish Network,Satellite 0-2,menu,Dish_Network,0,2,11
+Dish Network,Satellite 0-2,num_7,Dish_Network,0,2,12
+Dish Network,Satellite 0-2,num_8,Dish_Network,0,2,13
+Dish Network,Satellite 0-2,num_9,Dish_Network,0,2,14
+Dish Network,Satellite 0-2,num_0,Dish_Network,0,2,17
+Dish Network,Satellite 0-2,exit,Dish_Network,0,2,18
+Dish Network,Satellite 0-2,guide,Dish_Network,0,2,20
+Dish Network,Satellite 0-2,up,Dish_Network,0,2,26
+Dish Network,Satellite 0-2,last_ch,Dish_Network,0,2,27
+Dish Network,Satellite 0-2,down,Dish_Network,0,2,30
+Dish Network,Satellite 0-3,info,Dish_Network,0,3,0
+Dish Network,Satellite 0-3,power,Dish_Network,0,3,1
+Dish Network,Satellite 0-3,num_1,Dish_Network,0,3,4
+Dish Network,Satellite 0-3,num_2,Dish_Network,0,3,5
+Dish Network,Satellite 0-3,num_3,Dish_Network,0,3,6
+Dish Network,Satellite 0-3,num_4,Dish_Network,0,3,8
+Dish Network,Satellite 0-3,num_5,Dish_Network,0,3,9
+Dish Network,Satellite 0-3,num_6,Dish_Network,0,3,10
+Dish Network,Satellite 0-3,menu,Dish_Network,0,3,11
+Dish Network,Satellite 0-3,num_7,Dish_Network,0,3,12
+Dish Network,Satellite 0-3,num_8,Dish_Network,0,3,13
+Dish Network,Satellite 0-3,num_9,Dish_Network,0,3,14
+Dish Network,Satellite 0-3,num_0,Dish_Network,0,3,17
+Dish Network,Satellite 0-3,exit,Dish_Network,0,3,18
+Dish Network,Satellite 0-3,guide,Dish_Network,0,3,20
+Dish Network,Satellite 0-3,up,Dish_Network,0,3,26
+Dish Network,Satellite 0-3,last_ch,Dish_Network,0,3,27
+Dish Network,Satellite 0-3,down,Dish_Network,0,3,30
+Dish Network,Satellite 0-4,info,Dish_Network,0,4,0
+Dish Network,Satellite 0-4,power,Dish_Network,0,4,1
+Dish Network,Satellite 0-4,num_1,Dish_Network,0,4,4
+Dish Network,Satellite 0-4,num_2,Dish_Network,0,4,5
+Dish Network,Satellite 0-4,num_3,Dish_Network,0,4,6
+Dish Network,Satellite 0-4,num_4,Dish_Network,0,4,8
+Dish Network,Satellite 0-4,num_5,Dish_Network,0,4,9
+Dish Network,Satellite 0-4,num_6,Dish_Network,0,4,10
+Dish Network,Satellite 0-4,menu,Dish_Network,0,4,11
+Dish Network,Satellite 0-4,num_7,Dish_Network,0,4,12
+Dish Network,Satellite 0-4,num_8,Dish_Network,0,4,13
+Dish Network,Satellite 0-4,num_9,Dish_Network,0,4,14
+Dish Network,Satellite 0-4,ok,Dish_Network,0,4,16
+Dish Network,Satellite 0-4,num_0,Dish_Network,0,4,17
+Dish Network,Satellite 0-4,exit,Dish_Network,0,4,18
+Dish Network,Satellite 0-4,guide,Dish_Network,0,4,20
+Dish Network,Satellite 0-4,right,Dish_Network,0,4,24
+Dish Network,Satellite 0-4,up,Dish_Network,0,4,26
+Dish Network,Satellite 0-4,last_ch,Dish_Network,0,4,27
+Dish Network,Satellite 0-4,left,Dish_Network,0,4,28
+Dish Network,Satellite 0-4,down,Dish_Network,0,4,30
+Dish Network,Satellite 0-4,pause,Dish_Network,0,4,32
+Dish Network,Satellite 0-4,stop,Dish_Network,0,4,33
+Dish Network,Satellite 0-5,info,Dish_Network,0,5,0
+Dish Network,Satellite 0-5,power,Dish_Network,0,5,1
+Dish Network,Satellite 0-5,num_1,Dish_Network,0,5,4
+Dish Network,Satellite 0-5,num_2,Dish_Network,0,5,5
+Dish Network,Satellite 0-5,num_3,Dish_Network,0,5,6
+Dish Network,Satellite 0-5,num_4,Dish_Network,0,5,8
+Dish Network,Satellite 0-5,num_5,Dish_Network,0,5,9
+Dish Network,Satellite 0-5,num_6,Dish_Network,0,5,10
+Dish Network,Satellite 0-5,menu,Dish_Network,0,5,11
+Dish Network,Satellite 0-5,num_7,Dish_Network,0,5,12
+Dish Network,Satellite 0-5,num_8,Dish_Network,0,5,13
+Dish Network,Satellite 0-5,num_9,Dish_Network,0,5,14
+Dish Network,Satellite 0-5,ok,Dish_Network,0,5,16
+Dish Network,Satellite 0-5,num_0,Dish_Network,0,5,17
+Dish Network,Satellite 0-5,exit,Dish_Network,0,5,18
+Dish Network,Satellite 0-5,guide,Dish_Network,0,5,20
+Dish Network,Satellite 0-5,right,Dish_Network,0,5,24
+Dish Network,Satellite 0-5,up,Dish_Network,0,5,26
+Dish Network,Satellite 0-5,last_ch,Dish_Network,0,5,27
+Dish Network,Satellite 0-5,left,Dish_Network,0,5,28
+Dish Network,Satellite 0-5,down,Dish_Network,0,5,30
+Dish Network,Satellite 0-5,pause,Dish_Network,0,5,32
+Dish Network,Satellite 0-5,stop,Dish_Network,0,5,33
+Dish Network,Satellite 0-6,info,Dish_Network,0,6,0
+Dish Network,Satellite 0-6,power,Dish_Network,0,6,1
+Dish Network,Satellite 0-6,num_1,Dish_Network,0,6,4
+Dish Network,Satellite 0-6,num_2,Dish_Network,0,6,5
+Dish Network,Satellite 0-6,num_3,Dish_Network,0,6,6
+Dish Network,Satellite 0-6,num_4,Dish_Network,0,6,8
+Dish Network,Satellite 0-6,num_5,Dish_Network,0,6,9
+Dish Network,Satellite 0-6,num_6,Dish_Network,0,6,10
+Dish Network,Satellite 0-6,menu,Dish_Network,0,6,11
+Dish Network,Satellite 0-6,num_7,Dish_Network,0,6,12
+Dish Network,Satellite 0-6,num_8,Dish_Network,0,6,13
+Dish Network,Satellite 0-6,num_9,Dish_Network,0,6,14
+Dish Network,Satellite 0-6,ok,Dish_Network,0,6,16
+Dish Network,Satellite 0-6,num_0,Dish_Network,0,6,17
+Dish Network,Satellite 0-6,exit,Dish_Network,0,6,18
+Dish Network,Satellite 0-6,guide,Dish_Network,0,6,20
+Dish Network,Satellite 0-6,right,Dish_Network,0,6,24
+Dish Network,Satellite 0-6,up,Dish_Network,0,6,26
+Dish Network,Satellite 0-6,last_ch,Dish_Network,0,6,27
+Dish Network,Satellite 0-6,left,Dish_Network,0,6,28
+Dish Network,Satellite 0-6,down,Dish_Network,0,6,30
+Dish Network,Satellite 0-6,pause,Dish_Network,0,6,32
+Dish Network,Satellite 0-6,stop,Dish_Network,0,6,33
+Dish Network,Satellite 0-7,info,Dish_Network,0,7,0
+Dish Network,Satellite 0-7,power,Dish_Network,0,7,1
+Dish Network,Satellite 0-7,num_1,Dish_Network,0,7,4
+Dish Network,Satellite 0-7,num_2,Dish_Network,0,7,5
+Dish Network,Satellite 0-7,num_3,Dish_Network,0,7,6
+Dish Network,Satellite 0-7,num_4,Dish_Network,0,7,8
+Dish Network,Satellite 0-7,num_5,Dish_Network,0,7,9
+Dish Network,Satellite 0-7,num_6,Dish_Network,0,7,10
+Dish Network,Satellite 0-7,menu,Dish_Network,0,7,11
+Dish Network,Satellite 0-7,num_7,Dish_Network,0,7,12
+Dish Network,Satellite 0-7,num_8,Dish_Network,0,7,13
+Dish Network,Satellite 0-7,num_9,Dish_Network,0,7,14
+Dish Network,Satellite 0-7,ok,Dish_Network,0,7,16
+Dish Network,Satellite 0-7,num_0,Dish_Network,0,7,17
+Dish Network,Satellite 0-7,exit,Dish_Network,0,7,18
+Dish Network,Satellite 0-7,guide,Dish_Network,0,7,20
+Dish Network,Satellite 0-7,right,Dish_Network,0,7,24
+Dish Network,Satellite 0-7,up,Dish_Network,0,7,26
+Dish Network,Satellite 0-7,last_ch,Dish_Network,0,7,27
+Dish Network,Satellite 0-7,left,Dish_Network,0,7,28
+Dish Network,Satellite 0-7,down,Dish_Network,0,7,30
+Dish Network,Satellite 0-7,pause,Dish_Network,0,7,32
+Dish Network,Satellite 0-7,stop,Dish_Network,0,7,33
+Dish Network,Satellite 1-0,play,Dish_Network,1,0,3
+Dish Network,Satellite 1-0,back,Dish_Network,1,0,49
+Dish Network,Satellite 1-0,rewind,Dish_Network,1,0,49
+Dish Network,Satellite 1-0,ff,Dish_Network,1,0,49
+Dish Network,Satellite 1-0,prev,Dish_Network,1,0,54
+Dish Network,Satellite 1-12,play,Dish_Network,1,12,3
+Dish Network,Satellite 1-12,rewind,Dish_Network,1,12,49
+Dish Network,Satellite 1-12,ff,Dish_Network,1,12,50
+Dish Network,Satellite 1-12,prev,Dish_Network,1,12,54
+Dish Network,Satellite 1-4,play,Dish_Network,1,4,3
+Dish Network,Satellite 1-4,rewind,Dish_Network,1,4,49
+Dish Network,Satellite 1-4,ff,Dish_Network,1,4,50
+Dish Network,Satellite 1-5,play,Dish_Network,1,5,3
+Dish Network,Satellite 1-5,rewind,Dish_Network,1,5,49
+Dish Network,Satellite 1-5,back,Dish_Network,1,5,49
+Dish Network,Satellite 1-5,ff,Dish_Network,1,5,50
+Dish Network,Satellite 1-5,prev,Dish_Network,1,5,54
+Dish Network,Satellite 1-6,play,Dish_Network,1,6,3
+Dish Network,Satellite 1-6,rewind,Dish_Network,1,6,49
+Dish Network,Satellite 1-6,ff,Dish_Network,1,6,50
+Dish Network,Satellite 1-6,prev,Dish_Network,1,6,54
+Dish Network,Satellite 1-7,play,Dish_Network,1,7,3
+Dish Network,Satellite 1-7,rewind,Dish_Network,1,7,49
+Dish Network,Satellite 1-7,ff,Dish_Network,1,7,50
+Dish Network,Satellite 1-7,last_ch,Dish_Network,1,7,54
+Dish Network,Satellite 15--1,mute,RCA,15,-1,63
+Dish Network,Satellite 24-0,info,Dish_Network,24,0,0
+Dish Network,Satellite 24-0,menu,Dish_Network,24,0,11
+Dish Network,Satellite 24-0,exit,Dish_Network,24,0,18
+Dish Network,Satellite 24-0,guide,Dish_Network,24,0,20
+Dish Network,Satellite 24-0,mute,Dish_Network,24,0,21
+Dish Network,Satellite 24-0,last_ch,Dish_Network,24,0,27
+Dish Network,Satellite 4-5,power,Dish_Network,4,5,41
+Dish Network,Satellite 48--1,mute,Sony15,48,-1,20
+Dream,Satellite 10-0,num_0,XMP-1,10,0,0
+Dream,Satellite 10-0,num_5,XMP-1,10,0,4
+Dream,Satellite 25-0,num_1,XMP-1,25,0,1
+Dream,Satellite 25-0,num_7,XMP-1,25,0,7
+Dream,Satellite 25-0,num_9,XMP-1,25,0,9
+Dream,Satellite 25-0,power,XMP-1,25,0,15
+Dream,Satellite 26-0,num_0,XMP-1,26,0,0
+Dream,Satellite 26-0,num_1,XMP-1,26,0,1
+Dream,Satellite 26-0,num_2,XMP-1,26,0,2
+Dream,Satellite 26-0,num_3,XMP-1,26,0,3
+Dream,Satellite 26-0,num_4,XMP-1,26,0,4
+Dream,Satellite 26-0,num_5,XMP-1,26,0,5
+Dream,Satellite 26-0,num_6,XMP-1,26,0,6
+Dream,Satellite 26-0,num_7,XMP-1,26,0,7
+Dream,Satellite 26-0,num_8,XMP-1,26,0,8
+Dream,Satellite 26-0,num_9,XMP-1,26,0,9
+Dream,Satellite 26-0,vol_up,XMP-1,26,0,10
+Dream,Satellite 26-0,vol_down,XMP-1,26,0,11
+Dream,Satellite 26-0,stop,XMP-1,26,0,12
+Dream,Satellite 26-0,ch_up,XMP-1,26,0,13
+Dream,Satellite 26-0,ch_down,XMP-1,26,0,14
+Dream,Satellite 26-0,power,XMP-1,26,0,15
+Dream,Satellite 26-0,menu,XMP-1,26,0,32
+Dream,Satellite 26-0,up,XMP-1,26,0,33
+Dream,Satellite 26-0,down,XMP-1,26,0,34
+Dream,Satellite 26-0,left,XMP-1,26,0,35
+Dream,Satellite 26-0,right,XMP-1,26,0,36
+Dream,Satellite 26-0,ok,XMP-1,26,0,37
+Dream,Satellite 26-0,guide,XMP-1,26,0,39
+Dream,Satellite 26-0,info,XMP-1,26,0,40
+Dream,Satellite 26-0,rewind,XMP-1,26,0,64
+Dream,Satellite 26-0,play,XMP-1,26,0,65
+Dream,Satellite 26-0,pause,XMP-1,26,0,66
+Dream,Satellite 26-0,ff,XMP-1,26,0,67
+Dream,Satellite 26-0,mute,XMP-1,26,0,68
+Dream,Satellite 26-0,text,XMP-1,26,0,69
+Dream,Satellite 26-0,exit,XMP-1,26,0,82
+Dream,Satellite 41-0,right,XMP-1,41,0,36
+ELTASAT,Unknown_SAT170 66-253,ch_up,NEC,66,253,0
+ELTASAT,Unknown_SAT170 66-253,num_3,NEC,66,253,1
+ELTASAT,Unknown_SAT170 66-253,num_2,NEC,66,253,2
+ELTASAT,Unknown_SAT170 66-253,num_1,NEC,66,253,3
+ELTASAT,Unknown_SAT170 66-253,ch_down,NEC,66,253,4
+ELTASAT,Unknown_SAT170 66-253,num_6,NEC,66,253,5
+ELTASAT,Unknown_SAT170 66-253,num_5,NEC,66,253,6
+ELTASAT,Unknown_SAT170 66-253,num_4,NEC,66,253,7
+ELTASAT,Unknown_SAT170 66-253,mute,NEC,66,253,8
+ELTASAT,Unknown_SAT170 66-253,num_9,NEC,66,253,9
+ELTASAT,Unknown_SAT170 66-253,num_8,NEC,66,253,10
+ELTASAT,Unknown_SAT170 66-253,num_7,NEC,66,253,11
+ELTASAT,Unknown_SAT170 66-253,num_0,NEC,66,253,15
+ELTASAT,Unknown_SAT170 66-253,power,NEC,66,253,25
+Echostar,DSS 0-0,power,Dish_Network,0,0,2
+Echostar,DSS 0-0,num_1,Dish_Network,0,0,4
+Echostar,DSS 0-0,num_2,Dish_Network,0,0,5
+Echostar,DSS 0-0,num_3,Dish_Network,0,0,6
+Echostar,DSS 0-0,num_4,Dish_Network,0,0,8
+Echostar,DSS 0-0,num_5,Dish_Network,0,0,9
+Echostar,DSS 0-0,num_6,Dish_Network,0,0,10
+Echostar,DSS 0-0,menu,Dish_Network,0,0,11
+Echostar,DSS 0-0,num_7,Dish_Network,0,0,12
+Echostar,DSS 0-0,num_8,Dish_Network,0,0,13
+Echostar,DSS 0-0,num_9,Dish_Network,0,0,14
+Echostar,DSS 0-0,num_0,Dish_Network,0,0,17
+Echostar,DSS 0-0,guide,Dish_Network,0,0,20
+Echostar,DSS 0-0,right,Dish_Network,0,0,24
+Echostar,DSS 0-0,up,Dish_Network,0,0,26
+Echostar,DSS 0-0,left,Dish_Network,0,0,28
+Echostar,DSS 0-0,down,Dish_Network,0,0,30
+Echostar,PVR SAT 0-0,power,Dish_Network,0,0,2
+Echostar,PVR SAT 0-0,num_1,Dish_Network,0,0,4
+Echostar,PVR SAT 0-0,num_2,Dish_Network,0,0,5
+Echostar,PVR SAT 0-0,num_3,Dish_Network,0,0,6
+Echostar,PVR SAT 0-0,num_4,Dish_Network,0,0,8
+Echostar,PVR SAT 0-0,num_5,Dish_Network,0,0,9
+Echostar,PVR SAT 0-0,num_6,Dish_Network,0,0,10
+Echostar,PVR SAT 0-0,num_7,Dish_Network,0,0,12
+Echostar,PVR SAT 0-0,num_8,Dish_Network,0,0,13
+Echostar,PVR SAT 0-0,num_9,Dish_Network,0,0,14
+Echostar,PVR SAT 0-0,num_0,Dish_Network,0,0,17
+Echostar,PVR SAT 0-0,exit,Dish_Network,0,0,18
+Echostar,PVR SAT 0-0,last_ch,Dish_Network,0,0,27
+Echostar,PVR SAT 0-0,pause,Dish_Network,0,0,32
+Echostar,PVR SAT 1-0,play,Dish_Network,1,0,3
+Echostar,PVR SAT 1-0,back,Dish_Network,1,0,49
+Echostar,PVR SAT 1-0,ff,Dish_Network,1,0,50
+Echostar,Satelite DVR 0-0,power,Dish_Network,0,0,2
+Echostar,Satelite DVR 0-0,num_1,Dish_Network,0,0,4
+Echostar,Satelite DVR 0-0,num_2,Dish_Network,0,0,5
+Echostar,Satelite DVR 0-0,num_3,Dish_Network,0,0,6
+Echostar,Satelite DVR 0-0,num_4,Dish_Network,0,0,8
+Echostar,Satelite DVR 0-0,num_5,Dish_Network,0,0,9
+Echostar,Satelite DVR 0-0,num_6,Dish_Network,0,0,10
+Echostar,Satelite DVR 0-0,menu,Dish_Network,0,0,11
+Echostar,Satelite DVR 0-0,num_7,Dish_Network,0,0,12
+Echostar,Satelite DVR 0-0,num_8,Dish_Network,0,0,13
+Echostar,Satelite DVR 0-0,num_9,Dish_Network,0,0,14
+Echostar,Satelite DVR 0-0,ok,Dish_Network,0,0,16
+Echostar,Satelite DVR 0-0,num_0,Dish_Network,0,0,17
+Echostar,Satelite DVR 0-0,exit,Dish_Network,0,0,18
+Echostar,Satelite DVR 0-0,guide,Dish_Network,0,0,20
+Echostar,Satelite DVR 0-0,right,Dish_Network,0,0,24
+Echostar,Satelite DVR 0-0,up,Dish_Network,0,0,26
+Echostar,Satelite DVR 0-0,last_ch,Dish_Network,0,0,27
+Echostar,Satelite DVR 0-0,left,Dish_Network,0,0,28
+Echostar,Satelite DVR 0-0,down,Dish_Network,0,0,30
+Echostar,Satelite DVR 0-0,pause,Dish_Network,0,0,32
+Echostar,Satelite DVR 0-0,stop,Dish_Network,0,0,33
+Echostar,Satelite DVR 0-4,info,Dish_Network,0,4,0
+Echostar,Satelite DVR 0-4,power,Dish_Network,0,4,2
+Echostar,Satelite DVR 0-4,num_1,Dish_Network,0,4,4
+Echostar,Satelite DVR 0-4,menu,Dish_Network,0,4,11
+Echostar,Satelite DVR 0-4,ok,Dish_Network,0,4,16
+Echostar,Satelite DVR 0-4,num_0,Dish_Network,0,4,17
+Echostar,Satelite DVR 0-4,exit,Dish_Network,0,4,18
+Echostar,Satelite DVR 0-4,guide,Dish_Network,0,4,20
+Echostar,Satelite DVR 0-4,up,Dish_Network,0,4,26
+Echostar,Satelite DVR 0-4,last_ch,Dish_Network,0,4,27
+Echostar,Satelite DVR 0-4,down,Dish_Network,0,4,30
+Echostar,Satelite DVR 0-4,pause,Dish_Network,0,4,32
+Echostar,Satelite DVR 0-4,stop,Dish_Network,0,4,33
+Echostar,Satelite DVR 1-0,play,Dish_Network,1,0,3
+Echostar,Satelite DVR 1-0,rewind,Dish_Network,1,0,49
+Echostar,Satelite DVR 1-0,back,Dish_Network,1,0,49
+Echostar,Satelite DVR 1-0,ff,Dish_Network,1,0,50
+Echostar,Satelite DVR 1-0,prev,Dish_Network,1,0,54
+Echostar,Satelite DVR 1-4,play,Dish_Network,1,4,3
+Echostar,Satellite 0-0,power,Dish_Network,0,0,2
+Echostar,Satellite 0-0,num_1,Dish_Network,0,0,4
+Echostar,Satellite 0-0,num_2,Dish_Network,0,0,5
+Echostar,Satellite 0-0,num_3,Dish_Network,0,0,6
+Echostar,Satellite 0-0,num_4,Dish_Network,0,0,8
+Echostar,Satellite 0-0,num_5,Dish_Network,0,0,9
+Echostar,Satellite 0-0,num_6,Dish_Network,0,0,10
+Echostar,Satellite 0-0,menu,Dish_Network,0,0,11
+Echostar,Satellite 0-0,num_7,Dish_Network,0,0,12
+Echostar,Satellite 0-0,num_8,Dish_Network,0,0,13
+Echostar,Satellite 0-0,num_9,Dish_Network,0,0,14
+Echostar,Satellite 0-0,ok,Dish_Network,0,0,16
+Echostar,Satellite 0-0,num_0,Dish_Network,0,0,17
+Echostar,Satellite 0-0,exit,Dish_Network,0,0,18
+Echostar,Satellite 0-0,guide,Dish_Network,0,0,20
+Echostar,Satellite 0-0,right,Dish_Network,0,0,24
+Echostar,Satellite 0-0,up,Dish_Network,0,0,26
+Echostar,Satellite 0-0,last_ch,Dish_Network,0,0,27
+Echostar,Satellite 0-0,left,Dish_Network,0,0,28
+Echostar,Satellite 0-0,down,Dish_Network,0,0,30
+Echostar,Satellite 1-0,back,Dish_Network,1,0,49
+Echostar,Satellite 1-0,prev,Dish_Network,1,0,54
+Echostar,Satellite 16-0,mute,Dish_Network,16,0,21
+Echostar,Satellite 4--1,mute,NEC1,4,-1,9
+Elan,Satellite Radio 26--1,power,ScAtl-6,26,-1,6
+Elan,Satellite Radio 26--1,num_1,ScAtl-6,26,-1,16
+Elan,Satellite Radio 26--1,num_2,ScAtl-6,26,-1,17
+Elan,Satellite Radio 26--1,num_3,ScAtl-6,26,-1,18
+Elan,Satellite Radio 26--1,num_4,ScAtl-6,26,-1,19
+Elan,Satellite Radio 26--1,num_5,ScAtl-6,26,-1,20
+Elan,Satellite Radio 26--1,num_6,ScAtl-6,26,-1,21
+Elan,Satellite Radio 26--1,num_7,ScAtl-6,26,-1,22
+Elan,Satellite Radio 26--1,num_8,ScAtl-6,26,-1,23
+Elan,Satellite Radio 26--1,num_9,ScAtl-6,26,-1,24
+Elan,Satellite Radio 26--1,num_0,ScAtl-6,26,-1,25
+Elan,Satellite Radio 26--1,up,ScAtl-6,26,-1,29
+Elan,Satellite Radio 26--1,down,ScAtl-6,26,-1,30
+Elan,Satellite Radio 26--1,left,ScAtl-6,26,-1,33
+Elan,Satellite Radio 26--1,right,ScAtl-6,26,-1,34
+Elan,Satellite Radio 26--1,ok,ScAtl-6,26,-1,35
+Foxtel,Set Top Box 33-160,num_0,Nokia32,33,160,0
+Foxtel,Set Top Box 33-160,num_1,Nokia32,33,160,1
+Foxtel,Set Top Box 33-160,num_2,Nokia32,33,160,2
+Foxtel,Set Top Box 33-160,num_3,Nokia32,33,160,3
+Foxtel,Set Top Box 33-160,num_4,Nokia32,33,160,4
+Foxtel,Set Top Box 33-160,num_5,Nokia32,33,160,5
+Foxtel,Set Top Box 33-160,num_6,Nokia32,33,160,6
+Foxtel,Set Top Box 33-160,num_7,Nokia32,33,160,7
+Foxtel,Set Top Box 33-160,num_8,Nokia32,33,160,8
+Foxtel,Set Top Box 33-160,num_9,Nokia32,33,160,9
+Foxtel,Set Top Box 33-160,power,Nokia32,33,160,12
+Foxtel,Set Top Box 33-160,mute,Nokia32,33,160,13
+Foxtel,Set Top Box 33-160,input,Nokia32,33,160,56
+Foxtel,Set Top Box 33-160,settings,Nokia32,33,160,84
+Foxtel,Set Top Box 33-160,up,Nokia32,33,160,88
+Foxtel,Set Top Box 33-160,down,Nokia32,33,160,89
+Foxtel,Set Top Box 33-160,left,Nokia32,33,160,90
+Foxtel,Set Top Box 33-160,right,Nokia32,33,160,91
+Foxtel,Set Top Box 33-160,ok,Nokia32,33,160,92
+Foxtel,Set Top Box 33-160,back,Nokia32,33,160,131
+Fujtech,Unknown_DVB-T 3--1,num_2,NEC,3,-1,2
+Fujtech,Unknown_DVB-T 3--1,up,NEC,3,-1,3
+Fujtech,Unknown_DVB-T 3--1,num_3,NEC,3,-1,4
+Fujtech,Unknown_DVB-T 3--1,ch_down,NEC,3,-1,5
+Fujtech,Unknown_DVB-T 3--1,num_5,NEC,3,-1,8
+Fujtech,Unknown_DVB-T 3--1,num_0,NEC,3,-1,9
+Fujtech,Unknown_DVB-T 3--1,num_8,NEC,3,-1,11
+Fujtech,Unknown_DVB-T 3--1,down,NEC,3,-1,13
+Fujtech,Unknown_DVB-T 3--1,num_9,NEC,3,-1,16
+Fujtech,Unknown_DVB-T 3--1,num_7,NEC,3,-1,17
+Fujtech,Unknown_DVB-T 3--1,vol_up,NEC,3,-1,20
+Fujtech,Unknown_DVB-T 3--1,ch_up,NEC,3,-1,21
+Fujtech,Unknown_DVB-T 3--1,ok,NEC,3,-1,22
+Fujtech,Unknown_DVB-T 3--1,power,NEC,3,-1,23
+Fujtech,Unknown_DVB-T 3--1,num_1,NEC,3,-1,26
+Fujtech,Unknown_DVB-T 3--1,num_4,NEC,3,-1,28
+Fujtech,Unknown_DVB-T 3--1,num_6,NEC,3,-1,29
+Fujtech,Unknown_DVB-T 3--1,vol_down,NEC,3,-1,31
+Galaxis,Satellite 13-80,num_2,Nokia32,13,80,2
+Galaxis,Satellite 13-80,num_3,Nokia32,13,80,3
+Galaxis,Satellite 13-80,num_7,Nokia32,13,80,7
+Galaxis,Satellite 13-80,num_8,Nokia32,13,80,8
+Galaxis,Satellite 13-80,num_9,Nokia32,13,80,9
+Galaxis,Satellite 13-80,last_ch,Nokia32,13,80,10
+Galaxis,Satellite 13-80,power,Nokia32,13,80,12
+Galaxis,Satellite 13-80,mute,Nokia32,13,80,13
+Galaxis,Satellite 13-80,text,Nokia32,13,80,60
+Galaxis,Satellite 13-80,settings,Nokia32,13,80,69
+Galaxis,Satellite 13-80,up,Nokia32,13,80,88
+Galaxis,Satellite 13-80,down,Nokia32,13,80,89
+Galaxis,Satellite 13-80,left,Nokia32,13,80,90
+Galaxis,Satellite 13-80,right,Nokia32,13,80,91
+Galaxis,Satellite 13-80,ok,Nokia32,13,80,92
+Galaxis,Satellite 13-80,guide,Nokia32,13,80,204
+Galaxis,Unknown_Galaxis.sat 81-175,num_1,NEC,81,175,4
+Galaxis,Unknown_Galaxis.sat 81-175,num_2,NEC,81,175,5
+Galaxis,Unknown_Galaxis.sat 81-175,num_3,NEC,81,175,6
+Galaxis,Unknown_Galaxis.sat 81-175,num_4,NEC,81,175,8
+Galaxis,Unknown_Galaxis.sat 81-175,num_5,NEC,81,175,9
+Galaxis,Unknown_Galaxis.sat 81-175,num_6,NEC,81,175,10
+Galaxis,Unknown_Galaxis.sat 81-175,num_7,NEC,81,175,12
+Galaxis,Unknown_Galaxis.sat 81-175,num_8,NEC,81,175,13
+Galaxis,Unknown_Galaxis.sat 81-175,num_9,NEC,81,175,14
+Galaxis,Unknown_Galaxis.sat 81-175,num_0,NEC,81,175,17
+Galaxis,Unknown_Galaxis.sat 81-175,ch_up,NEC,81,175,21
+Galaxis,Unknown_Galaxis.sat 81-175,mute,NEC,81,175,23
+Galaxis,Unknown_Galaxis.sat 81-175,vol_down,NEC,81,175,24
+Galaxis,Unknown_Galaxis.sat 81-175,vol_up,NEC,81,175,26
+Galaxis,Unknown_Galaxis.sat 81-175,ch_down,NEC,81,175,29
+General Instrument,Cable Box 0--1,num_0,G.I.Cable,0,-1,0
+General Instrument,Cable Box 0--1,num_1,G.I.Cable,0,-1,1
+General Instrument,Cable Box 0--1,num_2,G.I.Cable,0,-1,2
+General Instrument,Cable Box 0--1,num_3,G.I.Cable,0,-1,3
+General Instrument,Cable Box 0--1,num_4,G.I.Cable,0,-1,4
+General Instrument,Cable Box 0--1,num_5,G.I.Cable,0,-1,5
+General Instrument,Cable Box 0--1,num_6,G.I.Cable,0,-1,6
+General Instrument,Cable Box 0--1,num_7,G.I.Cable,0,-1,7
+General Instrument,Cable Box 0--1,num_8,G.I.Cable,0,-1,8
+General Instrument,Cable Box 0--1,num_9,G.I.Cable,0,-1,9
+General Instrument,Cable Box 0--1,power,G.I.Cable,0,-1,10
+General Instrument,Cable Box 0--1,ch_up,G.I.Cable,0,-1,11
+General Instrument,Cable Box 0--1,mute,RC5,0,-1,13
+General Instrument,Cable Box 0--1,ok,G.I.Cable,0,-1,16
+General Instrument,Cable Box 0--1,exit,G.I.Cable,0,-1,18
+General Instrument,Cable Box 0--1,last_ch,G.I.Cable,0,-1,19
+General Instrument,Cable Box 0--1,menu,G.I.Cable,0,-1,25
+General Instrument,Cable Box 0--1,guide,G.I.Cable,0,-1,48
+General Instrument,Cable Box 0--1,info,G.I.Cable,0,-1,51
+General Instrument,Cable Box 0--1,up,G.I.Cable,0,-1,52
+General Instrument,Cable Box 0--1,down,G.I.Cable,0,-1,53
+General Instrument,Cable Box 0--1,left,G.I.Cable,0,-1,54
+General Instrument,Cable Box 0--1,right,G.I.Cable,0,-1,55
+General Instrument,Cable Box 1--1,mute,Sony12,1,-1,20
+General Instrument,Cable Box 122--1,mute,NEC1,122,-1,28
+General Instrument,Cable Box 15--1,mute,RCA(Old),15,-1,63
+General Instrument,Satellite 130-110,power,NEC1,130,110,1
+General Instrument,Satellite 130-110,text,NEC1,130,110,9
+General Instrument,Satellite 130-110,next,NEC1,130,110,10
+General Instrument,Satellite 130-110,settings,NEC1,130,110,12
+General Instrument,Satellite 130-110,menu,NEC1,130,110,13
+General Instrument,Satellite 130-110,ok,NEC1,130,110,64
+Genius,Unknown_Genius-DVB-T32 5--1,mute,RECS80,5,-1,24
+Genius,Unknown_Genius-DVB-T32 5--1,exit,RECS80,5,-1,25
+Genius,Unknown_Genius-DVB-T32 5--1,num_8,RECS80,5,-1,28
+Genius,Unknown_Genius-DVB-T32 5--1,num_4,RECS80,5,-1,29
+Genius,Unknown_Genius-DVB-T32 5--1,power,RECS80,5,-1,30
+Genius,Unknown_Genius-DVB-T32 5--1,right,RECS80,5,-1,33
+Genius,Unknown_Genius-DVB-T32 5--1,info,RECS80,5,-1,34
+Genius,Unknown_Genius-DVB-T32 5--1,num_7,RECS80,5,-1,36
+Genius,Unknown_Genius-DVB-T32 5--1,num_3,RECS80,5,-1,37
+Genius,Unknown_Genius-DVB-T32 5--1,menu,RECS80,5,-1,39
+Genius,Unknown_Genius-DVB-T32 5--1,up,RECS80,5,-1,40
+Genius,Unknown_Genius-DVB-T32 5--1,ok,RECS80,5,-1,41
+Genius,Unknown_Genius-DVB-T32 5--1,down,RECS80,5,-1,42
+Genius,Unknown_Genius-DVB-T32 5--1,num_0,RECS80,5,-1,43
+Genius,Unknown_Genius-DVB-T32 5--1,num_6,RECS80,5,-1,44
+Genius,Unknown_Genius-DVB-T32 5--1,num_2,RECS80,5,-1,45
+Genius,Unknown_Genius-DVB-T32 5--1,guide,RECS80,5,-1,47
+Genius,Unknown_Genius-DVB-T32 5--1,left,RECS80,5,-1,49
+Genius,Unknown_Genius-DVB-T32 5--1,vol_up,RECS80,5,-1,50
+Genius,Unknown_Genius-DVB-T32 5--1,num_9,RECS80,5,-1,51
+Genius,Unknown_Genius-DVB-T32 5--1,num_5,RECS80,5,-1,52
+Genius,Unknown_Genius-DVB-T32 5--1,num_1,RECS80,5,-1,53
+Genius,Unknown_Genius-DVB-T32 5--1,vol_down,RECS80,5,-1,55
+Golden Interstar,Sat 128-255,power,NEC,128,255,89
+Golden Interstar,Sat 128-255,mute,NEC,128,255,13
+Golden Interstar,Sat 128-255,aspect,NEC,128,255,12
+Golden Interstar,Sat 128-255,rewind,NEC,128,255,68
+Golden Interstar,Sat 128-255,next,NEC,128,255,70
+Golden Interstar,Sat 128-255,stop,NEC,128,255,71
+Golden Interstar,Sat 128-255,info,NEC,128,255,4
+Golden Interstar,Sat 128-255,ok,NEC,128,255,31
+Golden Interstar,Sat 128-255,menu,NEC,128,255,26
+Golden Interstar,Sat 128-255,exit,NEC,128,255,28
+Golden Interstar,Sat 128-255,guide,NEC,128,255,64
+Golden Interstar,Sat 128-255,num_1,NEC,128,255,17
+Golden Interstar,Sat 128-255,num_2,NEC,128,255,18
+Golden Interstar,Sat 128-255,num_3,NEC,128,255,19
+Golden Interstar,Sat 128-255,num_4,NEC,128,255,20
+Golden Interstar,Sat 128-255,num_5,NEC,128,255,21
+Golden Interstar,Sat 128-255,num_6,NEC,128,255,22
+Golden Interstar,Sat 128-255,num_7,NEC,128,255,23
+Golden Interstar,Sat 128-255,num_8,NEC,128,255,24
+Golden Interstar,Sat 128-255,num_9,NEC,128,255,25
+Golden Interstar,Sat 128-255,num_0,NEC,128,255,16
+Grand Tech,Cable Box 2--1,ch_up,NEC1,2,-1,4
+Grand Tech,Cable Box 2--1,num_1,NEC1,2,-1,5
+Grand Tech,Cable Box 2--1,num_2,NEC1,2,-1,6
+Grand Tech,Cable Box 2--1,num_3,NEC1,2,-1,7
+Grand Tech,Cable Box 2--1,num_4,NEC1,2,-1,9
+Grand Tech,Cable Box 2--1,num_5,NEC1,2,-1,10
+Grand Tech,Cable Box 2--1,num_6,NEC1,2,-1,11
+Grand Tech,Cable Box 2--1,vol_up,NEC1,2,-1,12
+Grand Tech,Cable Box 2--1,num_7,NEC1,2,-1,13
+Grand Tech,Cable Box 2--1,num_8,NEC1,2,-1,14
+Grand Tech,Cable Box 2--1,num_9,NEC1,2,-1,15
+Grand Tech,Cable Box 2--1,sleep,NEC1,2,-1,26
+Grand Tech,Cable Box 2--1,last_ch,NEC1,2,-1,27
+Grundig,Satellite 2--1,mode,Proton,2,-1,9
+Grundig,Satellite 2--1,num_0,Proton,2,-1,13
+Grundig,Satellite 2--1,info,Proton,2,-1,14
+Grundig,Satellite 2--1,num_8,Proton,2,-1,17
+Grundig,Satellite 2--1,num_9,Proton,2,-1,18
+Grundig,Satellite 2--1,power,Proton,2,-1,31
+Grundig,Satellite 8--1,num_7,DirecTV,8,-1,0
+Hirschmann,Satellite 32-255,num_1,NEC1,32,255,0
+Hirschmann,Satellite 32-255,num_2,NEC1,32,255,1
+Hirschmann,Satellite 32-255,num_3,NEC1,32,255,2
+Hirschmann,Satellite 32-255,num_4,NEC1,32,255,3
+Hirschmann,Satellite 32-255,num_5,NEC1,32,255,4
+Hirschmann,Satellite 32-255,num_6,NEC1,32,255,5
+Hirschmann,Satellite 32-255,num_7,NEC1,32,255,6
+Hirschmann,Satellite 32-255,num_8,NEC1,32,255,7
+Hirschmann,Satellite 32-255,num_9,NEC1,32,255,8
+Hirschmann,Satellite 32-255,num_0,NEC1,32,255,9
+Hirschmann,Satellite 32-255,mute,NEC1,32,255,14
+Hirschmann,Satellite 32-255,power,NEC1,32,255,15
+Hirschmann,Satellite 32-255,exit,NEC1,32,255,17
+Hirschmann,Satellite 32-255,guide,NEC1,32,255,22
+Hirschmann,Satellite 32-255,pause,NEC1,32,255,23
+Hirschmann,Satellite 32-255,ok,NEC1,32,255,25
+Hirschmann,Satellite 32-255,text,NEC1,32,255,66
+Hitachi,Cable Box 80--1,mute,NEC1,80,-1,11
+Hitachi,Cable Box 80--1,last_ch,NEC1,80,-1,16
+Hitachi,DSS 12-251,num_0,NEC1,12,251,132
+Hitachi,DSS 12-251,num_1,NEC1,12,251,133
+Hitachi,DSS 12-251,num_2,NEC1,12,251,134
+Hitachi,DSS 12-251,num_3,NEC1,12,251,135
+Hitachi,DSS 12-251,num_4,NEC1,12,251,136
+Hitachi,DSS 12-251,num_5,NEC1,12,251,137
+Hitachi,DSS 12-251,num_6,NEC1,12,251,138
+Hitachi,DSS 12-251,num_7,NEC1,12,251,139
+Hitachi,DSS 12-251,num_8,NEC1,12,251,140
+Hitachi,DSS 12-251,num_9,NEC1,12,251,141
+Hitachi,DSS 12-251,exit,NEC1,12,251,143
+Hitachi,DSS 12-251,down,NEC1,12,251,144
+Hitachi,DSS 12-251,guide,NEC1,12,251,146
+Hitachi,DSS 12-251,info,NEC1,12,251,147
+Hitachi,DSS 12-251,left,NEC1,12,251,148
+Hitachi,DSS 12-251,right,NEC1,12,251,151
+Hitachi,DSS 12-251,ok,NEC1,12,251,152
+Hitachi,DSS 12-251,up,NEC1,12,251,153
+Hitachi,DSS 12-251,menu,NEC1,12,251,240
+Hitachi,DSS 4--1,mute,NEC1,4,-1,10
+Hitachi,DSS 96--1,input,NEC1,96,-1,22
+Hivion,Unknown_SAT 64-64,num_0,NEC,64,64,0
+Hivion,Unknown_SAT 64-64,num_1,NEC,64,64,1
+Hivion,Unknown_SAT 64-64,num_2,NEC,64,64,2
+Hivion,Unknown_SAT 64-64,num_3,NEC,64,64,3
+Hivion,Unknown_SAT 64-64,num_4,NEC,64,64,4
+Hivion,Unknown_SAT 64-64,num_5,NEC,64,64,5
+Hivion,Unknown_SAT 64-64,num_6,NEC,64,64,6
+Hivion,Unknown_SAT 64-64,num_7,NEC,64,64,7
+Hivion,Unknown_SAT 64-64,num_8,NEC,64,64,8
+Hivion,Unknown_SAT 64-64,num_9,NEC,64,64,9
+Hivion,Unknown_SAT 64-64,power,NEC,64,64,10
+Hivion,Unknown_SAT 64-64,up,NEC,64,64,11
+Hivion,Unknown_SAT 64-64,mute,NEC,64,64,12
+Hivion,Unknown_SAT 64-64,ok,NEC,64,64,13
+Hivion,Unknown_SAT 64-64,down,NEC,64,64,14
+Hivion,Unknown_SAT 64-64,left,NEC,64,64,16
+Hivion,Unknown_SAT 64-64,right,NEC,64,64,17
+Hivion,Unknown_SAT 64-64,sleep,NEC,64,64,18
+Hivion,Unknown_SAT 64-64,text,NEC,64,64,20
+Hivion,Unknown_SAT 64-64,guide,NEC,64,64,26
+Hivion,Unknown_SAT 64-64,ch_down,NEC,64,64,30
+Hivion,Unknown_SAT 64-64,ch_up,NEC,64,64,31
+Hivion,Unknown_SAT 64-64,menu,NEC,64,64,64
+Hivion,Unknown_SAT 64-64,back,NEC,64,64,65
+Hivion,Unknown_SAT 64-64,info,NEC,64,64,66
+Homecast,Satellite Receiver 1--1,num_0,NEC1,1,-1,0
+Homecast,Satellite Receiver 1--1,num_1,NEC1,1,-1,1
+Homecast,Satellite Receiver 1--1,num_2,NEC1,1,-1,2
+Homecast,Satellite Receiver 1--1,num_3,NEC1,1,-1,3
+Homecast,Satellite Receiver 1--1,num_4,NEC1,1,-1,4
+Homecast,Satellite Receiver 1--1,num_5,NEC1,1,-1,5
+Homecast,Satellite Receiver 1--1,num_6,NEC1,1,-1,6
+Homecast,Satellite Receiver 1--1,num_7,NEC1,1,-1,7
+Homecast,Satellite Receiver 1--1,num_8,NEC1,1,-1,8
+Homecast,Satellite Receiver 1--1,num_9,NEC1,1,-1,9
+Homecast,Satellite Receiver 1--1,back,NEC1,1,-1,10
+Homecast,Satellite Receiver 1--1,mute,NEC1,1,-1,11
+Homecast,Satellite Receiver 1--1,power,NEC1,1,-1,16
+Homecast,Satellite Receiver 1--1,menu,NEC1,1,-1,19
+Homecast,Satellite Receiver 1--1,guide,NEC1,1,-1,20
+Homecast,Satellite Receiver 1--1,info,NEC1,1,-1,21
+Homecast,Satellite Receiver 1--1,up,NEC1,1,-1,22
+Homecast,Satellite Receiver 1--1,left,NEC1,1,-1,23
+Homecast,Satellite Receiver 1--1,right,NEC1,1,-1,31
+Homecast,Satellite Receiver 1--1,down,NEC1,1,-1,64
+Homecast,Satellite Receiver 1--1,exit,NEC1,1,-1,67
+Homecast,Satellite Receiver 1--1,pause,NEC1,1,-1,70
+Homecast,Satellite Receiver 1--1,play,NEC1,1,-1,71
+Homecast,Satellite Receiver 1--1,rewind,NEC1,1,-1,72
+Homecast,Satellite Receiver 1--1,stop,NEC1,1,-1,73
+Homecast,Satellite Receiver 1--1,ff,NEC1,1,-1,80
+Homecast,Satellite Receiver 1--1,sleep,NEC1,1,-1,93
+Homecast,Unknown_DVB-S 32-32,menu,NEC,32,32,5
+Homecast,Unknown_DVB-S 32-32,guide,NEC,32,32,6
+Homecast,Unknown_DVB-S 32-32,info,NEC,32,32,7
+Homecast,Unknown_DVB-S 32-32,vol_up,NEC,32,32,11
+Homecast,Unknown_DVB-S 32-32,vol_down,NEC,32,32,13
+Homecast,Unknown_DVB-S 32-32,mute,NEC,32,32,14
+Homecast,Unknown_DVB-S 32-32,down,NEC,32,32,16
+Homecast,Unknown_DVB-S 32-32,up,NEC,32,32,17
+Homecast,Unknown_DVB-S 32-32,back,NEC,32,32,18
+Homecast,Unknown_DVB-S 32-32,ok,NEC,32,32,19
+Homecast,Unknown_DVB-S 32-32,right,NEC,32,32,20
+Homecast,Unknown_DVB-S 32-32,left,NEC,32,32,21
+Homecast,Unknown_DVB-S 32-32,num_9,NEC,32,32,24
+Homecast,Unknown_DVB-S 32-32,num_8,NEC,32,32,25
+Homecast,Unknown_DVB-S 32-32,power,NEC,32,32,26
+Homecast,Unknown_DVB-S 32-32,num_7,NEC,32,32,30
+Homecast,Unknown_DVB-S 32-32,num_1,NEC,32,32,65
+Homecast,Unknown_DVB-S 32-32,num_2,NEC,32,32,66
+Homecast,Unknown_DVB-S 32-32,num_3,NEC,32,32,67
+Homecast,Unknown_DVB-S 32-32,num_6,NEC,32,32,68
+Homecast,Unknown_DVB-S 32-32,num_5,NEC,32,32,69
+Homecast,Unknown_DVB-S 32-32,num_4,NEC,32,32,70
+Homecast,Unknown_DVB-S 32-32,num_0,NEC,32,32,78
+Homecast,Unknown_DVB-T 64-64,num_0,NEC,64,64,0
+Homecast,Unknown_DVB-T 64-64,num_1,NEC,64,64,1
+Homecast,Unknown_DVB-T 64-64,num_2,NEC,64,64,2
+Homecast,Unknown_DVB-T 64-64,num_3,NEC,64,64,3
+Homecast,Unknown_DVB-T 64-64,num_4,NEC,64,64,4
+Homecast,Unknown_DVB-T 64-64,num_5,NEC,64,64,5
+Homecast,Unknown_DVB-T 64-64,num_6,NEC,64,64,6
+Homecast,Unknown_DVB-T 64-64,num_7,NEC,64,64,7
+Homecast,Unknown_DVB-T 64-64,num_8,NEC,64,64,8
+Homecast,Unknown_DVB-T 64-64,num_9,NEC,64,64,9
+Homecast,Unknown_DVB-T 64-64,power,NEC,64,64,10
+Homecast,Unknown_DVB-T 64-64,up,NEC,64,64,11
+Homecast,Unknown_DVB-T 64-64,mute,NEC,64,64,12
+Homecast,Unknown_DVB-T 64-64,ok,NEC,64,64,13
+Homecast,Unknown_DVB-T 64-64,down,NEC,64,64,14
+Homecast,Unknown_DVB-T 64-64,left,NEC,64,64,16
+Homecast,Unknown_DVB-T 64-64,right,NEC,64,64,17
+Homecast,Unknown_DVB-T 64-64,vol_up,NEC,64,64,21
+Homecast,Unknown_DVB-T 64-64,vol_down,NEC,64,64,28
+Homecast,Unknown_DVB-T 64-64,exit,NEC,64,64,29
+Homecast,Unknown_DVB-T 64-64,ch_down,NEC,64,64,30
+Homecast,Unknown_DVB-T 64-64,ch_up,NEC,64,64,31
+Homecast,Unknown_DVB-T 64-64,guide,NEC,64,64,66
+Homecast,Unknown_DVB-T 64-64,subtitle,NEC,64,64,67
+Homecast,Unknown_DVB-T 64-64,menu,NEC,64,64,70
+Homecast,Unknown_DVB-T 64-64,text,NEC,64,64,71
+Hughes,DSS 1--1,vol_up,Sony12,1,-1,18
+Hughes,DSS 1--1,vol_down,Sony12,1,-1,19
+Hughes,DSS 1--1,mute,Sony12,1,-1,20
+Hughes,DSS 12--1,num_1,DirecTV,12,-1,1
+Hughes,DSS 12--1,num_2,DirecTV,12,-1,2
+Hughes,DSS 12--1,num_3,DirecTV,12,-1,3
+Hughes,DSS 12--1,num_4,DirecTV,12,-1,4
+Hughes,DSS 12--1,num_5,DirecTV,12,-1,5
+Hughes,DSS 12--1,num_6,DirecTV,12,-1,6
+Hughes,DSS 12--1,num_7,DirecTV,12,-1,7
+Hughes,DSS 12--1,num_8,DirecTV,12,-1,8
+Hughes,DSS 12--1,num_9,DirecTV,12,-1,9
+Hughes,DSS 12--1,prev,DirecTV,12,-1,15
+Hughes,DSS 12--1,power,DirecTV,12,-1,16
+Hughes,DSS 12--1,num_0,DirecTV,12,-1,17
+Hughes,DSS 12--1,ok,DirecTV,12,-1,19
+Hughes,DSS 12--1,menu,DirecTV,12,-1,32
+Hughes,DSS 12--1,up,DirecTV,12,-1,33
+Hughes,DSS 12--1,down,DirecTV,12,-1,34
+Hughes,DSS 12--1,left,DirecTV,12,-1,35
+Hughes,DSS 12--1,right,DirecTV,12,-1,36
+Hughes,DSS 12--1,exit,DirecTV,12,-1,38
+Hughes,DSS 12--1,back,DirecTV,12,-1,39
+Hughes,DSS 12--1,guide,DirecTV,12,-1,40
+Hughes,DSS 12--1,info,DirecTV,12,-1,46
+Hughes,DSS 12-251,input,NEC1,12,251,1
+Hughes,DSS 12-251,ch_up,NEC1,12,251,2
+Hughes,DSS 12-251,num_0,NEC1,12,251,4
+Hughes,DSS 12-251,num_1,NEC1,12,251,5
+Hughes,DSS 12-251,num_2,NEC1,12,251,6
+Hughes,DSS 12-251,num_3,NEC1,12,251,7
+Hughes,DSS 12-251,num_4,NEC1,12,251,8
+Hughes,DSS 12-251,num_5,NEC1,12,251,9
+Hughes,DSS 12-251,num_6,NEC1,12,251,10
+Hughes,DSS 12-251,num_7,NEC1,12,251,11
+Hughes,DSS 12-251,num_8,NEC1,12,251,12
+Hughes,DSS 12-251,num_9,NEC1,12,251,13
+Hughes,DSS 12-251,exit,NEC1,12,251,15
+Hughes,DSS 12-251,down,NEC1,12,251,16
+Hughes,DSS 12-251,guide,NEC1,12,251,18
+Hughes,DSS 12-251,info,NEC1,12,251,19
+Hughes,DSS 12-251,left,NEC1,12,251,20
+Hughes,DSS 12-251,power,NEC1,12,251,21
+Hughes,DSS 12-251,last_ch,NEC1,12,251,22
+Hughes,DSS 12-251,right,NEC1,12,251,23
+Hughes,DSS 12-251,ok,NEC1,12,251,24
+Hughes,DSS 12-251,up,NEC1,12,251,25
+Hughes,DSS 12-251,aspect,NEC1,12,251,49
+Hughes,DSS 12-251,menu,NEC1,12,251,112
+Hughes,DSS 12-251,ch_down,NEC1,12,251,131
+Hughes,DSS 133-48,menu,Tivo unit=0,133,48,18
+Hughes,DSS 133-48,info,Tivo unit=0,133,48,19
+Hughes,DSS 133-48,up,Tivo unit=0,133,48,20
+Hughes,DSS 133-48,right,Tivo unit=0,133,48,21
+Hughes,DSS 133-48,down,Tivo unit=0,133,48,22
+Hughes,DSS 133-48,left,Tivo unit=0,133,48,23
+Hughes,DSS 133-48,ok,Tivo unit=0,133,48,25
+Hughes,DSS 133-48,play,Tivo unit=0,133,48,33
+Hughes,DSS 133-48,back,Tivo unit=0,133,48,34
+Hughes,DSS 133-48,pause,Tivo unit=0,133,48,35
+Hughes,DSS 133-48,ff,Tivo unit=0,133,48,36
+Hughes,DSS 133-48,num_1,Tivo unit=0,133,48,40
+Hughes,DSS 133-48,num_2,Tivo unit=0,133,48,41
+Hughes,DSS 133-48,num_3,Tivo unit=0,133,48,42
+Hughes,DSS 133-48,num_4,Tivo unit=0,133,48,43
+Hughes,DSS 133-48,num_5,Tivo unit=0,133,48,44
+Hughes,DSS 133-48,num_6,Tivo unit=0,133,48,45
+Hughes,DSS 133-48,num_7,Tivo unit=0,133,48,46
+Hughes,DSS 133-48,num_8,Tivo unit=0,133,48,47
+Hughes,DSS 133-48,num_9,Tivo unit=0,133,48,48
+Hughes,DSS 133-48,num_0,Tivo unit=0,133,48,49
+Hughes,DSS 133-48,guide,Tivo unit=0,133,48,54
+Hughes,DSS 133-48,exit,Tivo unit=0,133,48,69
+Hughes,DSS 136--1,pause,NEC1,136,-1,15
+Hughes,DSS 4--1,mute,NEC1,4,-1,10
+Hughes,DSS 60-178,input,NEC1,60,178,1
+Hughes,DSS 60-178,ch_up,NEC1,60,178,2
+Hughes,DSS 60-178,ch_down,NEC1,60,178,3
+Hughes,DSS 60-178,num_0,NEC1,60,178,4
+Hughes,DSS 60-178,num_1,NEC1,60,178,5
+Hughes,DSS 60-178,num_2,NEC1,60,178,6
+Hughes,DSS 60-178,num_3,NEC1,60,178,7
+Hughes,DSS 60-178,num_4,NEC1,60,178,8
+Hughes,DSS 60-178,num_5,NEC1,60,178,9
+Hughes,DSS 60-178,num_6,NEC1,60,178,10
+Hughes,DSS 60-178,num_7,NEC1,60,178,11
+Hughes,DSS 60-178,num_8,NEC1,60,178,12
+Hughes,DSS 60-178,num_9,NEC1,60,178,13
+Hughes,DSS 60-178,down,NEC1,60,178,16
+Hughes,DSS 60-178,guide,NEC1,60,178,18
+Hughes,DSS 60-178,info,NEC1,60,178,19
+Hughes,DSS 60-178,left,NEC1,60,178,20
+Hughes,DSS 60-178,right,NEC1,60,178,23
+Hughes,DSS 60-178,ok,NEC1,60,178,24
+Hughes,DSS 60-178,up,NEC1,60,178,25
+Hughes,DSS 60-178,menu,NEC1,60,178,112
+Hughes,HD Satellite HD Tivo 133-48,info,Tivo unit=0,133,48,19
+Hughes,HD Satellite HD Tivo 133-48,up,Tivo unit=0,133,48,20
+Hughes,HD Satellite HD Tivo 133-48,right,Tivo unit=0,133,48,21
+Hughes,HD Satellite HD Tivo 133-48,down,Tivo unit=0,133,48,22
+Hughes,HD Satellite HD Tivo 133-48,left,Tivo unit=0,133,48,23
+Hughes,HD Satellite HD Tivo 133-48,ok,Tivo unit=0,133,48,25
+Hughes,HD Satellite HD Tivo 133-48,play,Tivo unit=0,133,48,33
+Hughes,HD Satellite HD Tivo 133-48,pause,Tivo unit=0,133,48,35
+Hughes,HD Satellite HD Tivo 133-48,num_1,Tivo unit=0,133,48,40
+Hughes,HD Satellite HD Tivo 133-48,num_2,Tivo unit=0,133,48,41
+Hughes,HD Satellite HD Tivo 133-48,num_3,Tivo unit=0,133,48,42
+Hughes,HD Satellite HD Tivo 133-48,num_4,Tivo unit=0,133,48,43
+Hughes,HD Satellite HD Tivo 133-48,num_5,Tivo unit=0,133,48,44
+Hughes,HD Satellite HD Tivo 133-48,num_6,Tivo unit=0,133,48,45
+Hughes,HD Satellite HD Tivo 133-48,num_7,Tivo unit=0,133,48,46
+Hughes,HD Satellite HD Tivo 133-48,num_8,Tivo unit=0,133,48,47
+Hughes,HD Satellite HD Tivo 133-48,num_9,Tivo unit=0,133,48,48
+Hughes,HD Satellite HD Tivo 133-48,num_0,Tivo unit=0,133,48,49
+Hughes,HD Satellite HD Tivo 133-48,guide,Tivo unit=0,133,48,54
+Hughes,HD Satellite HD Tivo 133-48,aspect,Tivo unit=0,133,48,68
+Hughes,Satellite 1--1,vol_up,Sony12,1,-1,18
+Hughes,Satellite 1--1,vol_down,Sony12,1,-1,19
+Hughes,Satellite 1--1,mute,Sony12,1,-1,20
+Hughes,Satellite 12--1,num_1,DirecTV,12,-1,1
+Hughes,Satellite 12--1,num_2,DirecTV,12,-1,2
+Hughes,Satellite 12--1,num_3,DirecTV,12,-1,3
+Hughes,Satellite 12--1,num_4,DirecTV,12,-1,4
+Hughes,Satellite 12--1,num_5,DirecTV,12,-1,5
+Hughes,Satellite 12--1,num_6,DirecTV,12,-1,6
+Hughes,Satellite 12--1,num_7,DirecTV,12,-1,7
+Hughes,Satellite 12--1,num_8,DirecTV,12,-1,8
+Hughes,Satellite 12--1,num_9,DirecTV,12,-1,9
+Hughes,Satellite 12--1,prev,DirecTV,12,-1,15
+Hughes,Satellite 12--1,power,DirecTV,12,-1,16
+Hughes,Satellite 12--1,num_0,DirecTV,12,-1,17
+Hughes,Satellite 12--1,ok,DirecTV,12,-1,19
+Hughes,Satellite 12--1,menu,DirecTV,12,-1,32
+Hughes,Satellite 12--1,up,DirecTV,12,-1,33
+Hughes,Satellite 12--1,down,DirecTV,12,-1,34
+Hughes,Satellite 12--1,left,DirecTV,12,-1,35
+Hughes,Satellite 12--1,right,DirecTV,12,-1,36
+Hughes,Satellite 12--1,exit,DirecTV,12,-1,38
+Hughes,Satellite 12--1,back,DirecTV,12,-1,39
+Hughes,Satellite 12--1,guide,DirecTV,12,-1,40
+Hughes,Satellite 12--1,info,DirecTV,12,-1,46
+Hughes,Satellite 12-251,input,NEC1,12,251,1
+Hughes,Satellite 12-251,ch_up,NEC1,12,251,2
+Hughes,Satellite 12-251,num_0,NEC1,12,251,4
+Hughes,Satellite 12-251,num_1,NEC1,12,251,5
+Hughes,Satellite 12-251,num_2,NEC1,12,251,6
+Hughes,Satellite 12-251,num_3,NEC1,12,251,7
+Hughes,Satellite 12-251,num_4,NEC1,12,251,8
+Hughes,Satellite 12-251,num_5,NEC1,12,251,9
+Hughes,Satellite 12-251,num_6,NEC1,12,251,10
+Hughes,Satellite 12-251,num_7,NEC1,12,251,11
+Hughes,Satellite 12-251,num_8,NEC1,12,251,12
+Hughes,Satellite 12-251,num_9,NEC1,12,251,13
+Hughes,Satellite 12-251,exit,NEC1,12,251,15
+Hughes,Satellite 12-251,down,NEC1,12,251,16
+Hughes,Satellite 12-251,guide,NEC1,12,251,18
+Hughes,Satellite 12-251,info,NEC1,12,251,19
+Hughes,Satellite 12-251,left,NEC1,12,251,20
+Hughes,Satellite 12-251,power,NEC1,12,251,21
+Hughes,Satellite 12-251,last_ch,NEC1,12,251,22
+Hughes,Satellite 12-251,right,NEC1,12,251,23
+Hughes,Satellite 12-251,ok,NEC1,12,251,24
+Hughes,Satellite 12-251,up,NEC1,12,251,25
+Hughes,Satellite 12-251,aspect,NEC1,12,251,49
+Hughes,Satellite 12-251,menu,NEC1,12,251,112
+Hughes,Satellite 12-251,ch_down,NEC1,12,251,131
+Hughes,Satellite 133-48,info,Tivo unit=0,133,48,19
+Hughes,Satellite 133-48,guide,Tivo unit=0,133,48,54
+Hughes,Satellite 133-48,exit,Tivo unit=0,133,48,69
+Hughes,Satellite 136--1,pause,NEC1,136,-1,15
+Hughes,Satellite 4--1,mute,NEC1,4,-1,10
+Hughes,Satellite 60-178,input,NEC1,60,178,1
+Hughes,Satellite 60-178,ch_up,NEC1,60,178,2
+Hughes,Satellite 60-178,ch_down,NEC1,60,178,3
+Hughes,Satellite 60-178,num_0,NEC1,60,178,4
+Hughes,Satellite 60-178,num_1,NEC1,60,178,5
+Hughes,Satellite 60-178,num_2,NEC1,60,178,6
+Hughes,Satellite 60-178,num_3,NEC1,60,178,7
+Hughes,Satellite 60-178,num_4,NEC1,60,178,8
+Hughes,Satellite 60-178,num_5,NEC1,60,178,9
+Hughes,Satellite 60-178,num_6,NEC1,60,178,10
+Hughes,Satellite 60-178,num_7,NEC1,60,178,11
+Hughes,Satellite 60-178,num_8,NEC1,60,178,12
+Hughes,Satellite 60-178,num_9,NEC1,60,178,13
+Hughes,Satellite 60-178,down,NEC1,60,178,16
+Hughes,Satellite 60-178,guide,NEC1,60,178,18
+Hughes,Satellite 60-178,info,NEC1,60,178,19
+Hughes,Satellite 60-178,left,NEC1,60,178,20
+Hughes,Satellite 60-178,right,NEC1,60,178,23
+Hughes,Satellite 60-178,ok,NEC1,60,178,24
+Hughes,Satellite 60-178,up,NEC1,60,178,25
+Hughes,Satellite 60-178,menu,NEC1,60,178,112
+Hughes,Unknown_DSS 12-251,ch_up,NEC,12,251,2
+Hughes,Unknown_DSS 12-251,ch_down,NEC,12,251,3
+Hughes,Unknown_DSS 12-251,num_0,NEC,12,251,4
+Hughes,Unknown_DSS 12-251,num_1,NEC,12,251,5
+Hughes,Unknown_DSS 12-251,num_2,NEC,12,251,6
+Hughes,Unknown_DSS 12-251,num_3,NEC,12,251,7
+Hughes,Unknown_DSS 12-251,num_4,NEC,12,251,8
+Hughes,Unknown_DSS 12-251,num_5,NEC,12,251,9
+Hughes,Unknown_DSS 12-251,num_6,NEC,12,251,10
+Hughes,Unknown_DSS 12-251,num_7,NEC,12,251,11
+Hughes,Unknown_DSS 12-251,num_8,NEC,12,251,12
+Hughes,Unknown_DSS 12-251,num_9,NEC,12,251,13
+Hughes,Unknown_DSS 12-251,back,NEC,12,251,15
+Hughes,Unknown_DSS 12-251,down,NEC,12,251,16
+Hughes,Unknown_DSS 12-251,info,NEC,12,251,18
+Hughes,Unknown_DSS 12-251,left,NEC,12,251,20
+Hughes,Unknown_DSS 12-251,power,NEC,12,251,21
+Hughes,Unknown_DSS 12-251,right,NEC,12,251,23
+Hughes,Unknown_DSS 12-251,ok,NEC,12,251,24
+Hughes,Unknown_DSS 12-251,up,NEC,12,251,25
+Humax,Satellite 0-17,power,NEC1,0,17,0
+Humax,Satellite 0-17,exit,NEC1,0,17,24
+Humax,Satellite 0-23,power,NEC1,0,23,0
+Humax,Satellite 0-23,num_1,NEC1,0,23,3
+Humax,Satellite 0-23,num_2,NEC1,0,23,4
+Humax,Satellite 0-23,num_3,NEC1,0,23,5
+Humax,Satellite 0-23,num_4,NEC1,0,23,6
+Humax,Satellite 0-23,num_5,NEC1,0,23,7
+Humax,Satellite 0-23,num_6,NEC1,0,23,8
+Humax,Satellite 0-23,num_7,NEC1,0,23,9
+Humax,Satellite 0-23,num_8,NEC1,0,23,10
+Humax,Satellite 0-23,num_9,NEC1,0,23,11
+Humax,Satellite 0-23,num_0,NEC1,0,23,12
+Humax,Satellite 0-23,menu,NEC1,0,23,14
+Humax,Satellite 0-23,up,NEC1,0,23,17
+Humax,Satellite 0-23,left,NEC1,0,23,18
+Humax,Satellite 0-23,right,NEC1,0,23,20
+Humax,Satellite 0-23,down,NEC1,0,23,21
+Humax,Satellite 0-23,exit,NEC1,0,23,22
+Humax,Satellite 0-23,mute,NEC1,0,23,24
+Humax,Satellite 0-23,guide,NEC1,0,23,27
+Humax,Satellite 0-23,info,NEC1,0,23,67
+Humax,Satellite 0-23,play,NEC1,0,23,96
+Humax,Satellite 0-23,stop,NEC1,0,23,99
+Humax,Satellite 0-23,rewind,NEC1,0,23,101
+Humax,Satellite 0-23,pause,NEC1,0,23,104
+Humax,Satellite 0-73,power,NEC1,0,73,0
+Humax,Satellite 0-73,num_1,NEC1,0,73,3
+Humax,Satellite 0-73,num_2,NEC1,0,73,4
+Humax,Satellite 0-73,num_3,NEC1,0,73,5
+Humax,Satellite 0-73,num_4,NEC1,0,73,6
+Humax,Satellite 0-73,num_5,NEC1,0,73,7
+Humax,Satellite 0-73,num_6,NEC1,0,73,8
+Humax,Satellite 0-73,num_7,NEC1,0,73,9
+Humax,Satellite 0-73,num_8,NEC1,0,73,10
+Humax,Satellite 0-73,num_9,NEC1,0,73,11
+Humax,Satellite 0-73,num_0,NEC1,0,73,12
+Humax,Satellite 0-73,menu,NEC1,0,73,14
+Humax,Satellite 0-73,up,NEC1,0,73,17
+Humax,Satellite 0-73,left,NEC1,0,73,18
+Humax,Satellite 0-73,right,NEC1,0,73,20
+Humax,Satellite 0-73,down,NEC1,0,73,21
+Humax,Satellite 0-73,mute,NEC1,0,73,24
+Humax,Satellite 0-73,info,NEC1,0,73,67
+Humax,Satellite 0-73,text,NEC1,0,73,70
+Irradio,3331_DVB-T 1-254,num_1,nec,1,254,0
+Irradio,3331_DVB-T 1-254,power,nec,1,254,1
+Irradio,3331_DVB-T 1-254,num_4,nec,1,254,4
+Irradio,3331_DVB-T 1-254,num_3,nec,1,254,6
+Irradio,3331_DVB-T 1-254,num_2,nec,1,254,7
+Irradio,3331_DVB-T 1-254,num_7,nec,1,254,8
+Irradio,3331_DVB-T 1-254,num_6,nec,1,254,10
+Irradio,3331_DVB-T 1-254,num_5,nec,1,254,11
+Irradio,3331_DVB-T 1-254,num_9,nec,1,254,14
+Irradio,3331_DVB-T 1-254,num_8,nec,1,254,15
+Irradio,3331_DVB-T 1-254,pause,nec,1,254,16
+Irradio,3331_DVB-T 1-254,mute,nec,1,254,18
+Irradio,3331_DVB-T 1-254,num_0,nec,1,254,19
+Irradio,3331_DVB-T 1-254,ok,nec,1,254,21
+Irradio,3331_DVB-T 1-254,exit,nec,1,254,22
+Irradio,3331_DVB-T 1-254,up,nec,1,254,23
+Irradio,3331_DVB-T 1-254,down,nec,1,254,26
+Irradio,3331_DVB-T 1-254,right,nec,1,254,65
+Irradio,3331_DVB-T 1-254,left,nec,1,254,66
+Irradio,3331_DVB-T 1-254,info,nec,1,254,78
+Irradio,3331_DVB-T 1-254,aspect,nec,1,254,81
+Irradio,3331_DVB-T 1-254,play,nec,1,254,82
+Irradio,3331_DVB-T 1-254,rewind,nec,1,254,85
+Irradio,3331_DVB-T 1-254,ff,nec,1,254,86
+Irradio,3331_DVB-T 1-254,guide,nec,1,254,90
+Irradio,3331_DVB-T 1-254,menu,nec,1,254,91
+JVC,Satellite 0-0,num_1,Dish_Network,0,0,4
+JVC,Satellite 0-0,num_2,Dish_Network,0,0,5
+JVC,Satellite 0-0,num_3,Dish_Network,0,0,6
+JVC,Satellite 0-0,num_4,Dish_Network,0,0,8
+JVC,Satellite 0-0,num_5,Dish_Network,0,0,9
+JVC,Satellite 0-0,num_6,Dish_Network,0,0,10
+JVC,Satellite 0-0,num_7,Dish_Network,0,0,12
+JVC,Satellite 0-0,num_8,Dish_Network,0,0,13
+JVC,Satellite 0-0,num_9,Dish_Network,0,0,14
+JVC,Satellite 0-0,ok,Dish_Network,0,0,16
+JVC,Satellite 0-0,num_0,Dish_Network,0,0,17
+JVC,Satellite 16-0,up,Dish_Network,16,0,26
+JVC,Satellite 24-0,info,Dish_Network,24,0,0
+JVC,Satellite 24-0,power,Dish_Network,24,0,2
+JVC,Satellite 24-0,menu,Dish_Network,24,0,11
+JVC,Satellite 24-0,exit,Dish_Network,24,0,18
+JVC,Satellite 24-0,guide,Dish_Network,24,0,20
+JVC,Satellite 24-0,mute,Dish_Network,24,0,21
+JVC,Satellite 24-0,right,Dish_Network,24,0,24
+JVC,Satellite 24-0,last_ch,Dish_Network,24,0,27
+JVC,Satellite 24-0,left,Dish_Network,24,0,28
+JVC,Satellite 24-0,down,Dish_Network,24,0,30
+Jerrold,Cable Box 0--1,num_0,G.I.Cable,0,-1,0
+Jerrold,Cable Box 0--1,num_1,G.I.Cable,0,-1,1
+Jerrold,Cable Box 0--1,num_2,G.I.Cable,0,-1,2
+Jerrold,Cable Box 0--1,num_3,G.I.Cable,0,-1,3
+Jerrold,Cable Box 0--1,num_4,G.I.Cable,0,-1,4
+Jerrold,Cable Box 0--1,num_5,G.I.Cable,0,-1,5
+Jerrold,Cable Box 0--1,num_6,G.I.Cable,0,-1,6
+Jerrold,Cable Box 0--1,num_7,G.I.Cable,0,-1,7
+Jerrold,Cable Box 0--1,num_8,G.I.Cable,0,-1,8
+Jerrold,Cable Box 0--1,num_9,G.I.Cable,0,-1,9
+Jerrold,Cable Box 0--1,power,G.I.Cable,0,-1,10
+Jerrold,Cable Box 0--1,mute,G.I.Cable,0,-1,15
+Jerrold,Cable Box 0--1,ok,G.I.Cable,0,-1,16
+Jerrold,Cable Box 0--1,info,G.I.Cable,0,-1,18
+Jerrold,Cable Box 0--1,menu,G.I.Cable,0,-1,25
+Jerrold,Cable Box 1--1,mute,Sony12,1,-1,20
+Kathrein,DVBS-Receiver 34-144,num_0,Nokia32,34,144,0
+Kathrein,DVBS-Receiver 34-144,num_1,Nokia32,34,144,1
+Kathrein,DVBS-Receiver 34-144,num_2,Nokia32,34,144,2
+Kathrein,DVBS-Receiver 34-144,num_3,Nokia32,34,144,3
+Kathrein,DVBS-Receiver 34-144,num_4,Nokia32,34,144,4
+Kathrein,DVBS-Receiver 34-144,num_6,Nokia32,34,144,5
+Kathrein,DVBS-Receiver 34-144,num_5,Nokia32,34,144,5
+Kathrein,DVBS-Receiver 34-144,num_7,Nokia32,34,144,7
+Kathrein,DVBS-Receiver 34-144,num_8,Nokia32,34,144,8
+Kathrein,DVBS-Receiver 34-144,num_9,Nokia32,34,144,9
+Kathrein,DVBS-Receiver 34-144,power,Nokia32,34,144,12
+Kathrein,DVBS-Receiver 34-144,mute,Nokia32,34,144,13
+Kathrein,DVBS-Receiver 34-144,vol_up,Nokia32,34,144,16
+Kathrein,DVBS-Receiver 34-144,vol_down,Nokia32,34,144,17
+Kathrein,DVBS-Receiver 34-144,ch_up,Nokia32,34,144,30
+Kathrein,DVBS-Receiver 34-144,ch_down,Nokia32,34,144,31
+Kathrein,DVBS-Receiver 34-144,stop,Nokia32,34,144,49
+Kathrein,DVBS-Receiver 34-144,play,Nokia32,34,144,56
+Kathrein,DVBS-Receiver 34-144,pause,Nokia32,34,144,57
+Kathrein,DVBS-Receiver 34-144,text,Nokia32,34,144,60
+Kathrein,DVBS-Receiver 34-144,menu,Nokia32,34,144,84
+Kathrein,DVBS-Receiver 34-144,exit,Nokia32,34,144,85
+Kathrein,DVBS-Receiver 34-144,up,Nokia32,34,144,88
+Kathrein,DVBS-Receiver 34-144,down,Nokia32,34,144,89
+Kathrein,DVBS-Receiver 34-144,left,Nokia32,34,144,90
+Kathrein,DVBS-Receiver 34-144,right,Nokia32,34,144,91
+Kathrein,DVBS-Receiver 34-144,guide,Nokia32,34,144,204
+Kathrein,Satellite 0--1,num_0,Kathrein,0,-1,0
+Kathrein,Satellite 0--1,num_1,Kathrein,0,-1,1
+Kathrein,Satellite 0--1,num_2,Kathrein,0,-1,2
+Kathrein,Satellite 0--1,num_3,Kathrein,0,-1,3
+Kathrein,Satellite 0--1,num_4,Kathrein,0,-1,4
+Kathrein,Satellite 0--1,num_5,Kathrein,0,-1,5
+Kathrein,Satellite 0--1,num_6,Kathrein,0,-1,6
+Kathrein,Satellite 0--1,num_7,Kathrein,0,-1,7
+Kathrein,Satellite 0--1,num_8,Kathrein,0,-1,8
+Kathrein,Satellite 0--1,num_9,Kathrein,0,-1,9
+Kathrein,Satellite 0--1,up,Kathrein,0,-1,23
+Kathrein,Satellite 0--1,down,Kathrein,0,-1,24
+Kathrein,Satellite 34-144,num_0,Nokia32,34,144,0
+Kathrein,Satellite 34-144,num_2,Nokia32,34,144,2
+Kathrein,Satellite 34-144,num_3,Nokia32,34,144,3
+Kathrein,Satellite 34-144,num_4,Nokia32,34,144,4
+Kathrein,Satellite 34-144,num_5,Nokia32,34,144,5
+Kathrein,Satellite 34-144,num_6,Nokia32,34,144,6
+Kathrein,Satellite 34-144,num_7,Nokia32,34,144,7
+Kathrein,Satellite 34-144,num_8,Nokia32,34,144,8
+Kathrein,Satellite 34-144,num_9,Nokia32,34,144,9
+Kathrein,Satellite 34-144,mute,Nokia32,34,144,13
+Kathrein,Satellite 34-144,rewind,Nokia32,34,144,33
+Kathrein,Satellite 34-144,stop,Nokia32,34,144,49
+Kathrein,Satellite 34-144,play,Nokia32,34,144,56
+Kathrein,Satellite 34-144,pause,Nokia32,34,144,57
+Kathrein,Satellite 34-144,text,Nokia32,34,144,60
+Kathrein,Satellite 34-144,menu,Nokia32,34,144,84
+Kathrein,Satellite 34-144,exit,Nokia32,34,144,85
+Kathrein,Satellite 34-144,up,Nokia32,34,144,88
+Kathrein,Satellite 34-144,down,Nokia32,34,144,89
+Kathrein,Satellite 34-144,left,Nokia32,34,144,90
+Kathrein,Satellite 34-144,right,Nokia32,34,144,91
+Kathrein,Satellite 34-144,ok,Nokia32,34,144,92
+Kathrein,Satellite 34-144,guide,Nokia32,34,144,204
+Kenwood,Satellite Radio 2-255,num_0,NEC1,2,255,0
+Kenwood,Satellite Radio 2-255,num_1,NEC1,2,255,1
+Kenwood,Satellite Radio 2-255,num_2,NEC1,2,255,2
+Kenwood,Satellite Radio 2-255,num_3,NEC1,2,255,3
+Kenwood,Satellite Radio 2-255,num_4,NEC1,2,255,4
+Kenwood,Satellite Radio 2-255,num_5,NEC1,2,255,5
+Kenwood,Satellite Radio 2-255,num_6,NEC1,2,255,6
+Kenwood,Satellite Radio 2-255,num_7,NEC1,2,255,7
+Kenwood,Satellite Radio 2-255,num_8,NEC1,2,255,8
+Kenwood,Satellite Radio 2-255,num_9,NEC1,2,255,9
+Kenwood,Satellite Radio 2-255,settings,NEC1,2,255,12
+Kenwood,Satellite Radio 2-255,info,NEC1,2,255,18
+Kenwood,Satellite Radio 2-255,ok,NEC1,2,255,19
+Kenwood,Satellite Radio 2-255,power,NEC1,2,255,20
+Kworld,Unknown_DVB-T 134-107,num_1,NEC,134,107,1
+Kworld,Unknown_DVB-T 134-107,num_0,NEC,134,107,2
+Kworld,Unknown_DVB-T 134-107,num_2,NEC,134,107,2
+Kworld,Unknown_DVB-T 134-107,num_3,NEC,134,107,3
+Kworld,Unknown_DVB-T 134-107,mode,NEC,134,107,4
+Kworld,Unknown_DVB-T 134-107,num_4,NEC,134,107,4
+Kworld,Unknown_DVB-T 134-107,num_5,NEC,134,107,5
+Kworld,Unknown_DVB-T 134-107,num_7,NEC,134,107,6
+Kworld,Unknown_DVB-T 134-107,num_6,NEC,134,107,6
+Kworld,Unknown_DVB-T 134-107,stop,NEC,134,107,8
+Kworld,Unknown_DVB-T 134-107,num_8,NEC,134,107,8
+Kworld,Unknown_DVB-T 134-107,num_9,NEC,134,107,9
+Kworld,Unknown_DVB-T 134-107,guide,NEC,134,107,11
+Kworld,Unknown_DVB-T 134-107,pause,NEC,134,107,14
+Kworld,Unknown_DVB-T 134-107,mute,NEC,134,107,16
+Kworld,Unknown_DVB-T 134-107,play,NEC,134,107,17
+Kworld,Unknown_DVB-T 134-107,rewind,NEC,134,107,17
+Kworld,Unknown_DVB-T 134-107,power,NEC,134,107,18
+Kworld,Unknown_DVB-T 134-107,vol_down,NEC,134,107,20
+Kworld,Unknown_DVB-T 134-107,vol_up,NEC,134,107,22
+Kworld,Unknown_DVB-T 134-107,ch_down,NEC,134,107,23
+Kworld,Unknown_DVB-T 134-107,aspect,NEC,134,107,24
+Kworld,Unknown_DVB-T 134-107,ff,NEC,134,107,25
+Kworld,Unknown_DVB-T 134-107,ch_up,NEC,134,107,26
+Kworld,Unknown_DVB-T 134-107,prev,NEC,134,107,28
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_1,NEC,0,251,0
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_2,NEC,0,251,1
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_3,NEC,0,251,2
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_4,NEC,0,251,3
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_5,NEC,0,251,4
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_6,NEC,0,251,5
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_7,NEC,0,251,6
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_8,NEC,0,251,7
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_9,NEC,0,251,8
+Kworld,Unknown_KWorld-DVBT-220 0-251,num_0,NEC,0,251,10
+Kworld,Unknown_KWorld-DVBT-220 0-251,power,NEC,0,251,12
+Kworld,Unknown_KWorld-DVBT-220 0-251,sleep,NEC,0,251,13
+Kworld,Unknown_KWorld-DVBT-220 0-251,ok,NEC,0,251,14
+Kworld,Unknown_KWorld-DVBT-220 0-251,up,NEC,0,251,16
+Kworld,Unknown_KWorld-DVBT-220 0-251,down,NEC,0,251,17
+Kworld,Unknown_KWorld-DVBT-220 0-251,left,NEC,0,251,18
+Kworld,Unknown_KWorld-DVBT-220 0-251,right,NEC,0,251,19
+Kworld,Unknown_KWorld-DVBT-220 0-251,mute,NEC,0,251,20
+Kworld,Unknown_KWorld-DVBT-220 0-251,aspect,NEC,0,251,23
+Kworld,Unknown_KWorld-DVBT-220 0-251,stop,NEC,0,251,26
+Kworld,Unknown_KWorld-DVBT-220 0-251,subtitle,NEC,0,251,30
+Kworld,Unknown_KWorld-DVBT-220 0-251,prev,NEC,0,251,31
+Kworld,Unknown_KWorld-DVBT-220 0-251,play,NEC,0,251,68
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_1,NEC,0,251,0
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_2,NEC,0,251,1
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_3,NEC,0,251,2
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_4,NEC,0,251,3
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_5,NEC,0,251,4
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_6,NEC,0,251,5
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_7,NEC,0,251,6
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_8,NEC,0,251,7
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_9,NEC,0,251,8
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,num_0,NEC,0,251,10
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,power,NEC,0,251,12
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,sleep,NEC,0,251,13
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,ok,NEC,0,251,14
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,up,NEC,0,251,16
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,down,NEC,0,251,17
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,left,NEC,0,251,18
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,right,NEC,0,251,19
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,mute,NEC,0,251,20
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,aspect,NEC,0,251,23
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,stop,NEC,0,251,26
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,subtitle,NEC,0,251,30
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,prev,NEC,0,251,31
+Kworld,Unknown_KWorld-DVBT-PE310 0-251,play,NEC,0,251,68
+LG,Satellite 247--1,num_0,NEC1,247,-1,16
+LG,Satellite 247--1,num_1,NEC1,247,-1,17
+LG,Satellite 247--1,num_2,NEC1,247,-1,18
+LG,Satellite 247--1,num_3,NEC1,247,-1,19
+LG,Satellite 247--1,num_4,NEC1,247,-1,20
+LG,Satellite 247--1,num_5,NEC1,247,-1,21
+LG,Satellite 247--1,num_6,NEC1,247,-1,22
+LG,Satellite 247--1,num_7,NEC1,247,-1,23
+LG,Satellite 247--1,num_8,NEC1,247,-1,24
+LG,Satellite 247--1,num_9,NEC1,247,-1,25
+LG,Satellite 247--1,menu,NEC1,247,-1,67
+LG,Satellite 247--1,ok,NEC1,247,-1,68
+LG,Satellite 247--1,exit,NEC1,247,-1,91
+LG,Satellite 247--1,aspect,NEC1,247,-1,121
+LG,Satellite 247--1,guide,NEC1,247,-1,169
+LG,Satellite 247--1,info,NEC1,247,-1,170
+METRONIC,Unknown_SAT 134--1,num_4,NEC,134,-1,0
+METRONIC,Unknown_SAT 134--1,num_1,NEC,134,-1,1
+METRONIC,Unknown_SAT 134--1,num_3,NEC,134,-1,2
+METRONIC,Unknown_SAT 134--1,power,NEC,134,-1,3
+METRONIC,Unknown_SAT 134--1,num_7,NEC,134,-1,4
+METRONIC,Unknown_SAT 134--1,num_5,NEC,134,-1,5
+METRONIC,Unknown_SAT 134--1,num_6,NEC,134,-1,6
+METRONIC,Unknown_SAT 134--1,num_8,NEC,134,-1,9
+METRONIC,Unknown_SAT 134--1,num_9,NEC,134,-1,10
+METRONIC,Unknown_SAT 134--1,ch_up,NEC,134,-1,12
+METRONIC,Unknown_SAT 134--1,num_0,NEC,134,-1,13
+METRONIC,Unknown_SAT 134--1,mute,NEC,134,-1,18
+METRONIC,Unknown_SAT 134--1,num_2,NEC,134,-1,20
+METRONIC,Unknown_SAT 134--1,vol_down,NEC,134,-1,25
+Magnavox,DSS 128-63,num_3,NEC2,128,63,12
+Magnavox,DSS 128-63,num_2,NEC2,128,63,13
+Magnavox,DSS 128-63,num_1,NEC2,128,63,14
+Magnavox,DSS 128-63,ok,NEC2,128,63,18
+Magnavox,DSS 128-63,right,NEC2,128,63,20
+Magnavox,DSS 128-63,down,NEC2,128,63,21
+Magnavox,DSS 128-63,left,NEC2,128,63,22
+Magnavox,DSS 128-63,up,NEC2,128,63,29
+Magnavox,DSS 128-63,guide,NEC2,128,63,66
+Magnavox,DSS 128-63,menu,NEC2,128,63,68
+Magnavox,DSS 128-63,num_0,NEC2,128,63,69
+Magnavox,DSS 128-63,power,NEC2,128,63,71
+Magnavox,DSS 128-63,exit,NEC2,128,63,73
+Magnavox,DSS 128-63,num_9,NEC2,128,63,76
+Magnavox,DSS 128-63,num_8,NEC2,128,63,77
+Magnavox,DSS 128-63,num_7,NEC2,128,63,78
+Magnavox,DSS 128-63,info,NEC2,128,63,83
+Magnavox,DSS 128-63,num_6,NEC2,128,63,84
+Magnavox,DSS 128-63,num_5,NEC2,128,63,85
+Magnavox,DSS 128-63,num_4,NEC2,128,63,86
+Mitsubishi,Cable Box 0--1,num_0,G.I.Cable,0,-1,0
+Mitsubishi,Cable Box 0--1,num_1,G.I.Cable,0,-1,1
+Mitsubishi,Cable Box 0--1,num_2,G.I.Cable,0,-1,2
+Mitsubishi,Cable Box 0--1,num_3,G.I.Cable,0,-1,3
+Mitsubishi,Cable Box 0--1,num_4,G.I.Cable,0,-1,4
+Mitsubishi,Cable Box 0--1,num_5,G.I.Cable,0,-1,5
+Mitsubishi,Cable Box 0--1,num_6,G.I.Cable,0,-1,6
+Mitsubishi,Cable Box 0--1,num_7,G.I.Cable,0,-1,7
+Mitsubishi,Cable Box 0--1,num_8,G.I.Cable,0,-1,8
+Mitsubishi,Cable Box 0--1,num_9,G.I.Cable,0,-1,9
+Mitsubishi,Cable Box 0--1,power,G.I.Cable,0,-1,10
+Mitsubishi,Cable Box 0--1,mute,G.I.Cable,0,-1,15
+Mitsubishi,Cable Box 0--1,ok,G.I.Cable,0,-1,17
+Mitsubishi,Cable Box 0--1,exit,G.I.Cable,0,-1,18
+Mitsubishi,Cable Box 0--1,menu,G.I.Cable,0,-1,25
+Mitsubishi,Cable Box 0--1,guide,G.I.Cable,0,-1,48
+Mitsubishi,Cable Box 0--1,info,G.I.Cable,0,-1,51
+Mitsubishi,DSS 12-251,input,NEC1,12,251,1
+Mitsubishi,DSS 12-251,num_0,NEC1,12,251,4
+Mitsubishi,DSS 12-251,num_1,NEC1,12,251,5
+Mitsubishi,DSS 12-251,num_2,NEC1,12,251,6
+Mitsubishi,DSS 12-251,num_3,NEC1,12,251,7
+Mitsubishi,DSS 12-251,num_4,NEC1,12,251,8
+Mitsubishi,DSS 12-251,num_5,NEC1,12,251,9
+Mitsubishi,DSS 12-251,num_6,NEC1,12,251,10
+Mitsubishi,DSS 12-251,num_7,NEC1,12,251,11
+Mitsubishi,DSS 12-251,num_8,NEC1,12,251,12
+Mitsubishi,DSS 12-251,num_9,NEC1,12,251,13
+Mitsubishi,DSS 12-251,exit,NEC1,12,251,15
+Mitsubishi,DSS 12-251,down,NEC1,12,251,16
+Mitsubishi,DSS 12-251,guide,NEC1,12,251,18
+Mitsubishi,DSS 12-251,menu,NEC1,12,251,18
+Mitsubishi,DSS 12-251,info,NEC1,12,251,19
+Mitsubishi,DSS 12-251,left,NEC1,12,251,20
+Mitsubishi,DSS 12-251,power,NEC1,12,251,21
+Mitsubishi,DSS 12-251,right,NEC1,12,251,23
+Mitsubishi,DSS 12-251,ok,NEC1,12,251,24
+Mitsubishi,DSS 12-251,up,NEC1,12,251,25
+Mitsubishi,DSS 64--1,mute,NEC1,64,-1,16
+Mitsubishi,DSS 71--1,mute,Mitsubishi,71,-1,50
+Mitsubishi,Satellite 12-251,num_0,NEC1,12,251,4
+Mitsubishi,Satellite 12-251,num_1,NEC1,12,251,5
+Mitsubishi,Satellite 12-251,num_2,NEC1,12,251,6
+Mitsubishi,Satellite 12-251,num_3,NEC1,12,251,7
+Mitsubishi,Satellite 12-251,num_4,NEC1,12,251,8
+Mitsubishi,Satellite 12-251,num_5,NEC1,12,251,9
+Mitsubishi,Satellite 12-251,num_6,NEC1,12,251,10
+Mitsubishi,Satellite 12-251,num_7,NEC1,12,251,11
+Mitsubishi,Satellite 12-251,num_8,NEC1,12,251,12
+Mitsubishi,Satellite 12-251,num_9,NEC1,12,251,13
+Mitsubishi,Satellite 12-251,exit,NEC1,12,251,15
+Mitsubishi,Satellite 12-251,down,NEC1,12,251,16
+Mitsubishi,Satellite 12-251,guide,NEC1,12,251,18
+Mitsubishi,Satellite 12-251,menu,NEC1,12,251,18
+Mitsubishi,Satellite 12-251,info,NEC1,12,251,19
+Mitsubishi,Satellite 12-251,left,NEC1,12,251,20
+Mitsubishi,Satellite 12-251,power,NEC1,12,251,21
+Mitsubishi,Satellite 12-251,last_ch,NEC1,12,251,22
+Mitsubishi,Satellite 12-251,right,NEC1,12,251,23
+Mitsubishi,Satellite 12-251,up,NEC1,12,251,25
+Motorola,Cable Box 0--1,num_0,G.I.Cable,0,-1,0
+Motorola,Cable Box 0--1,num_1,G.I.Cable,0,-1,1
+Motorola,Cable Box 0--1,num_2,G.I.Cable,0,-1,2
+Motorola,Cable Box 0--1,num_3,G.I.Cable,0,-1,3
+Motorola,Cable Box 0--1,num_4,G.I.Cable,0,-1,4
+Motorola,Cable Box 0--1,num_5,G.I.Cable,0,-1,5
+Motorola,Cable Box 0--1,num_6,G.I.Cable,0,-1,6
+Motorola,Cable Box 0--1,num_7,G.I.Cable,0,-1,7
+Motorola,Cable Box 0--1,num_8,G.I.Cable,0,-1,8
+Motorola,Cable Box 0--1,num_9,G.I.Cable,0,-1,9
+Motorola,Cable Box 0--1,power,G.I.Cable,0,-1,10
+Motorola,Cable Box 0--1,ch_up,G.I.Cable,0,-1,11
+Motorola,Cable Box 0--1,ch_down,G.I.Cable,0,-1,12
+Motorola,Cable Box 0--1,mute,RC5,0,-1,13
+Motorola,Cable Box 0--1,ok,G.I.Cable,0,-1,16
+Motorola,Cable Box 0--1,exit,G.I.Cable,0,-1,18
+Motorola,Cable Box 0--1,back,G.I.Cable,0,-1,18
+Motorola,Cable Box 0--1,last_ch,G.I.Cable,0,-1,19
+Motorola,Cable Box 0--1,input,G.I.Cable,0,-1,20
+Motorola,Cable Box 0--1,menu,G.I.Cable,0,-1,25
+Motorola,Cable Box 0--1,settings,G.I.Cable,0,-1,25
+Motorola,Cable Box 0--1,play,G.I.Cable,0,-1,27
+Motorola,Cable Box 0--1,stop,G.I.Cable,0,-1,28
+Motorola,Cable Box 0--1,ff,G.I.Cable,0,-1,29
+Motorola,Cable Box 0--1,rewind,G.I.Cable,0,-1,30
+Motorola,Cable Box 0--1,pause,G.I.Cable,0,-1,31
+Motorola,Cable Box 0--1,guide,G.I.Cable,0,-1,48
+Motorola,Cable Box 0--1,info,G.I.Cable,0,-1,51
+Motorola,Cable Box 0--1,up,G.I.Cable,0,-1,52
+Motorola,Cable Box 0--1,down,G.I.Cable,0,-1,53
+Motorola,Cable Box 0--1,left,G.I.Cable,0,-1,54
+Motorola,Cable Box 0--1,right,G.I.Cable,0,-1,55
+Motorola,Cable Box 0--1,prev,G.I.Cable,0,-1,60
+Motorola,Cable Box 0--1,next,G.I.Cable,0,-1,63
+Motorola,Cable Box 0--1,aspect,G.I.Cable,0,-1,64
+Motorola,Cable Box 1--1,mute,Sony12,1,-1,20
+Motorola,Cable Box 1--1,input,Sony12,1,-1,37
+Motorola,Cable Box 15--1,mute,RCA-38,15,-1,63
+Motorola,Cable Box 170--1,power,NEC2,170,-1,28
+Motorola,Cable Box 170--1,mute,NEC2,170,-1,73
+Motorola,Cable Box 18-0,num_0,XMP-1,18,0,0
+Motorola,Cable Box 18-0,num_1,XMP-1,18,0,1
+Motorola,Cable Box 18-0,num_2,XMP-1,18,0,2
+Motorola,Cable Box 18-0,num_3,XMP-1,18,0,3
+Motorola,Cable Box 18-0,num_4,XMP-1,18,0,4
+Motorola,Cable Box 18-0,num_5,XMP-1,18,0,5
+Motorola,Cable Box 18-0,num_6,XMP-1,18,0,6
+Motorola,Cable Box 18-0,num_7,XMP-1,18,0,7
+Motorola,Cable Box 18-0,num_8,XMP-1,18,0,8
+Motorola,Cable Box 18-0,num_9,XMP-1,18,0,9
+Motorola,Cable Box 18-0,up,XMP-1,18,0,22
+Motorola,Cable Box 18-0,down,XMP-1,18,0,23
+Motorola,Cable Box 18-0,left,XMP-1,18,0,24
+Motorola,Cable Box 18-0,right,XMP-1,18,0,25
+Motorola,Cable Box 18-0,ok,XMP-1,18,0,26
+Motorola,Cable Box 18-0,info,XMP-1,18,0,27
+Motorola,Cable Box 18-0,rewind,XMP-1,18,0,32
+Motorola,Cable Box 18-0,play,XMP-1,18,0,33
+Motorola,Cable Box 18-0,ff,XMP-1,18,0,34
+Motorola,Cable Box 18-0,stop,XMP-1,18,0,36
+Motorola,Cable Box 18-0,pause,XMP-1,18,0,37
+Motorola,Cable Box 18-0,next,XMP-1,18,0,40
+Motorola,Cable Box 18-0,aspect,XMP-1,18,0,80
+Motorola,Cable Box 18-0,back,XMP-1,18,0,132
+Motorola,Cable Box 4--1,power,NEC1,4,-1,8
+Motorola,Cable Box 4--1,mute,NEC1,4,-1,9
+Motorola,Cable Box 5-1,mute,Zenith,5,1,11
+Motorola,Cable Box 64--1,mute,NEC1,64,-1,16
+Motorola,DSS 1--1,input,Sony12,1,-1,37
+Motorola,Unknown_Cable 0--1,num_0,G.I.Cable,0,-1,0
+Motorola,Unknown_Cable 0--1,num_1,G.I.Cable,0,-1,1
+Motorola,Unknown_Cable 0--1,num_2,G.I.Cable,0,-1,2
+Motorola,Unknown_Cable 0--1,num_3,G.I.Cable,0,-1,3
+Motorola,Unknown_Cable 0--1,num_4,G.I.Cable,0,-1,4
+Motorola,Unknown_Cable 0--1,num_5,G.I.Cable,0,-1,5
+Motorola,Unknown_Cable 0--1,num_6,G.I.Cable,0,-1,6
+Motorola,Unknown_Cable 0--1,num_7,G.I.Cable,0,-1,7
+Motorola,Unknown_Cable 0--1,num_8,G.I.Cable,0,-1,8
+Motorola,Unknown_Cable 0--1,num_9,G.I.Cable,0,-1,9
+Motorola,Unknown_Cable 0--1,power,G.I.Cable,0,-1,10
+Motorola,Unknown_Cable 0--1,ch_up,G.I.Cable,0,-1,11
+Motorola,Unknown_Cable 0--1,vol_up,G.I.Cable,0,-1,13
+Motorola,Unknown_Cable 0--1,vol_down,G.I.Cable,0,-1,14
+Motorola,Unknown_Cable 0--1,mute,G.I.Cable,0,-1,15
+Motorola,Unknown_Cable 0--1,exit,G.I.Cable,0,-1,18
+Motorola,Unknown_Cable 0--1,menu,G.I.Cable,0,-1,25
+Motorola,Unknown_Cable 0--1,info,G.I.Cable,0,-1,48
+Motorola,Unknown_Cable 0--1,up,G.I.Cable,0,-1,52
+Motorola,Unknown_Cable 0--1,down,G.I.Cable,0,-1,53
+Motorola,Unknown_Cable 0--1,left,G.I.Cable,0,-1,54
+Motorola,Unknown_Cable 0--1,right,G.I.Cable,0,-1,55
+Motorola,Unknown_DTH320-4 134-47,ch_down,NEC,134,47,1
+Motorola,Unknown_DTH320-4 134-47,num_1,NEC,134,47,2
+Motorola,Unknown_DTH320-4 134-47,ch_up,NEC,134,47,7
+Motorola,Unknown_DTH320-4 134-47,mute,NEC,134,47,10
+Motorola,Unknown_DTH320-4 134-47,num_3,NEC,134,47,12
+Motorola,Unknown_DTH320-4 134-47,num_8,NEC,134,47,13
+Motorola,Unknown_DTH320-4 134-47,num_0,NEC,134,47,14
+Motorola,Unknown_DTH320-4 134-47,ok,NEC,134,47,16
+Motorola,Unknown_DTH320-4 134-47,vol_up,NEC,134,47,18
+Motorola,Unknown_DTH320-4 134-47,num_2,NEC,134,47,19
+Motorola,Unknown_DTH320-4 134-47,num_5,NEC,134,47,20
+Motorola,Unknown_DTH320-4 134-47,num_4,NEC,134,47,22
+Motorola,Unknown_DTH320-4 134-47,num_6,NEC,134,47,23
+Motorola,Unknown_DTH320-4 134-47,num_7,NEC,134,47,24
+Motorola,Unknown_DTH320-4 134-47,num_9,NEC,134,47,25
+Motorola,Unknown_DTH320-4 134-47,power,NEC,134,47,26
+Motorola,Unknown_DTH320-4 134-47,vol_down,NEC,134,47,27
+Motorola,Unknown_DTH320-4 134-47,back,NEC,134,47,134
+Motorola,Unknown_DTH320-4 134-47,left,NEC,134,47,136
+Motorola,Unknown_DTH320-4 134-47,up,NEC,134,47,139
+Motorola,Unknown_DTH320-4 134-47,down,NEC,134,47,145
+Motorola,Unknown_DTH320-4 134-47,info,NEC,134,47,156
+Motorola,Unknown_DTH320-4 134-47,right,NEC,134,47,157
+Motorola,Unknown_DTH355 134-47,ch_down,NEC,134,47,1
+Motorola,Unknown_DTH355 134-47,num_1,NEC,134,47,2
+Motorola,Unknown_DTH355 134-47,ch_up,NEC,134,47,7
+Motorola,Unknown_DTH355 134-47,mute,NEC,134,47,10
+Motorola,Unknown_DTH355 134-47,num_3,NEC,134,47,12
+Motorola,Unknown_DTH355 134-47,num_8,NEC,134,47,13
+Motorola,Unknown_DTH355 134-47,num_0,NEC,134,47,14
+Motorola,Unknown_DTH355 134-47,ok,NEC,134,47,16
+Motorola,Unknown_DTH355 134-47,vol_up,NEC,134,47,18
+Motorola,Unknown_DTH355 134-47,num_2,NEC,134,47,19
+Motorola,Unknown_DTH355 134-47,num_5,NEC,134,47,20
+Motorola,Unknown_DTH355 134-47,num_4,NEC,134,47,22
+Motorola,Unknown_DTH355 134-47,num_6,NEC,134,47,23
+Motorola,Unknown_DTH355 134-47,num_7,NEC,134,47,24
+Motorola,Unknown_DTH355 134-47,num_9,NEC,134,47,25
+Motorola,Unknown_DTH355 134-47,power,NEC,134,47,26
+Motorola,Unknown_DTH355 134-47,vol_down,NEC,134,47,27
+Motorola,Unknown_DTH355 134-47,back,NEC,134,47,134
+Motorola,Unknown_DTH355 134-47,left,NEC,134,47,136
+Motorola,Unknown_DTH355 134-47,up,NEC,134,47,139
+Motorola,Unknown_DTH355 134-47,down,NEC,134,47,145
+Motorola,Unknown_DTH355 134-47,info,NEC,134,47,156
+Motorola,Unknown_DTH355 134-47,right,NEC,134,47,157
+Nebula Electronics,Unknown_DVB 0--1,num_0,RC5,0,-1,0
+Nebula Electronics,Unknown_DVB 0--1,num_1,RC5,0,-1,1
+Nebula Electronics,Unknown_DVB 0--1,num_2,RC5,0,-1,2
+Nebula Electronics,Unknown_DVB 0--1,num_3,RC5,0,-1,3
+Nebula Electronics,Unknown_DVB 0--1,num_4,RC5,0,-1,4
+Nebula Electronics,Unknown_DVB 0--1,num_5,RC5,0,-1,5
+Nebula Electronics,Unknown_DVB 0--1,num_6,RC5,0,-1,6
+Nebula Electronics,Unknown_DVB 0--1,num_7,RC5,0,-1,7
+Nebula Electronics,Unknown_DVB 0--1,num_8,RC5,0,-1,8
+Nebula Electronics,Unknown_DVB 0--1,num_9,RC5,0,-1,9
+Nebula Electronics,Unknown_DVB 0--1,power,RC5,0,-1,13
+Nebula Electronics,Unknown_DVB 0--1,guide,RC5,0,-1,19
+Nebula Electronics,Unknown_DVB 0--1,exit,RC5,0,-1,20
+Nebula Electronics,Unknown_DVB 0--1,menu,RC5,0,-1,21
+Nebula Electronics,Unknown_DVB 0--1,up,RC5,0,-1,22
+Nebula Electronics,Unknown_DVB 0--1,down,RC5,0,-1,23
+Nebula Electronics,Unknown_DVB 0--1,left,RC5,0,-1,24
+Nebula Electronics,Unknown_DVB 0--1,right,RC5,0,-1,25
+Nebula Electronics,Unknown_DVB 0--1,ok,RC5,0,-1,26
+Nebula Electronics,Unknown_DVB 0--1,ch_up,RC5,0,-1,27
+Nebula Electronics,Unknown_DVB 0--1,ch_down,RC5,0,-1,28
+Nebula Electronics,Unknown_DVB 0--1,vol_up,RC5,0,-1,29
+Nebula Electronics,Unknown_DVB 0--1,vol_down,RC5,0,-1,30
+Nebula Electronics,Unknown_DVB 0--1,subtitle,RC5,0,-1,35
+Nebula Electronics,Unknown_DVB 0--1,text,RC5,0,-1,37
+Nebula Electronics,Unknown_DVB 0--1,mute,RC5,0,-1,38
+Nebula Electronics,Unknown_DVB 0--1,rewind,RC5,0,-1,39
+Nebula Electronics,Unknown_DVB 0--1,stop,RC5,0,-1,40
+Nebula Electronics,Unknown_DVB 0--1,play,RC5,0,-1,41
+Nebula Electronics,Unknown_DVB 0--1,ff,RC5,0,-1,42
+Nebula Electronics,Unknown_DVB 0--1,pause,RC5,0,-1,44
+Nokia,Satellite 6--1,num_8,Barco,6,-1,23
+Nokia,Satellite 6--1,num_9,Barco,6,-1,24
+Novaplex,Cable Box 27--1,power,Panasonic_Old,27,-1,7
+Novaplex,Cable Box 27--1,info,Panasonic_Old,27,-1,8
+Novaplex,Cable Box 27--1,sleep,Panasonic_Old,27,-1,9
+Novaplex,Cable Box 27--1,menu,Panasonic_Old,27,-1,10
+Novaplex,Cable Box 27--1,ok,Panasonic_Old,27,-1,12
+Novaplex,Cable Box 27--1,num_1,Panasonic_Old,27,-1,16
+Novaplex,Cable Box 27--1,num_2,Panasonic_Old,27,-1,17
+Novaplex,Cable Box 27--1,num_3,Panasonic_Old,27,-1,18
+Novaplex,Cable Box 27--1,num_4,Panasonic_Old,27,-1,19
+Novaplex,Cable Box 27--1,num_5,Panasonic_Old,27,-1,20
+Novaplex,Cable Box 27--1,num_6,Panasonic_Old,27,-1,21
+Novaplex,Cable Box 27--1,num_7,Panasonic_Old,27,-1,22
+Novaplex,Cable Box 27--1,num_8,Panasonic_Old,27,-1,23
+Novaplex,Cable Box 27--1,num_9,Panasonic_Old,27,-1,24
+Novaplex,Cable Box 27--1,num_0,Panasonic_Old,27,-1,25
+Novaplex,Cable Box 27--1,mute,Panasonic_Old,27,-1,34
+One For All,Unknown_SAT 32-8,power,NEC,32,8,0
+One For All,Unknown_SAT 32-8,vol_up,NEC,32,8,2
+One For All,Unknown_SAT 32-8,vol_down,NEC,32,8,3
+One For All,Unknown_SAT 32-8,mute,NEC,32,8,4
+One For All,Unknown_SAT 32-8,ch_up,NEC,32,8,6
+One For All,Unknown_SAT 32-8,ch_down,NEC,32,8,7
+One For All,Unknown_SAT 32-8,info,NEC,32,8,13
+One For All,Unknown_SAT 32-8,exit,NEC,32,8,16
+One For All,Unknown_SAT 32-8,menu,NEC,32,8,17
+One For All,Unknown_SAT 32-8,up,NEC,32,8,18
+One For All,Unknown_SAT 32-8,down,NEC,32,8,19
+One For All,Unknown_SAT 32-8,left,NEC,32,8,20
+One For All,Unknown_SAT 32-8,ok,NEC,32,8,21
+One For All,Unknown_SAT 32-8,right,NEC,32,8,22
+One For All,Unknown_SAT 32-8,num_1,NEC,32,8,28
+One For All,Unknown_SAT 32-8,num_2,NEC,32,8,29
+One For All,Unknown_SAT 32-8,num_3,NEC,32,8,30
+One For All,Unknown_SAT 32-8,num_4,NEC,32,8,64
+One For All,Unknown_SAT 32-8,num_5,NEC,32,8,65
+One For All,Unknown_SAT 32-8,num_6,NEC,32,8,66
+One For All,Unknown_SAT 32-8,pause,NEC,32,8,67
+One For All,Unknown_SAT 32-8,num_7,NEC,32,8,68
+One For All,Unknown_SAT 32-8,num_8,NEC,32,8,69
+One For All,Unknown_SAT 32-8,num_9,NEC,32,8,70
+One For All,Unknown_SAT 32-8,num_0,NEC,32,8,71
+One For All,Unknown_SAT 32-8,rewind,NEC,32,8,73
+One For All,Unknown_SAT 32-8,ff,NEC,32,8,74
+One For All,Unknown_SAT 32-8,stop,NEC,32,8,77
+One For All,Unknown_SAT 32-8,play,NEC,32,8,78
+Pace,Unknown_xsat 34--1,power,Proton,34,-1,0
+Pace,Unknown_xsat 34--1,num_1,Proton,34,-1,1
+Pace,Unknown_xsat 34--1,num_2,Proton,34,-1,2
+Pace,Unknown_xsat 34--1,num_3,Proton,34,-1,3
+Pace,Unknown_xsat 34--1,num_4,Proton,34,-1,4
+Pace,Unknown_xsat 34--1,num_5,Proton,34,-1,5
+Pace,Unknown_xsat 34--1,num_6,Proton,34,-1,6
+Pace,Unknown_xsat 34--1,num_7,Proton,34,-1,7
+Pace,Unknown_xsat 34--1,num_8,Proton,34,-1,8
+Pace,Unknown_xsat 34--1,num_9,Proton,34,-1,9
+Pace,Unknown_xsat 34--1,num_0,Proton,34,-1,10
+Pace,Unknown_xsat 34--1,mute,Proton,34,-1,11
+Pace,Unknown_xsat 34--1,info,Proton,34,-1,12
+Pace,Unknown_xsat 34--1,vol_up,Proton,34,-1,14
+Pace,Unknown_xsat 34--1,vol_down,Proton,34,-1,15
+Pace,Unknown_xsat 34--1,ok,Proton,34,-1,18
+Pace,Unknown_xsat 34--1,menu,Proton,34,-1,22
+Pace,Unknown_xsat 34--1,up,Proton,34,-1,28
+Pace,Unknown_xsat 34--1,down,Proton,34,-1,29
+Pace,Unknown_xsat 34--1,left,Proton,34,-1,30
+Pace,Unknown_xsat 34--1,right,Proton,34,-1,31
+Pace,Unknown_xsat 34--1,input,Proton,34,-1,157
+Philips,DSS 133-48,menu,Tivo unit=0,133,48,18
+Philips,DSS 133-48,info,Tivo unit=0,133,48,19
+Philips,DSS 133-48,up,Tivo unit=0,133,48,20
+Philips,DSS 133-48,right,Tivo unit=0,133,48,21
+Philips,DSS 133-48,down,Tivo unit=0,133,48,22
+Philips,DSS 133-48,left,Tivo unit=0,133,48,23
+Philips,DSS 133-48,ok,Tivo unit=0,133,48,25
+Philips,DSS 133-48,play,Tivo unit=0,133,48,33
+Philips,DSS 133-48,back,Tivo unit=0,133,48,34
+Philips,DSS 133-48,pause,Tivo unit=0,133,48,35
+Philips,DSS 133-48,num_1,Tivo unit=0,133,48,40
+Philips,DSS 133-48,num_2,Tivo unit=0,133,48,41
+Philips,DSS 133-48,num_3,Tivo unit=0,133,48,42
+Philips,DSS 133-48,num_4,Tivo unit=0,133,48,43
+Philips,DSS 133-48,num_5,Tivo unit=0,133,48,44
+Philips,DSS 133-48,num_6,Tivo unit=0,133,48,45
+Philips,DSS 133-48,num_7,Tivo unit=0,133,48,46
+Philips,DSS 133-48,num_8,Tivo unit=0,133,48,47
+Philips,DSS 133-48,num_9,Tivo unit=0,133,48,48
+Philips,DSS 133-48,num_0,Tivo unit=0,133,48,49
+Philips,DSS 39--1,num_0,RC6,39,-1,0
+Philips,DSS 39--1,num_1,RC6,39,-1,1
+Philips,DSS 39--1,num_2,RC6,39,-1,2
+Philips,DSS 39--1,num_3,RC6,39,-1,3
+Philips,DSS 39--1,num_4,RC6,39,-1,4
+Philips,DSS 39--1,num_5,RC6,39,-1,5
+Philips,DSS 39--1,num_6,RC6,39,-1,6
+Philips,DSS 39--1,num_7,RC6,39,-1,7
+Philips,DSS 39--1,num_8,RC6,39,-1,8
+Philips,DSS 39--1,num_9,RC6,39,-1,9
+Philips,DSS 39--1,exit,RC6,39,-1,85
+Philips,DSS 39--1,up,RC6,39,-1,88
+Philips,DSS 39--1,down,RC6,39,-1,89
+Philips,DSS 39--1,left,RC6,39,-1,90
+Philips,DSS 39--1,right,RC6,39,-1,91
+Philips,DSS 39--1,ok,RC6,39,-1,92
+Philips,DSS 39--1,guide,RC6,39,-1,204
+Pioneer,Cable Box 170--1,power,Pioneer,170,-1,28
+Pioneer,Cable Box 172--1,num_0,NEC1,172,-1,0
+Pioneer,Cable Box 172--1,num_1,NEC1,172,-1,1
+Pioneer,Cable Box 172--1,num_2,NEC1,172,-1,2
+Pioneer,Cable Box 172--1,num_3,NEC1,172,-1,3
+Pioneer,Cable Box 172--1,num_4,NEC1,172,-1,4
+Pioneer,Cable Box 172--1,num_5,NEC1,172,-1,5
+Pioneer,Cable Box 172--1,num_6,NEC1,172,-1,6
+Pioneer,Cable Box 172--1,num_7,NEC1,172,-1,7
+Pioneer,Cable Box 172--1,num_8,NEC1,172,-1,8
+Pioneer,Cable Box 172--1,num_9,NEC1,172,-1,9
+Pioneer,Cable Box 172--1,last_ch,NEC1,172,-1,14
+Pioneer,Cable Box 172--1,mute,NEC1,172,-1,20
+Pioneer,Cable Box 172--1,sleep,NEC1,172,-1,29
+RCA,DSS 15--1,mute,RCA,15,-1,63
+RCA,DSS 7--1,menu,RCA,7,-1,8
+RCA,DSS 7--1,guide,RCA,7,-1,26
+RCA,DSS 7--1,power,RCA,7,-1,42
+RCA,DSS 7--1,num_0,RCA,7,-1,48
+RCA,DSS 7--1,num_1,RCA,7,-1,49
+RCA,DSS 7--1,num_2,RCA,7,-1,50
+RCA,DSS 7--1,num_3,RCA,7,-1,51
+RCA,DSS 7--1,num_4,RCA,7,-1,52
+RCA,DSS 7--1,num_5,RCA,7,-1,53
+RCA,DSS 7--1,num_6,RCA,7,-1,54
+RCA,DSS 7--1,num_7,RCA,7,-1,55
+RCA,DSS 7--1,num_8,RCA,7,-1,56
+RCA,DSS 7--1,num_9,RCA,7,-1,57
+RCA,DSS 7--1,info,RCA,7,-1,60
+RCA,DSS 7--1,left,RCA,7,-1,86
+RCA,DSS 7--1,right,RCA,7,-1,87
+RCA,DSS 7--1,down,RCA,7,-1,88
+RCA,DSS 7--1,up,RCA,7,-1,89
+RCA,DSS 7--1,input,RCA,7,-1,97
+RCA,DSS 7--1,ok,RCA,7,-1,244
+Radix,Unknown_SAT 138-245,power,NEC,138,245,0
+Radix,Unknown_SAT 138-245,num_3,NEC,138,245,1
+Radix,Unknown_SAT 138-245,num_2,NEC,138,245,2
+Radix,Unknown_SAT 138-245,num_1,NEC,138,245,3
+Radix,Unknown_SAT 138-245,num_6,NEC,138,245,5
+Radix,Unknown_SAT 138-245,num_5,NEC,138,245,6
+Radix,Unknown_SAT 138-245,num_4,NEC,138,245,7
+Radix,Unknown_SAT 138-245,menu,NEC,138,245,8
+Radix,Unknown_SAT 138-245,num_9,NEC,138,245,9
+Radix,Unknown_SAT 138-245,num_8,NEC,138,245,10
+Radix,Unknown_SAT 138-245,num_7,NEC,138,245,11
+Radix,Unknown_SAT 138-245,right,NEC,138,245,13
+Radix,Unknown_SAT 138-245,num_0,NEC,138,245,14
+Radix,Unknown_SAT 138-245,left,NEC,138,245,17
+Radix,Unknown_SAT 138-245,mute,NEC,138,245,25
+Radix,Unknown_SAT 138-245,up,NEC,138,245,26
+Radix,Unknown_SAT 138-245,down,NEC,138,245,27
+Sagem,Unknown_DVB-T-Receiver 135-94,num_0,NEC,135,94,0
+Sagem,Unknown_DVB-T-Receiver 135-94,num_1,NEC,135,94,1
+Sagem,Unknown_DVB-T-Receiver 135-94,num_2,NEC,135,94,2
+Sagem,Unknown_DVB-T-Receiver 135-94,num_3,NEC,135,94,3
+Sagem,Unknown_DVB-T-Receiver 135-94,num_4,NEC,135,94,4
+Sagem,Unknown_DVB-T-Receiver 135-94,num_5,NEC,135,94,5
+Sagem,Unknown_DVB-T-Receiver 135-94,num_6,NEC,135,94,6
+Sagem,Unknown_DVB-T-Receiver 135-94,num_7,NEC,135,94,7
+Sagem,Unknown_DVB-T-Receiver 135-94,num_8,NEC,135,94,8
+Sagem,Unknown_DVB-T-Receiver 135-94,num_9,NEC,135,94,9
+Sagem,Unknown_DVB-T-Receiver 135-94,exit,NEC,135,94,10
+Sagem,Unknown_DVB-T-Receiver 135-94,up,NEC,135,94,11
+Sagem,Unknown_DVB-T-Receiver 135-94,down,NEC,135,94,12
+Sagem,Unknown_DVB-T-Receiver 135-94,mute,NEC,135,94,15
+Sagem,Unknown_DVB-T-Receiver 135-94,menu,NEC,135,94,17
+Sagem,Unknown_DVB-T-Receiver 135-94,power,NEC,135,94,18
+Sagem,Unknown_DVB-T-Receiver 135-94,back,NEC,135,94,20
+Sagem,Unknown_DVB-T-Receiver 135-94,ok,NEC,135,94,21
+Sagem,Unknown_DVB-T-Receiver 135-94,left,NEC,135,94,27
+Sagem,Unknown_DVB-T-Receiver 135-94,right,NEC,135,94,28
+Sagem,Unknown_DVB-T-Receiver 135-94,text,NEC,135,94,29
+Sagem,Unknown_DVB-T-Receiver 135-94,info,NEC,135,94,30
+Sagem,Unknown_DVB-T-Receiver 135-94,subtitle,NEC,135,94,31
+Sagem,Unknown_DVB-T-Receiver 135-94,input,NEC,135,94,36
+Sagem,Unknown_DVB-T-Receiver 135-94,guide,NEC,135,94,37
+Samsung,Unknown_SAT 21--1,num_0,NEC,21,-1,0
+Samsung,Unknown_SAT 21--1,num_1,NEC,21,-1,1
+Samsung,Unknown_SAT 21--1,num_2,NEC,21,-1,2
+Samsung,Unknown_SAT 21--1,num_3,NEC,21,-1,3
+Samsung,Unknown_SAT 21--1,num_4,NEC,21,-1,4
+Samsung,Unknown_SAT 21--1,num_5,NEC,21,-1,5
+Samsung,Unknown_SAT 21--1,num_6,NEC,21,-1,6
+Samsung,Unknown_SAT 21--1,num_7,NEC,21,-1,7
+Samsung,Unknown_SAT 21--1,num_8,NEC,21,-1,8
+Samsung,Unknown_SAT 21--1,num_9,NEC,21,-1,9
+Samsung,Unknown_SAT 21--1,power,NEC,21,-1,10
+Samsung,Unknown_SAT 21--1,mute,NEC,21,-1,11
+Samsung,Unknown_SAT 21--1,guide,NEC,21,-1,12
+Samsung,Unknown_SAT 21--1,vol_down,NEC,21,-1,13
+Samsung,Unknown_SAT 21--1,vol_up,NEC,21,-1,14
+Samsung,Unknown_SAT 21--1,ch_up,NEC,21,-1,18
+Samsung,Unknown_SAT 21--1,ch_down,NEC,21,-1,19
+Samsung,Unknown_SAT 21--1,exit,NEC,21,-1,24
+Samsung,Unknown_SAT 21--1,text,NEC,21,-1,26
+Samsung,Unknown_SAT 21--1,ok,NEC,21,-1,27
+Samsung,Unknown_SAT 21--1,menu,NEC,21,-1,28
+Satelco,Sat 24--1,num_0,RC5,24,-1,11
+Satelco,Sat 24--1,num_9,RC5,24,-1,12
+Satelco,Sat 24--1,num_8,RC5,24,-1,13
+Satelco,Sat 24--1,num_7,RC5,24,-1,14
+Satelco,Sat 24--1,num_6,RC5,24,-1,15
+Satelco,Sat 24--1,num_5,RC5,24,-1,16
+Satelco,Sat 24--1,num_4,RC5,24,-1,17
+Satelco,Sat 24--1,num_3,RC5,24,-1,18
+Satelco,Sat 24--1,num_2,RC5,24,-1,19
+Satelco,Sat 24--1,num_1,RC5,24,-1,20
+Satelco,Sat 24--1,power,RC5,24,-1,21
+Satelco,Sat 24--1,mute,RC5,24,-1,22
+Satelco,Sat 24--1,subtitle,RC5,24,-1,26
+Satelco,Sat 24--1,sleep,RC5,24,-1,28
+Satelco,Sat 24--1,guide,RC5,24,-1,32
+Satelco,Sat 24--1,text,RC5,24,-1,33
+Satelco,Sat 24--1,up,RC5,24,-1,34
+Satelco,Sat 24--1,down,RC5,24,-1,35
+Satelco,Sat 24--1,left,RC5,24,-1,36
+Satelco,Sat 24--1,right,RC5,24,-1,37
+Satelco,Sat 24--1,ok,RC5,24,-1,38
+Satelco,Sat 24--1,ch_up,RC5,24,-1,42
+Satelco,Sat 24--1,ch_down,RC5,24,-1,43
+Satelco,Sat 24--1,menu,RC5,24,-1,44
+Satelco,Sat 24--1,back,RC5,24,-1,45
+Satelco,Sat 24--1,vol_up,RC5,24,-1,46
+Satelco,Sat 24--1,vol_down,RC5,24,-1,47
+Satelco,Sat 24--1,play,RC5,24,-1,48
+Satelco,Sat 24--1,pause,RC5,24,-1,49
+Satelco,Sat 24--1,stop,RC5,24,-1,50
+Satelco,Sat 24--1,rewind,RC5,24,-1,52
+Satelco,Sat 24--1,ff,RC5,24,-1,54
+Scientific Atlanta,Cable Box 27--1,up,Panasonic_Old,27,-1,2
+Scientific Atlanta,Cable Box 27--1,left,Panasonic_Old,27,-1,3
+Scientific Atlanta,Cable Box 27--1,right,Panasonic_Old,27,-1,4
+Scientific Atlanta,Cable Box 27--1,guide,Panasonic_Old,27,-1,6
+Scientific Atlanta,Cable Box 27--1,power,Panasonic_Old,27,-1,7
+Scientific Atlanta,Cable Box 27--1,info,Panasonic_Old,27,-1,8
+Scientific Atlanta,Cable Box 27--1,down,Panasonic_Old,27,-1,11
+Scientific Atlanta,Cable Box 27--1,ok,Panasonic_Old,27,-1,12
+Scientific Atlanta,Cable Box 27--1,num_1,Panasonic_Old,27,-1,16
+Scientific Atlanta,Cable Box 27--1,num_2,Panasonic_Old,27,-1,17
+Scientific Atlanta,Cable Box 27--1,num_3,Panasonic_Old,27,-1,18
+Scientific Atlanta,Cable Box 27--1,num_4,Panasonic_Old,27,-1,19
+Scientific Atlanta,Cable Box 27--1,num_5,Panasonic_Old,27,-1,20
+Scientific Atlanta,Cable Box 27--1,num_6,Panasonic_Old,27,-1,21
+Scientific Atlanta,Cable Box 27--1,num_7,Panasonic_Old,27,-1,22
+Scientific Atlanta,Cable Box 27--1,num_8,Panasonic_Old,27,-1,23
+Scientific Atlanta,Cable Box 27--1,num_9,Panasonic_Old,27,-1,24
+Scientific Atlanta,Cable Box 27--1,num_0,Panasonic_Old,27,-1,25
+Scientific Atlanta,Cable Box 27--1,settings,Panasonic_Old,27,-1,57
+Scientific Atlanta,Cable Box 71--1,mute,Mitsubishi,71,-1,50
+Sky,Unknown_DVB-S 0-12,num_0,RC6-6-20,0,12,0
+Sky,Unknown_DVB-S 0-12,num_1,RC6-6-20,0,12,1
+Sky,Unknown_DVB-S 0-12,num_2,RC6-6-20,0,12,2
+Sky,Unknown_DVB-S 0-12,num_3,RC6-6-20,0,12,3
+Sky,Unknown_DVB-S 0-12,num_4,RC6-6-20,0,12,4
+Sky,Unknown_DVB-S 0-12,num_5,RC6-6-20,0,12,5
+Sky,Unknown_DVB-S 0-12,num_6,RC6-6-20,0,12,6
+Sky,Unknown_DVB-S 0-12,num_7,RC6-6-20,0,12,7
+Sky,Unknown_DVB-S 0-12,num_8,RC6-6-20,0,12,8
+Sky,Unknown_DVB-S 0-12,num_9,RC6-6-20,0,12,9
+Sky,Unknown_DVB-S 0-12,power,RC6-6-20,0,12,12
+Sky,Unknown_DVB-S 0-12,ch_up,RC6-6-20,0,12,32
+Sky,Unknown_DVB-S 0-12,ch_down,RC6-6-20,0,12,33
+Sky,Unknown_DVB-S 0-12,pause,RC6-6-20,0,12,36
+Sky,Unknown_DVB-S 0-12,ff,RC6-6-20,0,12,40
+Sky,Unknown_DVB-S 0-12,text,RC6-6-20,0,12,60
+Sky,Unknown_DVB-S 0-12,play,RC6-6-20,0,12,62
+Sky,Unknown_DVB-S 0-12,stop,RC6-6-20,0,12,63
+Sky,Unknown_DVB-S 0-12,up,RC6-6-20,0,12,88
+Sky,Unknown_DVB-S 0-12,down,RC6-6-20,0,12,89
+Sky,Unknown_DVB-S 0-12,left,RC6-6-20,0,12,90
+Sky,Unknown_DVB-S 0-12,right,RC6-6-20,0,12,91
+Sky,Unknown_DVB-S 0-12,ok,RC6-6-20,0,12,92
+Sky,Unknown_DVB-S 0-12,info,RC6-6-20,0,12,203
+Sony,DSS 1--1,sleep,Sony12,1,-1,54
+Sony,DSS 1--1,menu,Sony12,1,-1,96
+Sony,DSS 183--1,num_1,Sony15,183,-1,0
+Sony,DSS 183--1,num_2,Sony15,183,-1,1
+Sony,DSS 183--1,num_3,Sony15,183,-1,2
+Sony,DSS 183--1,num_4,Sony15,183,-1,3
+Sony,DSS 183--1,num_5,Sony15,183,-1,4
+Sony,DSS 183--1,num_6,Sony15,183,-1,5
+Sony,DSS 183--1,num_7,Sony15,183,-1,6
+Sony,DSS 183--1,num_8,Sony15,183,-1,7
+Sony,DSS 183--1,num_9,Sony15,183,-1,8
+Sony,DSS 183--1,num_0,Sony15,183,-1,9
+Sony,DSS 183--1,ok,Sony15,183,-1,11
+Sony,DSS 183--1,power,Sony15,183,-1,21
+Sony,DSS 183--1,stop,Sony15,183,-1,24
+Sony,DSS 183--1,pause,Sony15,183,-1,25
+Sony,DSS 183--1,play,Sony15,183,-1,26
+Sony,DSS 183--1,back,Sony15,183,-1,27
+Sony,DSS 183--1,ff,Sony15,183,-1,28
+Sony,DSS 183--1,info,Sony15,183,-1,42
+Sony,DSS 183--1,menu,Sony15,183,-1,56
+Sony,DSS 183--1,subtitle,Sony15,183,-1,59
+Sony,DSS 183--1,home,Sony15,183,-1,98
+Sony,DSS 183--1,exit,Sony15,183,-1,99
+Sony,DSS 183--1,left,Sony15,183,-1,104
+Sony,DSS 183--1,guide,Sony15,183,-1,110
+Sony,DSS 183--1,up,Sony15,183,-1,114
+Sony,DSS 183--1,down,Sony15,183,-1,115
+Sony,DSS 183--1,right,Sony15,183,-1,116
+Sony,DSS 23-133,num_1,Sony20,23,133,0
+Sony,DSS 23-133,num_2,Sony20,23,133,1
+Sony,DSS 23-133,num_3,Sony20,23,133,2
+Sony,DSS 23-133,num_4,Sony20,23,133,3
+Sony,DSS 23-133,num_5,Sony20,23,133,4
+Sony,DSS 23-133,num_6,Sony20,23,133,5
+Sony,DSS 23-133,num_7,Sony20,23,133,6
+Sony,DSS 23-133,num_8,Sony20,23,133,7
+Sony,DSS 23-133,num_9,Sony20,23,133,8
+Sony,DSS 23-133,num_0,Sony20,23,133,9
+Sony,DSS 23-133,ok,Sony20,23,133,11
+Sony,DSS 23-133,power,Sony20,23,133,21
+Sony,DSS 23-133,menu,Sony20,23,133,56
+Sony,DSS 23-133,info,Sony20,23,133,58
+Sony,DSS 23-133,exit,Sony20,23,133,99
+Sony,DSS 23-133,guide,Sony20,23,133,110
+Sony,DSS 23-133,up,Sony20,23,133,114
+Sony,DSS 23-133,down,Sony20,23,133,115
+Sony,DSS 23-133,right,Sony20,23,133,116
+Sony,DSS 23-133,left,Sony20,23,133,117
+Sony,DSS 64--1,mute,NEC1,64,-1,16
+Strong,8209_DVB-T2 1-254,stop,NEC,1,254,4
+Strong,8209_DVB-T2 1-254,exit,NEC,1,254,5
+Strong,8209_DVB-T2 1-254,up,NEC,1,254,6
+Strong,8209_DVB-T2 1-254,text,NEC,1,254,8
+Strong,8209_DVB-T2 1-254,guide,NEC,1,254,11
+Strong,8209_DVB-T2 1-254,num_9,NEC,1,254,12
+Strong,8209_DVB-T2 1-254,next,NEC,1,254,13
+Strong,8209_DVB-T2 1-254,num_0,NEC,1,254,15
+Strong,8209_DVB-T2 1-254,num_3,NEC,1,254,16
+Strong,8209_DVB-T2 1-254,prev,NEC,1,254,17
+Strong,8209_DVB-T2 1-254,num_6,NEC,1,254,20
+Strong,8209_DVB-T2 1-254,down,NEC,1,254,22
+Strong,8209_DVB-T2 1-254,last_ch,NEC,1,254,23
+Strong,8209_DVB-T2 1-254,sleep,NEC,1,254,24
+Strong,8209_DVB-T2 1-254,mute,NEC,1,254,25
+Strong,8209_DVB-T2 1-254,ok,NEC,1,254,26
+Strong,8209_DVB-T2 1-254,right,NEC,1,254,27
+Strong,8209_DVB-T2 1-254,pause,NEC,1,254,68
+Strong,8209_DVB-T2 1-254,menu,NEC,1,254,69
+Strong,8209_DVB-T2 1-254,play,NEC,1,254,70
+Strong,8209_DVB-T2 1-254,num_8,NEC,1,254,76
+Strong,8209_DVB-T2 1-254,rewind,NEC,1,254,77
+Strong,8209_DVB-T2 1-254,num_7,NEC,1,254,78
+Strong,8209_DVB-T2 1-254,num_2,NEC,1,254,80
+Strong,8209_DVB-T2 1-254,ff,NEC,1,254,81
+Strong,8209_DVB-T2 1-254,num_1,NEC,1,254,82
+Strong,8209_DVB-T2 1-254,num_5,NEC,1,254,84
+Strong,8209_DVB-T2 1-254,num_4,NEC,1,254,86
+Strong,8209_DVB-T2 1-254,info,NEC,1,254,88
+Strong,8209_DVB-T2 1-254,power,NEC,1,254,89
+Strong,8209_DVB-T2 1-254,left,NEC,1,254,90
+Strong,8821_DVB-T 2-2,num_0,NEC,2,2,0
+Strong,8821_DVB-T 2-2,num_1,NEC,2,2,1
+Strong,8821_DVB-T 2-2,num_2,NEC,2,2,2
+Strong,8821_DVB-T 2-2,num_3,NEC,2,2,3
+Strong,8821_DVB-T 2-2,num_4,NEC,2,2,4
+Strong,8821_DVB-T 2-2,num_5,NEC,2,2,5
+Strong,8821_DVB-T 2-2,num_6,NEC,2,2,6
+Strong,8821_DVB-T 2-2,num_7,NEC,2,2,7
+Strong,8821_DVB-T 2-2,num_8,NEC,2,2,8
+Strong,8821_DVB-T 2-2,num_9,NEC,2,2,9
+Strong,8821_DVB-T 2-2,power,NEC,2,2,10
+Strong,8821_DVB-T 2-2,up,NEC,2,2,11
+Strong,8821_DVB-T 2-2,ok,NEC,2,2,13
+Strong,8821_DVB-T 2-2,down,NEC,2,2,14
+Strong,8821_DVB-T 2-2,stop,NEC,2,2,15
+Strong,8821_DVB-T 2-2,right,NEC,2,2,16
+Strong,8821_DVB-T 2-2,left,NEC,2,2,17
+Strong,8821_DVB-T 2-2,ff,NEC,2,2,18
+Strong,8821_DVB-T 2-2,next,NEC,2,2,19
+Strong,8821_DVB-T 2-2,back,NEC,2,2,20
+Strong,8821_DVB-T 2-2,menu,NEC,2,2,22
+Strong,8821_DVB-T 2-2,mute,NEC,2,2,25
+Strong,8821_DVB-T 2-2,guide,NEC,2,2,64
+Strong,8821_DVB-T 2-2,home,NEC,2,2,70
+Strong,8821_DVB-T 2-2,rewind,NEC,2,2,72
+Strong,8821_DVB-T 2-2,prev,NEC,2,2,76
+Strong,8821_DVB-T 2-2,pause,NEC,2,2,84
+Strong,8821_DVB-T 2-2,play,NEC,2,2,88
+Strong,8821_DVB-T 2-2,exit,NEC,2,2,103
+Strong,8821_DVB-T 2-2,info,NEC,2,2,104
+TECHNISAT,Unknown_TECHNISAT 1--1,mute,RECS80,1,-1,6
+TECHNISAT,Unknown_TECHNISAT 1--1,ch_up,RECS80,1,-1,7
+TECHNISAT,Unknown_TECHNISAT 1--1,ch_down,RECS80,1,-1,8
+TECHNISAT,Unknown_TECHNISAT 1--1,vol_up,RECS80,1,-1,46
+TECHNISAT,Unknown_TECHNISAT 1--1,vol_down,RECS80,1,-1,47
+TRIAX,Unknown_DVB 10--1,num_0,RC5,10,-1,0
+TRIAX,Unknown_DVB 10--1,num_1,RC5,10,-1,1
+TRIAX,Unknown_DVB 10--1,num_2,RC5,10,-1,2
+TRIAX,Unknown_DVB 10--1,num_3,RC5,10,-1,3
+TRIAX,Unknown_DVB 10--1,num_4,RC5,10,-1,4
+TRIAX,Unknown_DVB 10--1,num_5,RC5,10,-1,5
+TRIAX,Unknown_DVB 10--1,num_6,RC5,10,-1,6
+TRIAX,Unknown_DVB 10--1,num_7,RC5,10,-1,7
+TRIAX,Unknown_DVB 10--1,num_8,RC5,10,-1,8
+TRIAX,Unknown_DVB 10--1,num_9,RC5,10,-1,9
+TRIAX,Unknown_DVB 10--1,power,RC5,10,-1,12
+TRIAX,Unknown_DVB 10--1,mute,RC5,10,-1,70
+TRIAX,Unknown_DVB 10--1,info,RC5,10,-1,79
+TRIAX,Unknown_DVB 10--1,up,RC5,10,-1,80
+TRIAX,Unknown_DVB 10--1,down,RC5,10,-1,81
+TRIAX,Unknown_DVB 10--1,left,RC5,10,-1,85
+TRIAX,Unknown_DVB 10--1,right,RC5,10,-1,86
+TRIAX,Unknown_DVB 10--1,menu,RC5,10,-1,106
+Technotrend,Unknown_DVB 21--1,info,RC5,21,-1,18
+Technotrend,Unknown_DVB 21--1,exit,RC5,21,-1,19
+Technotrend,Unknown_DVB 21--1,text,RC5,21,-1,25
+Technotrend,Unknown_DVB 21--1,guide,RC5,21,-1,34
+Technotrend,Unknown_DVB 21--1,ch_up,RC5,21,-1,35
+Technotrend,Unknown_DVB 21--1,ch_down,RC5,21,-1,36
+Technotrend,Unknown_DVB 21--1,vol_up,RC5,21,-1,37
+Technotrend,Unknown_DVB 21--1,vol_down,RC5,21,-1,38
+Technotrend,Unknown_DVB 21--1,play,RC5,21,-1,59
+Technotrend,Unknown_DVB 21--1,stop,RC5,21,-1,60
+Technotrend,Unknown_DVB 21--1,rewind,RC5,21,-1,61
+Technotrend,Unknown_DVB 21--1,pause,RC5,21,-1,62
+Technotrend,Unknown_DVB 21--1,ff,RC5,21,-1,63
+Tevion,Unknown_SAT928 5--1,subtitle,RECS80,5,-1,22
+Tevion,Unknown_SAT928 5--1,mute,RECS80,5,-1,24
+Tevion,Unknown_SAT928 5--1,num_8,RECS80,5,-1,28
+Tevion,Unknown_SAT928 5--1,num_4,RECS80,5,-1,29
+Tevion,Unknown_SAT928 5--1,power,RECS80,5,-1,30
+Tevion,Unknown_SAT928 5--1,vol_up,RECS80,5,-1,33
+Tevion,Unknown_SAT928 5--1,info,RECS80,5,-1,34
+Tevion,Unknown_SAT928 5--1,text,RECS80,5,-1,35
+Tevion,Unknown_SAT928 5--1,num_7,RECS80,5,-1,36
+Tevion,Unknown_SAT928 5--1,num_3,RECS80,5,-1,37
+Tevion,Unknown_SAT928 5--1,menu,RECS80,5,-1,39
+Tevion,Unknown_SAT928 5--1,ch_up,RECS80,5,-1,40
+Tevion,Unknown_SAT928 5--1,ok,RECS80,5,-1,41
+Tevion,Unknown_SAT928 5--1,ch_down,RECS80,5,-1,42
+Tevion,Unknown_SAT928 5--1,num_0,RECS80,5,-1,43
+Tevion,Unknown_SAT928 5--1,num_6,RECS80,5,-1,44
+Tevion,Unknown_SAT928 5--1,num_2,RECS80,5,-1,45
+Tevion,Unknown_SAT928 5--1,guide,RECS80,5,-1,47
+Tevion,Unknown_SAT928 5--1,exit,RECS80,5,-1,48
+Tevion,Unknown_SAT928 5--1,vol_down,RECS80,5,-1,49
+Tevion,Unknown_SAT928 5--1,num_9,RECS80,5,-1,51
+Tevion,Unknown_SAT928 5--1,num_5,RECS80,5,-1,52
+Tevion,Unknown_SAT928 5--1,num_1,RECS80,5,-1,53
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,text,NEC,23,105,4
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_8,NEC,23,105,8
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_9,NEC,23,105,9
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_7,NEC,23,105,11
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_5,NEC,23,105,12
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_6,NEC,23,105,13
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,power,NEC,23,105,14
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_4,NEC,23,105,15
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_2,NEC,23,105,16
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_3,NEC,23,105,17
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,guide,NEC,23,105,18
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_1,NEC,23,105,19
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,mute,NEC,23,105,22
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,pause,NEC,23,105,25
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,play,NEC,23,105,27
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,left,NEC,23,105,28
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,down,NEC,23,105,29
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,input,NEC,23,105,31
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,exit,NEC,23,105,66
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,vol_down,NEC,23,105,67
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,up,NEC,23,105,68
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,num_0,NEC,23,105,71
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,right,NEC,23,105,72
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,vol_up,NEC,23,105,73
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,sleep,NEC,23,105,76
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,ch_down,NEC,23,105,77
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,ch_up,NEC,23,105,81
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,rewind,NEC,23,105,82
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,ff,NEC,23,105,83
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,menu,NEC,23,105,84
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,stop,NEC,23,105,89
+Tevion,Unknown_Tevion-MD81035-ASAT-Code-0905 23-105,ok,NEC,23,105,92
+UEC,Unknown_DVB 24--1,num_0,RC5,24,-1,0
+UEC,Unknown_DVB 24--1,num_1,RC5,24,-1,1
+UEC,Unknown_DVB 24--1,num_2,RC5,24,-1,2
+UEC,Unknown_DVB 24--1,num_3,RC5,24,-1,3
+UEC,Unknown_DVB 24--1,num_4,RC5,24,-1,4
+UEC,Unknown_DVB 24--1,num_5,RC5,24,-1,5
+UEC,Unknown_DVB 24--1,num_6,RC5,24,-1,6
+UEC,Unknown_DVB 24--1,num_7,RC5,24,-1,7
+UEC,Unknown_DVB 24--1,num_8,RC5,24,-1,8
+UEC,Unknown_DVB 24--1,num_9,RC5,24,-1,9
+UEC,Unknown_DVB 24--1,power,RC5,24,-1,12
+UEC,Unknown_DVB 24--1,mute,RC5,24,-1,13
+UEC,Unknown_DVB 24--1,vol_up,RC5,24,-1,16
+UEC,Unknown_DVB 24--1,vol_down,RC5,24,-1,17
+UEC,Unknown_DVB 24--1,up,RC5,24,-1,18
+UEC,Unknown_DVB 24--1,down,RC5,24,-1,19
+UEC,Unknown_DVB 24--1,menu,RC5,24,-1,28
+UEC,Unknown_DVB 24--1,left,RC5,24,-1,29
+UEC,Unknown_DVB 24--1,right,RC5,24,-1,30
+UEC,Unknown_DVB 24--1,ch_up,RC5,24,-1,32
+UEC,Unknown_DVB 24--1,ch_down,RC5,24,-1,33
+UEC,Unknown_DVB 24--1,ok,RC5,24,-1,34
+UEC,Unknown_DVB 24--1,subtitle,RC5,24,-1,36
+UEC,Unknown_DVB 24--1,info,RC5,24,-1,45
+UEC,Unknown_DVB 24--1,exit,RC5,24,-1,49
+UPC,Unknown_SAT 39--1,num_0,RC6,39,-1,0
+UPC,Unknown_SAT 39--1,num_1,RC6,39,-1,1
+UPC,Unknown_SAT 39--1,num_2,RC6,39,-1,2
+UPC,Unknown_SAT 39--1,num_3,RC6,39,-1,3
+UPC,Unknown_SAT 39--1,num_4,RC6,39,-1,4
+UPC,Unknown_SAT 39--1,num_5,RC6,39,-1,5
+UPC,Unknown_SAT 39--1,num_6,RC6,39,-1,6
+UPC,Unknown_SAT 39--1,num_7,RC6,39,-1,7
+UPC,Unknown_SAT 39--1,num_8,RC6,39,-1,8
+UPC,Unknown_SAT 39--1,num_9,RC6,39,-1,9
+UPC,Unknown_SAT 39--1,power,RC6,39,-1,12
+UPC,Unknown_SAT 39--1,mute,RC6,39,-1,13
+UPC,Unknown_SAT 39--1,vol_up,RC6,39,-1,16
+UPC,Unknown_SAT 39--1,vol_down,RC6,39,-1,17
+UPC,Unknown_SAT 39--1,ch_up,RC6,39,-1,32
+UPC,Unknown_SAT 39--1,ch_down,RC6,39,-1,33
+UPC,Unknown_SAT 39--1,info,RC6,39,-1,203
+US Electronics,Cable Box 0--1,num_0,G.I.Cable,0,-1,0
+US Electronics,Cable Box 0--1,num_1,G.I.Cable,0,-1,1
+US Electronics,Cable Box 0--1,num_2,G.I.Cable,0,-1,2
+US Electronics,Cable Box 0--1,num_3,G.I.Cable,0,-1,3
+US Electronics,Cable Box 0--1,num_4,G.I.Cable,0,-1,4
+US Electronics,Cable Box 0--1,num_5,G.I.Cable,0,-1,5
+US Electronics,Cable Box 0--1,num_6,G.I.Cable,0,-1,6
+US Electronics,Cable Box 0--1,num_7,G.I.Cable,0,-1,7
+US Electronics,Cable Box 0--1,num_8,G.I.Cable,0,-1,8
+US Electronics,Cable Box 0--1,num_9,G.I.Cable,0,-1,9
+US Electronics,Cable Box 0--1,power,G.I.Cable,0,-1,10
+US Electronics,Cable Box 0--1,mute,RC5,0,-1,13
+US Electronics,Cable Box 0--1,ok,G.I.Cable,0,-1,17
+US Electronics,Cable Box 0--1,exit,G.I.Cable,0,-1,18
+US Electronics,Cable Box 0--1,menu,G.I.Cable,0,-1,25
+US Electronics,Cable Box 0--1,guide,G.I.Cable,0,-1,48
+US Electronics,Cable Box 0--1,info,G.I.Cable,0,-1,51
+US Electronics,Cable Box 0--1,up,G.I.Cable,0,-1,52
+US Electronics,Cable Box 0--1,down,G.I.Cable,0,-1,53
+US Electronics,Cable Box 0--1,left,G.I.Cable,0,-1,54
+US Electronics,Cable Box 0--1,right,G.I.Cable,0,-1,55
+Uniden,Satellite 1--1,mute,Denon,1,-1,12
+Uniden,Satellite 1--1,settings,Denon,1,-1,17
+Uniden,Satellite 1--1,text,Denon,1,-1,18
+Uniden,Satellite 1--1,exit,Denon,1,-1,19
+Uniden,Satellite 1--1,next,Denon,1,-1,26
+Uniden,Satellite 1--1,menu,Denon,1,-1,37
+Uniden,Satellite 1--1,power,Denon,1,-1,40
+Uniden,Satellite 1--1,ok,Denon,1,-1,52
+Viewsat,Unknown_SAT 32-255,num_1,NEC,32,255,0
+Viewsat,Unknown_SAT 32-255,num_2,NEC,32,255,1
+Viewsat,Unknown_SAT 32-255,num_3,NEC,32,255,2
+Viewsat,Unknown_SAT 32-255,num_4,NEC,32,255,3
+Viewsat,Unknown_SAT 32-255,num_5,NEC,32,255,4
+Viewsat,Unknown_SAT 32-255,num_6,NEC,32,255,5
+Viewsat,Unknown_SAT 32-255,num_7,NEC,32,255,6
+Viewsat,Unknown_SAT 32-255,num_8,NEC,32,255,7
+Viewsat,Unknown_SAT 32-255,num_9,NEC,32,255,8
+Viewsat,Unknown_SAT 32-255,num_0,NEC,32,255,9
+Viewsat,Unknown_SAT 32-255,ch_up,NEC,32,255,10
+Viewsat,Unknown_SAT 32-255,up,NEC,32,255,10
+Viewsat,Unknown_SAT 32-255,ch_down,NEC,32,255,11
+Viewsat,Unknown_SAT 32-255,down,NEC,32,255,11
+Viewsat,Unknown_SAT 32-255,vol_up,NEC,32,255,12
+Viewsat,Unknown_SAT 32-255,right,NEC,32,255,12
+Viewsat,Unknown_SAT 32-255,vol_down,NEC,32,255,13
+Viewsat,Unknown_SAT 32-255,left,NEC,32,255,13
+Viewsat,Unknown_SAT 32-255,mute,NEC,32,255,14
+Viewsat,Unknown_SAT 32-255,power,NEC,32,255,15
+Viewsat,Unknown_SAT 32-255,exit,NEC,32,255,17
+Viewsat,Unknown_SAT 32-255,menu,NEC,32,255,19
+Viewsat,Unknown_SAT 32-255,info,NEC,32,255,22
+Viewsat,Unknown_SAT 32-255,pause,NEC,32,255,23
+Viewsat,Unknown_SAT 32-255,ok,NEC,32,255,25
+Visionetics,Unknown_Cable 134-107,num_1,NEC,134,107,1
+Visionetics,Unknown_Cable 134-107,num_2,NEC,134,107,2
+Visionetics,Unknown_Cable 134-107,num_3,NEC,134,107,3
+Visionetics,Unknown_Cable 134-107,num_4,NEC,134,107,4
+Visionetics,Unknown_Cable 134-107,num_5,NEC,134,107,5
+Visionetics,Unknown_Cable 134-107,num_6,NEC,134,107,6
+Visionetics,Unknown_Cable 134-107,num_7,NEC,134,107,7
+Visionetics,Unknown_Cable 134-107,num_8,NEC,134,107,8
+Visionetics,Unknown_Cable 134-107,num_9,NEC,134,107,9
+Visionetics,Unknown_Cable 134-107,num_0,NEC,134,107,10
+Visionetics,Unknown_Cable 134-107,exit,NEC,134,107,12
+Visionetics,Unknown_Cable 134-107,ok,NEC,134,107,14
+Visionetics,Unknown_Cable 134-107,vol_down,NEC,134,107,16
+Visionetics,Unknown_Cable 134-107,power,NEC,134,107,18
+Visionetics,Unknown_Cable 134-107,ch_down,NEC,134,107,19
+Visionetics,Unknown_Cable 134-107,mute,NEC,134,107,21
+Visionetics,Unknown_Cable 134-107,ch_up,NEC,134,107,23
+Visionetics,Unknown_Cable 134-107,vol_up,NEC,134,107,29
+XORO,Sat 0-191,stop,NEC1,0,191,4
+XORO,Sat 0-191,exit,NEC1,0,191,5
+XORO,Sat 0-191,up,NEC1,0,191,6
+XORO,Sat 0-191,num_0,NEC1,0,191,15
+XORO,Sat 0-191,num_3,NEC1,0,191,16
+XORO,Sat 0-191,last_ch,NEC1,0,191,19
+XORO,Sat 0-191,num_6,NEC1,0,191,20
+XORO,Sat 0-191,down,NEC1,0,191,22
+XORO,Sat 0-191,info,NEC1,0,191,23
+XORO,Sat 0-191,mute,NEC1,0,191,25
+XORO,Sat 0-191,ok,NEC1,0,191,26
+XORO,Sat 0-191,right,NEC1,0,191,27
+XORO,Sat 0-191,pause,NEC1,0,191,68
+XORO,Sat 0-191,menu,NEC1,0,191,69
+XORO,Sat 0-191,play,NEC1,0,191,70
+XORO,Sat 0-191,num_8,NEC1,0,191,76
+XORO,Sat 0-191,guide,NEC1,0,191,77
+XORO,Sat 0-191,num_7,NEC1,0,191,78
+XORO,Sat 0-191,num_2,NEC1,0,191,80
+XORO,Sat 0-191,num_1,NEC1,0,191,82
+XORO,Sat 0-191,num_5,NEC1,0,191,84
+XORO,Sat 0-191,num_4,NEC1,0,191,86
+XORO,Sat 0-191,power,NEC1,0,191,89
+XORO,Sat 0-191,left,NEC1,0,191,90
+XORO,Unknown_DVB 1--1,num_1,NEC,1,-1,0
+XORO,Unknown_DVB 1--1,num_4,NEC,1,-1,4
+XORO,Unknown_DVB 1--1,ch_down,NEC,1,-1,5
+XORO,Unknown_DVB 1--1,num_3,NEC,1,-1,6
+XORO,Unknown_DVB 1--1,num_2,NEC,1,-1,7
+XORO,Unknown_DVB 1--1,num_7,NEC,1,-1,8
+XORO,Unknown_DVB 1--1,num_6,NEC,1,-1,10
+XORO,Unknown_DVB 1--1,num_5,NEC,1,-1,11
+XORO,Unknown_DVB 1--1,left,NEC,1,-1,13
+XORO,Unknown_DVB 1--1,num_9,NEC,1,-1,14
+XORO,Unknown_DVB 1--1,num_8,NEC,1,-1,15
+XORO,Unknown_DVB 1--1,ch_up,NEC,1,-1,17
+XORO,Unknown_DVB 1--1,num_0,NEC,1,-1,19
+XORO,Unknown_DVB 1--1,right,NEC,1,-1,20
+XORO,Unknown_DVB 1--1,ok,NEC,1,-1,21
+XORO,Unknown_DVB 1--1,exit,NEC,1,-1,22
+XORO,Unknown_DVB 1--1,info,NEC,1,-1,22
+XORO,Unknown_DVB 1--1,up,NEC,1,-1,23
+XORO,Unknown_DVB 1--1,vol_up,NEC,1,-1,25
+XORO,Unknown_DVB 1--1,down,NEC,1,-1,26
+XORO,Unknown_DVB 1--1,vol_down,NEC,1,-1,29
+XORO,Unknown_DVB 1--1,menu,NEC,1,-1,78
+Zinwell,Satellite Receiver 64-223,num_1,NEC1,64,223,1
+Zinwell,Satellite Receiver 64-223,num_2,NEC1,64,223,2
+Zinwell,Satellite Receiver 64-223,num_3,NEC1,64,223,3
+Zinwell,Satellite Receiver 64-223,num_4,NEC1,64,223,4
+Zinwell,Satellite Receiver 64-223,num_5,NEC1,64,223,5
+Zinwell,Satellite Receiver 64-223,num_6,NEC1,64,223,6
+Zinwell,Satellite Receiver 64-223,num_7,NEC1,64,223,7
+Zinwell,Satellite Receiver 64-223,num_8,NEC1,64,223,8
+Zinwell,Satellite Receiver 64-223,num_9,NEC1,64,223,9
+Zinwell,Satellite Receiver 64-223,exit,NEC1,64,223,11
+Zinwell,Satellite Receiver 64-223,menu,NEC1,64,223,13
+Zinwell,Satellite Receiver 64-223,ok,NEC1,64,223,14
+Zinwell,Satellite Receiver 64-223,power,NEC1,64,223,18
+Zinwell,Satellite Receiver 64-223,guide,NEC1,64,223,23
+Zinwell,Satellite Receiver 64-223,up,NEC1,64,223,26
+Zinwell,Satellite Receiver 64-223,right,NEC1,64,223,27
+Zinwell,Satellite Receiver 64-223,down,NEC1,64,223,30
+Zinwell,Satellite Receiver 64-223,left,NEC1,64,223,31
+Zinwell,Satellite Receiver 64-223,num_0,NEC1,64,223,68
+universum,SAT 97-135,num_1,NEC,97,135,4
+universum,SAT 97-135,num_2,NEC,97,135,5
+universum,SAT 97-135,num_3,NEC,97,135,6
+universum,SAT 97-135,num_4,NEC,97,135,8
+universum,SAT 97-135,num_5,NEC,97,135,9
+universum,SAT 97-135,num_6,NEC,97,135,10
+universum,SAT 97-135,num_7,NEC,97,135,12
+universum,SAT 97-135,num_8,NEC,97,135,13
+universum,SAT 97-135,num_9,NEC,97,135,14
+universum,SAT 97-135,num_0,NEC,97,135,17
+universum,SAT 97-135,exit,NEC,97,135,21
+universum,SAT 97-135,ch_down,NEC,97,135,24
+universum,SAT 97-135,ch_up,NEC,97,135,25
+universum,SAT_SR420 15--1,num_0,RC5,15,-1,0
+universum,SAT_SR420 15--1,num_1,RC5,15,-1,1
+universum,SAT_SR420 15--1,num_2,RC5,15,-1,2
+universum,SAT_SR420 15--1,num_3,RC5,15,-1,3
+universum,SAT_SR420 15--1,num_4,RC5,15,-1,4
+universum,SAT_SR420 15--1,num_5,RC5,15,-1,5
+universum,SAT_SR420 15--1,num_6,RC5,15,-1,6
+universum,SAT_SR420 15--1,num_7,RC5,15,-1,7
+universum,SAT_SR420 15--1,num_8,RC5,15,-1,8
+universum,SAT_SR420 15--1,num_9,RC5,15,-1,9
+universum,SAT_SR420 15--1,power,RC5,15,-1,12
+universum,SAT_SR420 15--1,mute,RC5,15,-1,13
+universum,SAT_SR420 15--1,vol_up,RC5,15,-1,16
+universum,SAT_SR420 15--1,vol_down,RC5,15,-1,17
+universum,SAT_SR420 15--1,ch_up,RC5,15,-1,32
+universum,SAT_SR420 15--1,ch_down,RC5,15,-1,33
+universum,SAT_SR420 15--1,info,RC5,15,-1,44
+universum,SAT_SR420 15--1,exit,RC5,15,-1,45
+universum,SAT_SR420 15--1,input,RC5,15,-1,56
+universum,SAT_SR420 15--1,menu,RC5,15,-1,82
+universum,SAT_SR420 15--1,ok,RC5,15,-1,87
+xsat,Unknown_xsat 34--1,power,Proton,34,-1,0
+xsat,Unknown_xsat 34--1,num_1,Proton,34,-1,1
+xsat,Unknown_xsat 34--1,num_2,Proton,34,-1,2
+xsat,Unknown_xsat 34--1,num_3,Proton,34,-1,3
+xsat,Unknown_xsat 34--1,num_4,Proton,34,-1,4
+xsat,Unknown_xsat 34--1,num_5,Proton,34,-1,5
+xsat,Unknown_xsat 34--1,num_6,Proton,34,-1,6
+xsat,Unknown_xsat 34--1,num_7,Proton,34,-1,7
+xsat,Unknown_xsat 34--1,num_8,Proton,34,-1,8
+xsat,Unknown_xsat 34--1,num_9,Proton,34,-1,9
+xsat,Unknown_xsat 34--1,num_0,Proton,34,-1,10
+xsat,Unknown_xsat 34--1,mute,Proton,34,-1,11
+xsat,Unknown_xsat 34--1,info,Proton,34,-1,12
+xsat,Unknown_xsat 34--1,vol_up,Proton,34,-1,14
+xsat,Unknown_xsat 34--1,vol_down,Proton,34,-1,15
+xsat,Unknown_xsat 34--1,ok,Proton,34,-1,18
+xsat,Unknown_xsat 34--1,menu,Proton,34,-1,22
+xsat,Unknown_xsat 34--1,up,Proton,34,-1,28
+xsat,Unknown_xsat 34--1,down,Proton,34,-1,29
+xsat,Unknown_xsat 34--1,left,Proton,34,-1,30
+xsat,Unknown_xsat 34--1,right,Proton,34,-1,31
+xsat,Unknown_xsat 34--1,input,Proton,34,-1,157
