@@ -1,0 +1,100 @@
+name: Android CI
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-ci
+  cancel-in-progress: false
+
+env:
+  SOURCE_ARCHIVE: https://filebin.net/irremote1795816732/src.zip
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Import project sources
+        id: import
+        run: |
+          set -euo pipefail
+          if [ -f app/build.gradle.kts ]; then
+            echo "Sources already present."
+            echo "needs_import=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "needs_import=true" >> "$GITHUB_OUTPUT"
+          curl -fsSL "$SOURCE_ARCHIVE" -o "$RUNNER_TEMP/src.zip"
+          unzip -o -q "$RUNNER_TEMP/src.zip" -d .
+          chmod +x gradlew
+          ls -1
+
+      - name: Commit imported sources
+        if: steps.import.outputs.needs_import == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Import full project sources"
+            git push origin HEAD:main
+          fi
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('**/*.gradle.kts', 'gradle/libs.versions.toml', 'gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: gradle-${{ runner.os }}-
+
+      - name: Unit tests
+        run: ./gradlew testDebugUnitTest --stacktrace
+
+      - name: Build debug APK
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ir-remote-ar-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+
+      - name: Publish release with APK
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          APK=$(ls app/build/outputs/apk/debug/*.apk | head -1)
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            gh release upload v1.0.0 "$APK" --clobber
+          else
+            gh release create v1.0.0 "$APK" \
+              --target main \
+              --title "IR Remote AR v1.0.0" \
+              --notes "First release of the Arabic IR remote app."
+          fi
